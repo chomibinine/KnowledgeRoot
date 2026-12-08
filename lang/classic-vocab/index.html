@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>고전 어휘 노트 — 옛말 100 · 고전 한자어 200 (하루 20개, 15일) | 지식뿌리</title>
+<meta name="description" content="고전 시가·고전 소설에 꼭 나오는 옛말 100개와 고전 한자어 200개를 작품 구절과 함께 익히는 학습 모듈. 뫼·가람·어엿브다부터 강호·홍진·지조까지 하루 20개 15일 완성.">
+<meta name="keywords" content="고전 어휘, 옛말, 고전 한자어, 고전 시가, 고전 소설, 수능 국어, 강호, 홍진">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/lang/classic-vocab/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="고전 어휘 노트 — 옛말 100 · 고전 한자어 200 (하루 20개, 15일) | 지식뿌리">
+<meta property="og:description" content="고전 시가·고전 소설에 꼭 나오는 옛말 100개와 고전 한자어 200개를 작품 구절과 함께 익히는 학습 모듈. 뫼·가람·어엿브다부터 강호·홍진·지조까지 하루 20개 15일 완성.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/lang/classic-vocab/index.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+  :root { --accent: #b45309; --accent-soft: #fef3c7; }
+  body { font-family: 'Noto Sans KR', sans-serif; background-color: #f8fafc; -webkit-tap-highlight-color: transparent; overflow: hidden; }
+  .custom-scroll::-webkit-scrollbar { width: 4px; }
+  .custom-scroll::-webkit-scrollbar-thumb { background: var(--accent-soft); border-radius: 10px; }
+  #cardWrapper { position: relative; width: 100%; transition: transform 0.3s cubic-bezier(0.4,0,0.2,1), opacity 0.3s; }
+  .flip-card { perspective: 1000px; width: 100%; height: calc(100vh - 300px); min-height: 500px; max-height: 660px; }
+  .flip-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s cubic-bezier(0.4,0,0.2,1); transform-style: preserve-3d; }
+  .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
+  .flip-card-front, .flip-card-back { position: absolute; width: 100%; height: 100%; -webkit-backface-visibility: hidden; backface-visibility: hidden;
+    border-radius: 2.5rem; display: flex; flex-direction: column; box-shadow: 0 20px 40px -15px rgba(15,23,42,0.12);
+    border: 1px solid var(--accent-soft); background: #fff; overflow: hidden; }
+  .flip-card-front { align-items: center; justify-content: center; padding: 1.75rem; }
+  .flip-card-back { transform: rotateY(180deg); padding: 1.25rem; overflow-y: auto; }
+  .slide-out-left { transform: translateX(-130%) rotate(-10deg) !important; opacity: 0; transition: transform .3s ease-in, opacity .3s ease-in; }
+  .slide-out-right { transform: translateX(130%) rotate(10deg) !important; opacity: 0; transition: transform .3s ease-in, opacity .3s ease-in; }
+  .slide-in { animation: slideIn .4s cubic-bezier(.175,.885,.32,1.1) forwards; }
+  @keyframes slideIn { from { transform: scale(.9) translateY(40px); opacity: 0; } to { transform: scale(1) translateY(0); opacity: 1; } }
+  @keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+  .animate-shake { animation: shake .3s ease-in-out; }
+  .btn-active:active { transform: scale(.92); }
+  .accent { color: var(--accent); }
+  .accent-bg { background: var(--accent); }
+  .accent-soft { background: var(--accent-soft); }
+  .accent-border { border-color: var(--accent); }
+  .prose-note { font-size: 13px; line-height: 1.75; color: #475569; word-break: keep-all; }
+  .bubble-l { background: #f1f5f9; color:#0f172a; border-radius: 16px 16px 16px 4px; }
+  .bubble-r { background: var(--accent); color:#fff; border-radius: 16px 16px 4px 16px; }
+</style>
+</head>
+<body class="text-slate-800 h-screen flex flex-col overflow-hidden select-none">
+
+<header class="bg-white border-b border-slate-100 shrink-0 px-4 py-4 shadow-sm relative z-40">
+  <div class="max-w-4xl mx-auto flex justify-between items-center">
+    <div class="flex items-center gap-2">
+      <div class="accent-bg p-2 rounded-xl shadow-lg"><i data-lucide="scroll-text" class="text-white w-5 h-5"></i></div>
+      <h1 class="text-xl font-black text-slate-900 tracking-tight">고전 어휘 <span class="accent">뿌리</span></h1>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="../../articles/index.html" class="px-3 py-2 rounded-xl accent-soft accent text-[11px] font-black btn-active">칼럼</a>
+      <button onclick="window.location.href='../../index.html'" class="p-2.5 rounded-xl bg-slate-50 text-slate-400 btn-active" aria-label="홈으로"><i data-lucide="home" class="w-5 h-5"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="shrink-0 border-b border-slate-100 bg-white px-4 py-1.5 relative z-30">
+  <div class="max-w-4xl mx-auto flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[10px] font-bold text-slate-400">
+    <a href="../../index.html" class="hover:text-slate-600">홈</a><span class="text-slate-200">·</span>
+    <a href="../../articles/index.html" class="hover:text-slate-600">지식 칼럼</a><span class="text-slate-200">·</span>
+    <a href="../../articles/book-classic-gangho.html" class="accent hover:underline">관련 해설</a>
+    <span class="text-slate-300">|</span>
+    <span class="font-medium">옛말 100 · 고전 한자어 200 — 하루 20개, 15일 완성</span>
+  </div>
+</div>
+
+<main id="mainDashboard" class="flex-1 overflow-y-auto p-4 pb-24">
+  <div class="max-w-4xl mx-auto">
+    <div class="mb-5 flex items-center justify-between bg-white p-6 rounded-[2.2rem] border border-slate-100 shadow-sm">
+      <div>
+        <h2 id="totalProgressText" class="text-2xl font-black text-slate-900 leading-none">0% 완료</h2>
+        <span id="wordCountLabel" class="text-[11px] font-bold accent uppercase tracking-widest mt-2 block">불러오는 중...</span>
+      </div>
+      <button onclick="app.resetHistory()" class="p-2 text-slate-200 active:text-rose-500 transition-colors" aria-label="기록 초기화"><i data-lucide="refresh-cw" class="w-5 h-5"></i></button>
+    </div>
+    <section class="bg-white p-5 rounded-[1.8rem] border border-slate-100 shadow-sm mb-6">
+      <h2 class="text-[13px] font-black accent mb-2">고전이 어려운 건 문법이 아니라 어휘 때문</h2>
+      <p class="prose-note">고전 시가가 막막한 까닭은 문장이 아니라 <strong>낯선 어휘</strong>입니다. ‘뫼’가 산, ‘가람’이 강, ‘어엿브다’가 불쌍하다는 것만 알면 시조 한 줄이 풀립니다. 옛말 100개와 고전 한자어 200개를 <strong>옛말 풀이·한자 풀이 → 작품 속 구절 → 초미·비니 대화</strong> 순서로 정리했으니, 하루 20개씩 15일이면 한 바퀴입니다. 학습 기록은 브라우저에만 저장됩니다.</p>
+    </section>
+    <div id="daysGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+    <!-- STATIC_LIST_START -->
+    <section class="mt-8 mb-10">
+<h2 class="text-lg font-black text-slate-900 mb-1">고전 어휘 300 전체 목록 (옛말 100 · 한자어 200)</h2>
+<p class="text-[12px] font-medium text-slate-500 leading-relaxed mb-4">아래 목록은 학습 카드와 같은 데이터입니다. 항목을 눌러 펼쳐 보세요. 더 깊은 해설은 <a href="../../articles/index.html" class="font-bold underline" style="color:#b45309">지식 칼럼</a>에서 읽을 수 있습니다.</p>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 01 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.001</span><strong class="text-[13px] text-slate-800">뫼</strong><span class="block text-[11px] text-slate-500 leading-relaxed">산</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.002</span><strong class="text-[13px] text-slate-800">가람</strong><span class="block text-[11px] text-slate-500 leading-relaxed">강</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.003</span><strong class="text-[13px] text-slate-800">바랄</strong><span class="block text-[11px] text-slate-500 leading-relaxed">바다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.004</span><strong class="text-[13px] text-slate-800">내</strong><span class="block text-[11px] text-slate-500 leading-relaxed">시내, 내</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.005</span><strong class="text-[13px] text-slate-800">믈</strong><span class="block text-[11px] text-slate-500 leading-relaxed">물</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.006</span><strong class="text-[13px] text-slate-800">믉가</strong><span class="block text-[11px] text-slate-500 leading-relaxed">물가, 물의 가장자리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.007</span><strong class="text-[13px] text-slate-800">압개</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞쪽 포구, 앞 갯가</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.008</span><strong class="text-[13px] text-slate-800">구룸</strong><span class="block text-[11px] text-slate-500 leading-relaxed">구름</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.009</span><strong class="text-[13px] text-slate-800">불휘</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뿌리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.010</span><strong class="text-[13px] text-slate-800">나모</strong><span class="block text-[11px] text-slate-500 leading-relaxed">나무</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.011</span><strong class="text-[13px] text-slate-800">곶</strong><span class="block text-[11px] text-slate-500 leading-relaxed">꽃</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.012</span><strong class="text-[13px] text-slate-800">닙</strong><span class="block text-[11px] text-slate-500 leading-relaxed">잎</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.013</span><strong class="text-[13px] text-slate-800">여름</strong><span class="block text-[11px] text-slate-500 leading-relaxed">열매</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.014</span><strong class="text-[13px] text-slate-800">호ᄆᆡ</strong><span class="block text-[11px] text-slate-500 leading-relaxed">김을 매는 농기구, 호미</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.015</span><strong class="text-[13px] text-slate-800">묏버들</strong><span class="block text-[11px] text-slate-500 leading-relaxed">산에 자라는 버들</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.016</span><strong class="text-[13px] text-slate-800">멀위</strong><span class="block text-[11px] text-slate-500 leading-relaxed">산에서 나는 머루</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.017</span><strong class="text-[13px] text-slate-800">곳고리</strong><span class="block text-[11px] text-slate-500 leading-relaxed">꾀꼬리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.018</span><strong class="text-[13px] text-slate-800">버곡이</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뻐꾸기</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.019</span><strong class="text-[13px] text-slate-800">삿기</strong><span class="block text-[11px] text-slate-500 leading-relaxed">짐승의 새끼</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.020</span><strong class="text-[13px] text-slate-800">바회</strong><span class="block text-[11px] text-slate-500 leading-relaxed">바위</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 02 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.021</span><strong class="text-[13px] text-slate-800">님</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사랑하는 사람. 또는 임금</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.022</span><strong class="text-[13px] text-slate-800">각시</strong><span class="block text-[11px] text-slate-500 leading-relaxed">젊은 여자. 또는 아내</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.023</span><strong class="text-[13px] text-slate-800">얼운</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어른</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.024</span><strong class="text-[13px] text-slate-800">아희</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아이</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.025</span><strong class="text-[13px] text-slate-800">족하</strong><span class="block text-[11px] text-slate-500 leading-relaxed">형제자매의 자식</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.026</span><strong class="text-[13px] text-slate-800">분네</strong><span class="block text-[11px] text-slate-500 leading-relaxed">여러 사람을 높여 이르는 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.027</span><strong class="text-[13px] text-slate-800">햐암</strong><span class="block text-[11px] text-slate-500 leading-relaxed">시골에 사는 사람을 낮추어 이르던 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.028</span><strong class="text-[13px] text-slate-800">져재</strong><span class="block text-[11px] text-slate-500 leading-relaxed">시장</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.029</span><strong class="text-[13px] text-slate-800">띠집</strong><span class="block text-[11px] text-slate-500 leading-relaxed">띠(풀)로 지붕을 인 집</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.030</span><strong class="text-[13px] text-slate-800">누역</strong><span class="block text-[11px] text-slate-500 leading-relaxed">짚이나 띠로 엮어 만든 비옷</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.031</span><strong class="text-[13px] text-slate-800">니블</strong><span class="block text-[11px] text-slate-500 leading-relaxed">이불</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.032</span><strong class="text-[13px] text-slate-800">긴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">끈</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.033</span><strong class="text-[13px] text-slate-800">마음</strong><span class="block text-[11px] text-slate-500 leading-relaxed">마음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.034</span><strong class="text-[13px] text-slate-800">시름</strong><span class="block text-[11px] text-slate-500 leading-relaxed">마음에 걸려 풀리지 않는 근심</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.035</span><strong class="text-[13px] text-slate-800">넉</strong><span class="block text-[11px] text-slate-500 leading-relaxed">넋, 혼</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.036</span><strong class="text-[13px] text-slate-800">혜음</strong><span class="block text-[11px] text-slate-500 leading-relaxed">생각, 헤아림</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.037</span><strong class="text-[13px] text-slate-800">벋</strong><span class="block text-[11px] text-slate-500 leading-relaxed">친구</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.038</span><strong class="text-[13px] text-slate-800">풋나물</strong><span class="block text-[11px] text-slate-500 leading-relaxed">새로 돋은 나물</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.039</span><strong class="text-[13px] text-slate-800">두터비</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두꺼비</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.040</span><strong class="text-[13px] text-slate-800">범나비</strong><span class="block text-[11px] text-slate-500 leading-relaxed">호랑나비</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 03 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.041</span><strong class="text-[13px] text-slate-800">녀다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가다. 또는 살아가다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.042</span><strong class="text-[13px] text-slate-800">괴다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사랑하다, 귀여워하다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.043</span><strong class="text-[13px] text-slate-800">여희다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">이별하다, 떠나보내다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.044</span><strong class="text-[13px] text-slate-800">싀여디다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">죽어 없어지다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.045</span><strong class="text-[13px] text-slate-800">삼기다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">생기다. 또는 생기게 하다(만들다)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.046</span><strong class="text-[13px] text-slate-800">너기다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">마음속으로 그렇다고 생각하다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.047</span><strong class="text-[13px] text-slate-800">맛디다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">맡기다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.048</span><strong class="text-[13px] text-slate-800">끠다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">싫어하여 피하다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.049</span><strong class="text-[13px] text-slate-800">버히다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">칼 따위로 자르다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.050</span><strong class="text-[13px] text-slate-800">셤기다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">모시어 받들다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.051</span><strong class="text-[13px] text-slate-800">닛다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">잊다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.052</span><strong class="text-[13px] text-slate-800">디다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">떨어지다. 또는 꽃이나 잎이 지다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.053</span><strong class="text-[13px] text-slate-800">자시다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;자다&#x27;의 높임말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.054</span><strong class="text-[13px] text-slate-800">것다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">안개나 구름이 걷히다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.055</span><strong class="text-[13px] text-slate-800">디내다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">시간을 보내다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.056</span><strong class="text-[13px] text-slate-800">드디다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">발로 밟다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.057</span><strong class="text-[13px] text-slate-800">비취다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">빛을 내어 밝게 하다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.058</span><strong class="text-[13px] text-slate-800">닐다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">일어나다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.059</span><strong class="text-[13px] text-slate-800">우니다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">울면서 다니다, 울며 지내다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.060</span><strong class="text-[13px] text-slate-800">가시다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">변하여 달라지다</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 04 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.061</span><strong class="text-[13px] text-slate-800">어엿브다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">불쌍하다, 가엾다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.062</span><strong class="text-[13px] text-slate-800">어리다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어리석다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.063</span><strong class="text-[13px] text-slate-800">하다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">많다. 또는 크다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.064</span><strong class="text-[13px] text-slate-800">졈다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">나이가 적다, 젊다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.065</span><strong class="text-[13px] text-slate-800">둏다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">좋다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.066</span><strong class="text-[13px] text-slate-800">셟다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서럽다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.067</span><strong class="text-[13px] text-slate-800">애닯다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">마음이 아프고 안타깝다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.068</span><strong class="text-[13px] text-slate-800">그지없다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">끝이 없다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.069</span><strong class="text-[13px] text-slate-800">칩다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">춥다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.070</span><strong class="text-[13px] text-slate-800">차다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">차갑다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.071</span><strong class="text-[13px] text-slate-800">뷔다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">속이 비다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.072</span><strong class="text-[13px] text-slate-800">쟉다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">작다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.073</span><strong class="text-[13px] text-slate-800">노피곰</strong><span class="block text-[11px] text-slate-500 leading-relaxed">높이</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.074</span><strong class="text-[13px] text-slate-800">머리곰</strong><span class="block text-[11px] text-slate-500 leading-relaxed">멀리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.075</span><strong class="text-[13px] text-slate-800">수이</strong><span class="block text-[11px] text-slate-500 leading-relaxed">쉽게, 빨리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.076</span><strong class="text-[13px] text-slate-800">외오</strong><span class="block text-[11px] text-slate-500 leading-relaxed">멀리 떨어져, 외따로</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.077</span><strong class="text-[13px] text-slate-800">자로</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자주</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.078</span><strong class="text-[13px] text-slate-800">슬카지</strong><span class="block text-[11px] text-slate-500 leading-relaxed">마음껏, 실컷</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.079</span><strong class="text-[13px] text-slate-800">알마초</strong><span class="block text-[11px] text-slate-500 leading-relaxed">알맞게</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.080</span><strong class="text-[13px] text-slate-800">호자</strong><span class="block text-[11px] text-slate-500 leading-relaxed">홀로</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 05 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.081</span><strong class="text-[13px] text-slate-800">어즈버</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아아(감탄사)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.082</span><strong class="text-[13px] text-slate-800">어와</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아아(감탄사)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.083</span><strong class="text-[13px] text-slate-800">므슴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">무엇. 또는 무슨</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.084</span><strong class="text-[13px] text-slate-800">엇디</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어찌, 어떻게</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.085</span><strong class="text-[13px] text-slate-800">엇더리</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떠하리(어떻겠는가)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.086</span><strong class="text-[13px] text-slate-800">엇그제</strong><span class="block text-[11px] text-slate-500 leading-relaxed">며칠 전, 바로 얼마 전</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.087</span><strong class="text-[13px] text-slate-800">하마</strong><span class="block text-[11px] text-slate-500 leading-relaxed">벌써</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.088</span><strong class="text-[13px] text-slate-800">찰하리</strong><span class="block text-[11px] text-slate-500 leading-relaxed">차라리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.089</span><strong class="text-[13px] text-slate-800">가디록</strong><span class="block text-[11px] text-slate-500 leading-relaxed">갈수록</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.090</span><strong class="text-[13px] text-slate-800">이링공뎌링공이링공 뎌링공</strong><span class="block text-[11px] text-slate-500 leading-relaxed">이럭저럭, 이렁저렁</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.091</span><strong class="text-[13px] text-slate-800">아모타</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아무튼, 어쨌든</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.092</span><strong class="text-[13px] text-slate-800">므스</strong><span class="block text-[11px] text-slate-500 leading-relaxed">무슨</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.093</span><strong class="text-[13px] text-slate-800">-노라</strong><span class="block text-[11px] text-slate-500 leading-relaxed">~한다(스스로 말할 때)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.094</span><strong class="text-[13px] text-slate-800">-도다</strong><span class="block text-[11px] text-slate-500 leading-relaxed">~하구나(감탄)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.095</span><strong class="text-[13px] text-slate-800">-노매라</strong><span class="block text-[11px] text-slate-500 leading-relaxed">~하는구나(눈앞의 일을 보고 감탄함)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.096</span><strong class="text-[13px] text-slate-800">-ㄹ셰라</strong><span class="block text-[11px] text-slate-500 leading-relaxed">~할까 두렵다(걱정)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.097</span><strong class="text-[13px] text-slate-800">-쇼셔</strong><span class="block text-[11px] text-slate-500 leading-relaxed">~하소서(높여 부탁함)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.098</span><strong class="text-[13px] text-slate-800">-랴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">~하겠는가(반어 의문)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.099</span><strong class="text-[13px] text-slate-800">-ㄴ뎌</strong><span class="block text-[11px] text-slate-500 leading-relaxed">~하는구나(서운함이나 탄식이 섞인 감탄)</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.100</span><strong class="text-[13px] text-slate-800">-ᄂᆞ니</strong><span class="block text-[11px] text-slate-500 leading-relaxed">~하니(까닭이나 이어짐)</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 06 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.101</span><strong class="text-[13px] text-slate-800">강호 江湖</strong><span class="block text-[11px] text-slate-500 leading-relaxed">벼슬을 떠난 사람이 사는 자연</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.102</span><strong class="text-[13px] text-slate-800">홍진 紅塵</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어지럽고 속된 세상</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.103</span><strong class="text-[13px] text-slate-800">백구 白鷗</strong><span class="block text-[11px] text-slate-500 leading-relaxed">흰 갈매기</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.104</span><strong class="text-[13px] text-slate-800">청산 靑山</strong><span class="block text-[11px] text-slate-500 leading-relaxed">풀과 나무가 우거진 푸른 산</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.105</span><strong class="text-[13px] text-slate-800">녹수 綠水</strong><span class="block text-[11px] text-slate-500 leading-relaxed">푸른 물</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.106</span><strong class="text-[13px] text-slate-800">연하 煙霞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">안개와 노을, 아름다운 자연 경치</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.107</span><strong class="text-[13px] text-slate-800">풍월 風月</strong><span class="block text-[11px] text-slate-500 leading-relaxed">맑은 바람과 밝은 달, 자연을 즐기는 일</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.108</span><strong class="text-[13px] text-slate-800">수석 水石</strong><span class="block text-[11px] text-slate-500 leading-relaxed">물과 돌. 물과 돌이 어우러진 경치</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.109</span><strong class="text-[13px] text-slate-800">송죽 松竹</strong><span class="block text-[11px] text-slate-500 leading-relaxed">소나무와 대나무</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.110</span><strong class="text-[13px] text-slate-800">천석 泉石</strong><span class="block text-[11px] text-slate-500 leading-relaxed">샘과 돌, 자연의 경치</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.111</span><strong class="text-[13px] text-slate-800">고황 膏肓</strong><span class="block text-[11px] text-slate-500 leading-relaxed">고치기 어려운 깊은 병</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.112</span><strong class="text-[13px] text-slate-800">물외 物外</strong><span class="block text-[11px] text-slate-500 leading-relaxed">세상 물정의 바깥, 속세를 벗어난 곳</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.113</span><strong class="text-[13px] text-slate-800">어조 魚鳥</strong><span class="block text-[11px] text-slate-500 leading-relaxed">물고기와 새</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.114</span><strong class="text-[13px] text-slate-800">명월 明月</strong><span class="block text-[11px] text-slate-500 leading-relaxed">밝은 달</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.115</span><strong class="text-[13px] text-slate-800">청풍 淸風</strong><span class="block text-[11px] text-slate-500 leading-relaxed">맑은 바람</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.116</span><strong class="text-[13px] text-slate-800">벽계 碧溪</strong><span class="block text-[11px] text-slate-500 leading-relaxed">푸른 시내</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.117</span><strong class="text-[13px] text-slate-800">창해 滄海</strong><span class="block text-[11px] text-slate-500 leading-relaxed">넓고 큰 바다</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.118</span><strong class="text-[13px] text-slate-800">죽림 竹林</strong><span class="block text-[11px] text-slate-500 leading-relaxed">대나무 숲</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.119</span><strong class="text-[13px] text-slate-800">무릉 武陵</strong><span class="block text-[11px] text-slate-500 leading-relaxed">무릉도원, 속세를 떠난 이상향</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.120</span><strong class="text-[13px] text-slate-800">강산 江山</strong><span class="block text-[11px] text-slate-500 leading-relaxed">강과 산, 자연</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 07 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.121</span><strong class="text-[13px] text-slate-800">초려 草廬</strong><span class="block text-[11px] text-slate-500 leading-relaxed">풀로 지붕을 인 오두막</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.122</span><strong class="text-[13px] text-slate-800">모옥 茅屋</strong><span class="block text-[11px] text-slate-500 leading-relaxed">띠로 지붕을 인 집</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.123</span><strong class="text-[13px] text-slate-800">단표 簞瓢</strong><span class="block text-[11px] text-slate-500 leading-relaxed">도시락과 표주박, 소박한 살림</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.124</span><strong class="text-[13px] text-slate-800">누항 陋巷</strong><span class="block text-[11px] text-slate-500 leading-relaxed">좁고 지저분한 거리, 가난한 동네</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.125</span><strong class="text-[13px] text-slate-800">안빈 安貧</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가난을 편안하게 여김</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.126</span><strong class="text-[13px] text-slate-800">낙도 樂道</strong><span class="block text-[11px] text-slate-500 leading-relaxed">도를 즐김</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.127</span><strong class="text-[13px] text-slate-800">은일 隱逸</strong><span class="block text-[11px] text-slate-500 leading-relaxed">세상을 피해 숨어 삶</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.128</span><strong class="text-[13px] text-slate-800">한가 閑暇</strong><span class="block text-[11px] text-slate-500 leading-relaxed">할 일이 없어 여유로움</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.129</span><strong class="text-[13px] text-slate-800">초야 草野</strong><span class="block text-[11px] text-slate-500 leading-relaxed">풀이 난 들, 시골</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.130</span><strong class="text-[13px] text-slate-800">우생 愚生</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어리석은 사람, 자기를 낮추어 이르는 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.131</span><strong class="text-[13px] text-slate-800">생애 生涯</strong><span class="block text-[11px] text-slate-500 leading-relaxed">살아 있는 동안, 삶</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.132</span><strong class="text-[13px] text-slate-800">우활 迂闊</strong><span class="block text-[11px] text-slate-500 leading-relaxed">세상 물정에 어두움</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.133</span><strong class="text-[13px] text-slate-800">탁료 濁醪</strong><span class="block text-[11px] text-slate-500 leading-relaxed">막걸리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.134</span><strong class="text-[13px] text-slate-800">일흥 逸興</strong><span class="block text-[11px] text-slate-500 leading-relaxed">세속을 벗어난 흥취</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.135</span><strong class="text-[13px] text-slate-800">소요 逍遙</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자유롭게 이리저리 거닐며 즐김</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.136</span><strong class="text-[13px] text-slate-800">음영 吟詠</strong><span class="block text-[11px] text-slate-500 leading-relaxed">시를 읊음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.137</span><strong class="text-[13px] text-slate-800">미음 微吟</strong><span class="block text-[11px] text-slate-500 leading-relaxed">작은 소리로 읊조림</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.138</span><strong class="text-[13px] text-slate-800">완보 緩步</strong><span class="block text-[11px] text-slate-500 leading-relaxed">천천히 걸음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.139</span><strong class="text-[13px] text-slate-800">공명 功名</strong><span class="block text-[11px] text-slate-500 leading-relaxed">공을 세워 이름을 떨침</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.140</span><strong class="text-[13px] text-slate-800">부귀 富貴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">재산이 많고 지위가 높음</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 08 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.141</span><strong class="text-[13px] text-slate-800">연군 戀君</strong><span class="block text-[11px] text-slate-500 leading-relaxed">임금을 그리워함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.142</span><strong class="text-[13px] text-slate-800">성은 聖恩</strong><span class="block text-[11px] text-slate-500 leading-relaxed">임금의 큰 은혜</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.143</span><strong class="text-[13px] text-slate-800">군은 君恩</strong><span class="block text-[11px] text-slate-500 leading-relaxed">임금의 은혜</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.144</span><strong class="text-[13px] text-slate-800">망극 罔極</strong><span class="block text-[11px] text-slate-500 leading-relaxed">은혜나 슬픔이 끝이 없음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.145</span><strong class="text-[13px] text-slate-800">일편 一片</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 조각</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.146</span><strong class="text-[13px] text-slate-800">단심 丹心</strong><span class="block text-[11px] text-slate-500 leading-relaxed">정성스럽고 변하지 않는 마음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.147</span><strong class="text-[13px] text-slate-800">백골 白骨</strong><span class="block text-[11px] text-slate-500 leading-relaxed">죽은 사람의 흰 뼈</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.148</span><strong class="text-[13px] text-slate-800">진토 塵土</strong><span class="block text-[11px] text-slate-500 leading-relaxed">티끌과 흙</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.149</span><strong class="text-[13px] text-slate-800">충절 忠節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">충성스러운 절개</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.150</span><strong class="text-[13px] text-slate-800">절의 節義</strong><span class="block text-[11px] text-slate-500 leading-relaxed">절개와 의리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.151</span><strong class="text-[13px] text-slate-800">지조 志操</strong><span class="block text-[11px] text-slate-500 leading-relaxed">원칙과 신념을 굽히지 않는 꿋꿋한 뜻</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.152</span><strong class="text-[13px] text-slate-800">장송 長松</strong><span class="block text-[11px] text-slate-500 leading-relaxed">키가 큰 소나무</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.153</span><strong class="text-[13px] text-slate-800">건곤 乾坤</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하늘과 땅, 온 세상</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.154</span><strong class="text-[13px] text-slate-800">백설 白雪</strong><span class="block text-[11px] text-slate-500 leading-relaxed">흰 눈</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.155</span><strong class="text-[13px] text-slate-800">청청 靑靑</strong><span class="block text-[11px] text-slate-500 leading-relaxed">싱싱하게 푸름</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.156</span><strong class="text-[13px] text-slate-800">백로 白鷺</strong><span class="block text-[11px] text-slate-500 leading-relaxed">흰 해오라기</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.157</span><strong class="text-[13px] text-slate-800">우국 憂國</strong><span class="block text-[11px] text-slate-500 leading-relaxed">나랏일을 걱정함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.158</span><strong class="text-[13px] text-slate-800">고신 孤臣</strong><span class="block text-[11px] text-slate-500 leading-relaxed">임금의 사랑을 잃은 외로운 신하</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.159</span><strong class="text-[13px] text-slate-800">원루 冤淚</strong><span class="block text-[11px] text-slate-500 leading-relaxed">원통하여 흘리는 눈물</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.160</span><strong class="text-[13px] text-slate-800">구중 九重</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아홉 겹, 임금이 사는 깊은 궁궐</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 09 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.161</span><strong class="text-[13px] text-slate-800">이별 離別</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서로 갈리어 떨어짐</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.162</span><strong class="text-[13px] text-slate-800">상사 相思</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서로 그리워함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.163</span><strong class="text-[13px] text-slate-800">공방 空房</strong><span class="block text-[11px] text-slate-500 leading-relaxed">님이 없어 혼자 지내는 빈방</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.164</span><strong class="text-[13px] text-slate-800">정한 情恨</strong><span class="block text-[11px] text-slate-500 leading-relaxed">정과 한, 정 때문에 생긴 한</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.165</span><strong class="text-[13px] text-slate-800">연분 緣分</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하늘이 맺어 준 인연</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.166</span><strong class="text-[13px] text-slate-800">하계 下界</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하늘 아래 인간 세상</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.167</span><strong class="text-[13px] text-slate-800">적막 寂寞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">고요하고 쓸쓸함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.168</span><strong class="text-[13px] text-slate-800">소식 消息</strong><span class="block text-[11px] text-slate-500 leading-relaxed">안부나 형편을 알리는 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.169</span><strong class="text-[13px] text-slate-800">운산 雲山</strong><span class="block text-[11px] text-slate-500 leading-relaxed">구름에 싸인 먼 산</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.170</span><strong class="text-[13px] text-slate-800">낙월 落月</strong><span class="block text-[11px] text-slate-500 leading-relaxed">지는 달</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.171</span><strong class="text-[13px] text-slate-800">잔월 殘月</strong><span class="block text-[11px] text-slate-500 leading-relaxed">새벽까지 남아 있는 달</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.172</span><strong class="text-[13px] text-slate-800">효성 曉星</strong><span class="block text-[11px] text-slate-500 leading-relaxed">새벽에 뜨는 별</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.173</span><strong class="text-[13px] text-slate-800">자규 子規</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두견새</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.174</span><strong class="text-[13px] text-slate-800">은한 銀漢</strong><span class="block text-[11px] text-slate-500 leading-relaxed">은하수</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.175</span><strong class="text-[13px] text-slate-800">삼경 三更</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한밤중, 밤 11시~새벽 1시</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.176</span><strong class="text-[13px] text-slate-800">다정 多情</strong><span class="block text-[11px] text-slate-500 leading-relaxed">정이 많음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.177</span><strong class="text-[13px] text-slate-800">춘심 春心</strong><span class="block text-[11px] text-slate-500 leading-relaxed">봄날에 일어나는 들뜬 마음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.178</span><strong class="text-[13px] text-slate-800">천리 千里</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아주 먼 거리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.179</span><strong class="text-[13px] text-slate-800">사공 沙工</strong><span class="block text-[11px] text-slate-500 leading-relaxed">배를 부리는 사람</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.180</span><strong class="text-[13px] text-slate-800">부용 芙蓉</strong><span class="block text-[11px] text-slate-500 leading-relaxed">연꽃</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 10 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.181</span><strong class="text-[13px] text-slate-800">무상 無常</strong><span class="block text-[11px] text-slate-500 leading-relaxed">모든 것이 덧없이 변함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.182</span><strong class="text-[13px] text-slate-800">백발 白髮</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하얗게 센 머리털</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.183</span><strong class="text-[13px] text-slate-800">홍안 紅顔</strong><span class="block text-[11px] text-slate-500 leading-relaxed">젊고 혈색 좋은 얼굴</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.184</span><strong class="text-[13px] text-slate-800">유한 有限</strong><span class="block text-[11px] text-slate-500 leading-relaxed">끝이나 한도가 있음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.185</span><strong class="text-[13px] text-slate-800">염량 炎凉</strong><span class="block text-[11px] text-slate-500 leading-relaxed">더위와 서늘함, 세월의 흐름</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.186</span><strong class="text-[13px] text-slate-800">세월 歲月</strong><span class="block text-[11px] text-slate-500 leading-relaxed">흘러가는 시간</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.187</span><strong class="text-[13px] text-slate-800">만고 萬古</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아주 먼 옛날부터 지금까지, 오랜 세월</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.188</span><strong class="text-[13px] text-slate-800">백년 百年</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한평생</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.189</span><strong class="text-[13px] text-slate-800">흥망 興亡</strong><span class="block text-[11px] text-slate-500 leading-relaxed">잘되어 일어남과 못되어 망함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.190</span><strong class="text-[13px] text-slate-800">유수 有數</strong><span class="block text-[11px] text-slate-500 leading-relaxed">운수가 정해져 있음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.191</span><strong class="text-[13px] text-slate-800">의구 依舊</strong><span class="block text-[11px] text-slate-500 leading-relaxed">옛날 그대로 변함없음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.192</span><strong class="text-[13px] text-slate-800">인걸 人傑</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뛰어난 인재</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.193</span><strong class="text-[13px] text-slate-800">필마 匹馬</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 필의 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.194</span><strong class="text-[13px] text-slate-800">도읍 都邑</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 나라의 수도</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.195</span><strong class="text-[13px] text-slate-800">추초 秋草</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가을 풀</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.196</span><strong class="text-[13px] text-slate-800">탄로 嘆老</strong><span class="block text-[11px] text-slate-500 leading-relaxed">늙음을 한탄함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.197</span><strong class="text-[13px] text-slate-800">왕업 王業</strong><span class="block text-[11px] text-slate-500 leading-relaxed">임금이 나라를 세워 다스리는 일</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.198</span><strong class="text-[13px] text-slate-800">목적 牧笛</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목동이 부는 피리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.199</span><strong class="text-[13px] text-slate-800">회고 懷古</strong><span class="block text-[11px] text-slate-500 leading-relaxed">옛일을 돌이켜 생각함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.200</span><strong class="text-[13px] text-slate-800">태평 太平</strong><span class="block text-[11px] text-slate-500 leading-relaxed">나라가 안정되어 아무 걱정 없음</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 11 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.201</span><strong class="text-[13px] text-slate-800">춘풍 春風</strong><span class="block text-[11px] text-slate-500 leading-relaxed">봄바람</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.202</span><strong class="text-[13px] text-slate-800">춘기 春氣</strong><span class="block text-[11px] text-slate-500 leading-relaxed">봄기운</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.203</span><strong class="text-[13px] text-slate-800">춘만 春晩</strong><span class="block text-[11px] text-slate-500 leading-relaxed">늦은 봄</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.204</span><strong class="text-[13px] text-slate-800">도화 桃花</strong><span class="block text-[11px] text-slate-500 leading-relaxed">복숭아꽃</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.205</span><strong class="text-[13px] text-slate-800">행화 杏花</strong><span class="block text-[11px] text-slate-500 leading-relaxed">살구꽃</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.206</span><strong class="text-[13px] text-slate-800">방초 芳草</strong><span class="block text-[11px] text-slate-500 leading-relaxed">향기롭고 꽃다운 풀</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.207</span><strong class="text-[13px] text-slate-800">세우 細雨</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가늘게 내리는 비, 가랑비</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.208</span><strong class="text-[13px] text-slate-800">낙홍 落紅</strong><span class="block text-[11px] text-slate-500 leading-relaxed">떨어지는 붉은 꽃잎</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.209</span><strong class="text-[13px] text-slate-800">녹음 綠陰</strong><span class="block text-[11px] text-slate-500 leading-relaxed">푸른 잎이 우거진 나무의 그늘</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.210</span><strong class="text-[13px] text-slate-800">추풍 秋風</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가을바람</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.211</span><strong class="text-[13px] text-slate-800">추강 秋江</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가을 강</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.212</span><strong class="text-[13px] text-slate-800">추색 秋色</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가을의 빛, 가을 경치</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.213</span><strong class="text-[13px] text-slate-800">청상 淸霜</strong><span class="block text-[11px] text-slate-500 leading-relaxed">맑고 깨끗한 서리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.214</span><strong class="text-[13px] text-slate-800">석양 夕陽</strong><span class="block text-[11px] text-slate-500 leading-relaxed">저녁때의 해</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.215</span><strong class="text-[13px] text-slate-800">원산 遠山</strong><span class="block text-[11px] text-slate-500 leading-relaxed">멀리 있는 산</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.216</span><strong class="text-[13px] text-slate-800">삭풍 朔風</strong><span class="block text-[11px] text-slate-500 leading-relaxed">겨울에 북쪽에서 부는 찬 바람</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.217</span><strong class="text-[13px] text-slate-800">세모 歲暮</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 해가 저무는 때, 연말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.218</span><strong class="text-[13px] text-slate-800">매화 梅花</strong><span class="block text-[11px] text-slate-500 leading-relaxed">매화나무의 꽃</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.219</span><strong class="text-[13px] text-slate-800">암향 暗香</strong><span class="block text-[11px] text-slate-500 leading-relaxed">그윽하게 풍기는 향기, 매화 향기</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.220</span><strong class="text-[13px] text-slate-800">조화 造化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">천지 자연의 이치, 만물을 만들어 내는 힘</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 12 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.221</span><strong class="text-[13px] text-slate-800">충효 忠孝</strong><span class="block text-[11px] text-slate-500 leading-relaxed">충성과 효도</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.222</span><strong class="text-[13px] text-slate-800">금수 禽獸</strong><span class="block text-[11px] text-slate-500 leading-relaxed">날짐승과 길짐승, 모든 짐승</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.223</span><strong class="text-[13px] text-slate-800">오륜 五倫</strong><span class="block text-[11px] text-slate-500 leading-relaxed">유교에서 사람이 지켜야 할 다섯 가지 도리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.224</span><strong class="text-[13px] text-slate-800">장유 長幼</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어른과 아이</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.225</span><strong class="text-[13px] text-slate-800">우애 友愛</strong><span class="block text-[11px] text-slate-500 leading-relaxed">형제간의 사랑</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.226</span><strong class="text-[13px] text-slate-800">유신 有信</strong><span class="block text-[11px] text-slate-500 leading-relaxed">믿음이 있음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.227</span><strong class="text-[13px] text-slate-800">반포 反哺</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자식이 자라서 부모의 은혜를 갚음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.228</span><strong class="text-[13px] text-slate-800">훈민 訓民</strong><span class="block text-[11px] text-slate-500 leading-relaxed">백성을 가르침</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.229</span><strong class="text-[13px] text-slate-800">교화 敎化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가르쳐서 바르게 이끎</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.230</span><strong class="text-[13px] text-slate-800">성인 聖人</strong><span class="block text-[11px] text-slate-500 leading-relaxed">지혜와 덕이 뛰어나 본받을 만한 사람</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.231</span><strong class="text-[13px] text-slate-800">우부 愚夫</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어리석은 남자, 평범한 사람</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.232</span><strong class="text-[13px] text-slate-800">고인 古人</strong><span class="block text-[11px] text-slate-500 leading-relaxed">옛사람, 옛 성현</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.233</span><strong class="text-[13px] text-slate-800">수신 修身</strong><span class="block text-[11px] text-slate-500 leading-relaxed">몸과 마음을 닦아 수양함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.234</span><strong class="text-[13px] text-slate-800">강학 講學</strong><span class="block text-[11px] text-slate-500 leading-relaxed">학문을 닦고 연구함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.235</span><strong class="text-[13px] text-slate-800">정사 精舍</strong><span class="block text-[11px] text-slate-500 leading-relaxed">학문을 가르치는 집</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.236</span><strong class="text-[13px] text-slate-800">소쇄 瀟灑</strong><span class="block text-[11px] text-slate-500 leading-relaxed">기운이 맑고 깨끗함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.237</span><strong class="text-[13px] text-slate-800">유란 幽蘭</strong><span class="block text-[11px] text-slate-500 leading-relaxed">그윽한 곳에 피는 난초</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.238</span><strong class="text-[13px] text-slate-800">황황 遑遑</strong><span class="block text-[11px] text-slate-500 leading-relaxed">마음이 급해 허둥지둥함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.239</span><strong class="text-[13px] text-slate-800">생평 生平</strong><span class="block text-[11px] text-slate-500 leading-relaxed">살아 있는 동안, 한평생</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.240</span><strong class="text-[13px] text-slate-800">음풍 吟風</strong><span class="block text-[11px] text-slate-500 leading-relaxed">바람을 읊음, 자연을 노래하며 즐김</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 13 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.241</span><strong class="text-[13px] text-slate-800">상공 相公</strong><span class="block text-[11px] text-slate-500 leading-relaxed">재상을 높여 이르던 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.242</span><strong class="text-[13px] text-slate-800">소저 小姐</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아가씨, 양반집 처녀를 높여 이르던 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.243</span><strong class="text-[13px] text-slate-800">낭자 娘子</strong><span class="block text-[11px] text-slate-500 leading-relaxed">처녀를 높여 이르던 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.244</span><strong class="text-[13px] text-slate-800">도령 道令</strong><span class="block text-[11px] text-slate-500 leading-relaxed">총각을 높여 이르던 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.245</span><strong class="text-[13px] text-slate-800">노복 奴僕</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사내종</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.246</span><strong class="text-[13px] text-slate-800">시비 侍婢</strong><span class="block text-[11px] text-slate-500 leading-relaxed">곁에서 시중드는 여자 종</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.247</span><strong class="text-[13px] text-slate-800">적자 嫡子</strong><span class="block text-[11px] text-slate-500 leading-relaxed">정실부인이 낳은 아들</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.248</span><strong class="text-[13px] text-slate-800">서자 庶子</strong><span class="block text-[11px] text-slate-500 leading-relaxed">첩이 낳은 아들</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.249</span><strong class="text-[13px] text-slate-800">소인 小人</strong><span class="block text-[11px] text-slate-500 leading-relaxed">신분이 낮은 사람이 자기를 낮추어 이르던 말</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.250</span><strong class="text-[13px] text-slate-800">처사 處士</strong><span class="block text-[11px] text-slate-500 leading-relaxed">벼슬하지 않고 숨어 사는 선비</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.251</span><strong class="text-[13px] text-slate-800">선녀 仙女</strong><span class="block text-[11px] text-slate-500 leading-relaxed">선경에 산다는 여자 신선</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.252</span><strong class="text-[13px] text-slate-800">적강 謫降</strong><span class="block text-[11px] text-slate-500 leading-relaxed">천상의 존재가 죄를 짓고 인간 세상에 내려옴</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.253</span><strong class="text-[13px] text-slate-800">옥황 玉皇</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하늘을 다스린다는 임금, 옥황상제</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.254</span><strong class="text-[13px] text-slate-800">노승 老僧</strong><span class="block text-[11px] text-slate-500 leading-relaxed">나이가 많은 승려</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.255</span><strong class="text-[13px] text-slate-800">봉사 奉事</strong><span class="block text-[11px] text-slate-500 leading-relaxed">조선 시대 종8품 벼슬. 뒤에 앞을 보지 못하는 사람을 이르는 말로 쓰임</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.256</span><strong class="text-[13px] text-slate-800">어사 御史</strong><span class="block text-[11px] text-slate-500 leading-relaxed">임금의 명을 받아 특별한 일을 살피던 관리</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.257</span><strong class="text-[13px] text-slate-800">천자 天子</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하늘의 아들, 황제</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.258</span><strong class="text-[13px] text-slate-800">승상 丞相</strong><span class="block text-[11px] text-slate-500 leading-relaxed">임금을 돕고 모든 관리를 거느리던 가장 높은 벼슬</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.259</span><strong class="text-[13px] text-slate-800">원수 元帥</strong><span class="block text-[11px] text-slate-500 leading-relaxed">군대를 거느리는 으뜸 장수</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.260</span><strong class="text-[13px] text-slate-800">간신 奸臣</strong><span class="block text-[11px] text-slate-500 leading-relaxed">간사한 신하</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 14 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.261</span><strong class="text-[13px] text-slate-800">태몽 胎夢</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아이를 밸 징조로 꾸는 꿈</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.262</span><strong class="text-[13px] text-slate-800">현몽 現夢</strong><span class="block text-[11px] text-slate-500 leading-relaxed">죽은 사람이나 신령이 꿈에 나타남</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.263</span><strong class="text-[13px] text-slate-800">하직 下直</strong><span class="block text-[11px] text-slate-500 leading-relaxed">먼 길을 떠날 때 웃어른께 작별을 아룀</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.264</span><strong class="text-[13px] text-slate-800">분부 分付</strong><span class="block text-[11px] text-slate-500 leading-relaxed">아랫사람에게 명령함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.265</span><strong class="text-[13px] text-slate-800">과거 科擧</strong><span class="block text-[11px] text-slate-500 leading-relaxed">관리를 뽑던 시험</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.266</span><strong class="text-[13px] text-slate-800">급제 及第</strong><span class="block text-[11px] text-slate-500 leading-relaxed">과거에 합격함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.267</span><strong class="text-[13px] text-slate-800">장원 壯元</strong><span class="block text-[11px] text-slate-500 leading-relaxed">과거에서 1등으로 합격함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.268</span><strong class="text-[13px] text-slate-800">유배 流配</strong><span class="block text-[11px] text-slate-500 leading-relaxed">죄인을 먼 곳으로 보내 그곳에서 살게 하던 형벌</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.269</span><strong class="text-[13px] text-slate-800">적소 謫所</strong><span class="block text-[11px] text-slate-500 leading-relaxed">귀양살이하는 곳</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.270</span><strong class="text-[13px] text-slate-800">통곡 痛哭</strong><span class="block text-[11px] text-slate-500 leading-relaxed">소리를 높여 슬피 욺</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.271</span><strong class="text-[13px] text-slate-800">탄식 歎息</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한탄하여 한숨을 쉼</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.272</span><strong class="text-[13px] text-slate-800">배회 徘徊</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목적 없이 어떤 곳을 이리저리 걸어 다님</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.273</span><strong class="text-[13px] text-slate-800">상봉 相逢</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서로 만남</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.274</span><strong class="text-[13px] text-slate-800">해후 邂逅</strong><span class="block text-[11px] text-slate-500 leading-relaxed">오랫동안 헤어졌다가 뜻밖에 다시 만남</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.275</span><strong class="text-[13px] text-slate-800">둔갑 遁甲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">술법을 써서 자기 몸을 감추거나 다른 것으로 변함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.276</span><strong class="text-[13px] text-slate-800">도술 道術</strong><span class="block text-[11px] text-slate-500 leading-relaxed">도를 닦아 얻은 신기한 재주</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.277</span><strong class="text-[13px] text-slate-800">재생 再生</strong><span class="block text-[11px] text-slate-500 leading-relaxed">죽었다가 다시 살아남</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.278</span><strong class="text-[13px] text-slate-800">신원 伸冤</strong><span class="block text-[11px] text-slate-500 leading-relaxed">원통한 일을 풀어 버림</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.279</span><strong class="text-[13px] text-slate-800">보은 報恩</strong><span class="block text-[11px] text-slate-500 leading-relaxed">은혜를 갚음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.280</span><strong class="text-[13px] text-slate-800">활빈 活貧</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가난한 사람을 살림</span></li>
+</ul></details>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 15 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.281</span><strong class="text-[13px] text-slate-800">흥취 興趣</strong><span class="block text-[11px] text-slate-500 leading-relaxed">흥겨운 멋과 즐거움</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.282</span><strong class="text-[13px] text-slate-800">풍류 風流</strong><span class="block text-[11px] text-slate-500 leading-relaxed">속된 일을 떠나 멋스럽게 노는 일</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.283</span><strong class="text-[13px] text-slate-800">물아 物我</strong><span class="block text-[11px] text-slate-500 leading-relaxed">외부의 사물과 나</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.284</span><strong class="text-[13px] text-slate-800">감흥 感興</strong><span class="block text-[11px] text-slate-500 leading-relaxed">마음 깊이 느끼어 일어나는 흥취</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.285</span><strong class="text-[13px] text-slate-800">무심 無心</strong><span class="block text-[11px] text-slate-500 leading-relaxed">욕심이나 걱정이 없음. 또는 남의 마음을 헤아리지 않음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.286</span><strong class="text-[13px] text-slate-800">유정 有情</strong><span class="block text-[11px] text-slate-500 leading-relaxed">인정이나 동정심이 있음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.287</span><strong class="text-[13px] text-slate-800">달관 達觀</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사소한 일에 얽매이지 않고 넓고 높은 경지에서 봄</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.288</span><strong class="text-[13px] text-slate-800">호기 豪氣</strong><span class="block text-[11px] text-slate-500 leading-relaxed">씩씩하고 호방한 기상</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.289</span><strong class="text-[13px] text-slate-800">한탄 恨歎</strong><span class="block text-[11px] text-slate-500 leading-relaxed">원통하거나 뉘우치는 일이 있을 때 한숨 쉬며 탄식함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.290</span><strong class="text-[13px] text-slate-800">비감 悲感</strong><span class="block text-[11px] text-slate-500 leading-relaxed">슬픈 느낌</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.291</span><strong class="text-[13px] text-slate-800">애상 哀傷</strong><span class="block text-[11px] text-slate-500 leading-relaxed">슬퍼하고 마음 아파함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.292</span><strong class="text-[13px] text-slate-800">우수 憂愁</strong><span class="block text-[11px] text-slate-500 leading-relaxed">근심과 걱정</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.293</span><strong class="text-[13px] text-slate-800">회한 悔恨</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뉘우치고 한탄함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.294</span><strong class="text-[13px] text-slate-800">체념 諦念</strong><span class="block text-[11px] text-slate-500 leading-relaxed">희망을 버리고 아주 단념함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.295</span><strong class="text-[13px] text-slate-800">영탄 詠歎</strong><span class="block text-[11px] text-slate-500 leading-relaxed">감탄이나 탄식으로 기쁨·슬픔·놀라움 등의 감정을 강하게 드러냄</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.296</span><strong class="text-[13px] text-slate-800">설의 設疑</strong><span class="block text-[11px] text-slate-500 leading-relaxed">답이 정해진 물음으로 뜻을 강조함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.297</span><strong class="text-[13px] text-slate-800">대구 對句</strong><span class="block text-[11px] text-slate-500 leading-relaxed">비슷한 짜임의 구절을 짝 지어 나란히 놓음</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.298</span><strong class="text-[13px] text-slate-800">의인 擬人</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사람이 아닌 것을 사람처럼 나타냄</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.299</span><strong class="text-[13px] text-slate-800">풍자 諷刺</strong><span class="block text-[11px] text-slate-500 leading-relaxed">남의 결점을 다른 것에 빗대어 비웃으며 비판함</span></li>
+<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#b45309">No.300</span><strong class="text-[13px] text-slate-800">해학 諧謔</strong><span class="block text-[11px] text-slate-500 leading-relaxed">익살스럽고도 품위가 있는 말이나 행동</span></li>
+</ul></details>
+</section>
+    <!-- STATIC_LIST_END -->
+  </div>
+</main>
+
+<div id="sessionLayer" class="fixed inset-0 z-[100] bg-white hidden flex-col overflow-hidden">
+  <div class="bg-white border-b border-slate-100 px-5 py-4 flex justify-between items-center shrink-0">
+    <button onclick="app.confirmExit()" class="text-slate-400 p-2 btn-active" aria-label="나가기"><i data-lucide="chevron-left" class="w-8 h-8"></i></button>
+    <div class="text-center">
+      <span id="sessionDayLabel" class="text-[10px] font-black accent uppercase tracking-widest">DAY 01</span>
+      <div class="flex bg-slate-100 p-0.5 rounded-lg mt-0.5">
+        <button id="mode-study" onclick="app.switchMode('study')" class="px-5 py-1.5 text-[11px] font-black rounded-md bg-white shadow-sm accent transition-all">학습</button>
+        <button id="mode-quiz" onclick="app.switchMode('quiz')" class="px-5 py-1.5 text-[11px] font-black rounded-md text-slate-400 transition-all">테스트</button>
+      </div>
+    </div>
+    <div class="text-[11px] font-black min-w-[50px] text-right"><span id="sessionIdx" class="accent text-lg">1</span><span class="text-slate-200 mx-1">/</span><span id="sessionTotal" class="text-slate-400">20</span></div>
+  </div>
+
+  <div id="sessionContent" class="flex-1 bg-slate-50 flex flex-col p-4 relative overflow-hidden" ontouchstart="app.ts(event)" ontouchend="app.te(event)">
+    <div id="studyUI" class="flex-1 flex flex-col items-center justify-center w-full max-w-md mx-auto">
+      <div id="cardWrapper" class="w-full slide-in">
+        <div class="flip-card cursor-pointer" id="flashcard" role="button" tabindex="0" onclick="if(!app.isSwiping) this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-card-front text-center">
+              <div class="accent-soft accent text-[10px] font-black px-3 py-1 rounded-lg uppercase tracking-widest mb-6 inline-block" id="lCategory"></div>
+              <h3 id="lQuestion" class="text-4xl font-black text-slate-900 leading-tight mb-3 break-keep"></h3>
+              <p id="lHanja" class="text-lg font-bold text-slate-400 mb-2"></p>
+              <p id="lPron" class="text-sm font-bold text-slate-400 mb-2"></p>
+              <p class="text-slate-300 text-[10px] font-black uppercase tracking-[0.3em] absolute bottom-8 w-full left-0 text-center">터치하여 뜻·해설 보기</p>
+            </div>
+            <div class="flip-card-back custom-scroll space-y-3">
+              <div class="text-center shrink-0">
+                <span class="text-[11px] font-black text-slate-400 block mb-1">뜻</span>
+                <span class="accent-bg text-white px-6 py-3 rounded-[1.6rem] text-xl font-black inline-block shadow-lg leading-snug" id="lAnswer"></span>
+              </div>
+              <div id="lSections" class="space-y-2"></div>
+              <div id="lTalk" class="space-y-1.5"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-6 flex gap-3 w-full">
+        <button onclick="app.navCard(-1)" class="h-14 w-14 bg-white border border-slate-200 rounded-3xl flex items-center justify-center text-slate-400 btn-active shadow-sm" aria-label="이전"><i data-lucide="chevron-left" class="w-8 h-8"></i></button>
+        <button id="nextBtn" onclick="app.navCard(1)" class="flex-1 h-14 bg-slate-900 text-white rounded-3xl font-black shadow-xl">다음</button>
+      </div>
+    </div>
+
+    <div id="quizUI" class="hidden flex-1 flex flex-col items-center justify-start w-full max-w-md mx-auto overflow-y-auto pb-10">
+      <div class="w-full bg-white rounded-[2.5rem] shadow-xl p-7 mb-5 mt-3 border border-slate-100 text-center relative overflow-hidden shrink-0">
+        <div class="absolute top-0 left-0 w-full h-1 bg-slate-50"><div id="qBar" class="h-full accent-bg transition-all duration-300"></div></div>
+        <p class="text-slate-400 font-black text-[11px] uppercase tracking-widest mt-2 mb-3">뜻에 맞는 항목을 고르세요</p>
+        <h3 id="qSentence" class="text-2xl font-black text-slate-800 leading-relaxed break-keep"></h3>
+        <button onclick="document.getElementById('qHint').classList.remove('hidden'); this.classList.add('hidden');" class="mx-auto flex items-center gap-1.5 text-[12px] font-black accent accent-soft px-6 py-3 rounded-full mt-4"><i data-lucide="lightbulb" class="w-4 h-4"></i> 힌트 보기</button>
+        <div id="qHint" class="hidden mt-4 text-left border-t border-slate-100 pt-4"><p id="qHintPrinciple" class="text-[14px] font-bold text-slate-700 accent-soft p-4 rounded-2xl leading-relaxed"></p></div>
+      </div>
+      <div id="qOptions" class="w-full grid grid-cols-1 gap-2.5 shrink-0"></div>
+    </div>
+
+    <div id="resultUI" class="hidden flex-1 flex-col items-center justify-center text-center p-6 bg-white rounded-[3rem] shadow-sm">
+      <div class="w-24 h-24 accent-soft rounded-full flex items-center justify-center mb-6"><i data-lucide="award" class="accent w-12 h-12"></i></div>
+      <h2 class="text-4xl font-black text-slate-900 mb-1">학습 완료!</h2>
+      <div class="flex items-baseline justify-center mb-8 gap-1"><span id="fCorrect" class="accent text-6xl font-black leading-none">0</span><span class="text-slate-300 text-3xl font-black">/</span><span id="fTotal" class="text-slate-300 text-3xl font-black">20</span></div>
+      <div id="wrongReview" class="w-full max-w-sm bg-rose-50 rounded-2xl p-5 border border-rose-100 mb-6 hidden overflow-y-auto max-h-52 text-left"><ul id="wrongList" class="space-y-2"></ul></div>
+      <button onclick="app.exitNow()" class="w-full max-w-xs h-14 bg-slate-900 text-white rounded-3xl font-black shadow-xl">목록으로 돌아가기</button>
+    </div>
+  </div>
+</div>
+
+<div id="exitModal" class="fixed inset-0 z-[200] bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-6">
+  <div class="bg-white rounded-[2.5rem] p-8 w-full max-w-xs text-center shadow-2xl">
+    <h4 class="text-xl font-black text-slate-900 mb-2">학습을 종료할까요?</h4>
+    <p class="text-sm text-slate-400 font-medium mb-8">진행 상황이 저장되지 않습니다.</p>
+    <div class="grid grid-cols-2 gap-3">
+      <button onclick="document.getElementById('exitModal').classList.add('hidden')" class="py-4 bg-slate-100 rounded-2xl font-black text-slate-500 text-sm">계속하기</button>
+      <button onclick="app.exitNow()" class="py-4 bg-rose-500 rounded-2xl font-black text-white text-sm">종료</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const DAY_COUNT = 15;
+const STORE_KEY = "krclassic_history";
+const app = {
+  db: [], history: {}, sessionWords: [], sessionIdx: 0, score: 0, wrongs: [], isAns: false,
+  mode: 'study', tx: 0, ty: 0, isSwiping: false, currentKey: '', currentDay: '',
+  async init() {
+    this.loadHistory();
+    document.getElementById('wordCountLabel').textContent = '데이터 불러오는 중...';
+    const list = [];
+    for (let i = 1; i <= DAY_COUNT; i++) {
+      const name = './data/day' + String(i).padStart(2, '0') + '.json';
+      try {
+        const r = await fetch(name);
+        if (r.ok) list.push(await r.json());
+      } catch (e) { console.warn(name, e); }
+    }
+    this.db = list;
+    document.getElementById('wordCountLabel').textContent = '총 ' + list.reduce((a,d)=>a+d.items.length,0) + '개 항목 · ' + list.length + '일 구성';
+    this.renderGrid();
+  },
+  loadHistory() { const h = localStorage.getItem(STORE_KEY); if (h) this.history = JSON.parse(h); },
+  keyOf(d) { return d.label.replace(/\s/g, ''); },
+  renderGrid() {
+    const grid = document.getElementById('daysGrid'); grid.innerHTML = '';
+    let done = 0;
+    const frag = document.createDocumentFragment();
+    this.db.forEach((day, i) => {
+      const key = this.keyOf(day);
+      const score = this.history[key];
+      if (score) done++;
+      const card = document.createElement('div');
+      card.className = 'bg-white p-5 rounded-[2rem] border border-slate-100 shadow-sm active:scale-95 transition-all text-center cursor-pointer relative overflow-hidden';
+      card.onclick = () => this.startSession(day, key);
+      card.innerHTML = (score ? '<div class="absolute top-3 right-3 bg-emerald-500 text-white p-1 rounded-full"><i data-lucide="check" class="w-3 h-3"></i></div>' : '') +
+        '<div class="w-10 h-10 mx-auto accent-soft rounded-xl flex items-center justify-center accent font-black text-xs mb-2">' + day.label.replace('Day ', '') + '</div>' +
+        '<h3 class="font-black text-slate-800 text-base">' + day.label + '</h3>' +
+        '<p class="text-[10px] font-black accent mt-1 uppercase">' + (score || day.items.length + '개') + '</p>';
+      frag.appendChild(card);
+    });
+    grid.appendChild(frag);
+    document.getElementById('totalProgressText').textContent = (this.db.length ? Math.round(done / this.db.length * 100) : 0) + '% 완료';
+    this.ri();
+  },
+  ts(e) { this.tx = e.changedTouches[0].screenX; this.ty = e.changedTouches[0].screenY; this.isSwiping = false; },
+  te(e) {
+    const dx = e.changedTouches[0].screenX - this.tx, dy = e.changedTouches[0].screenY - this.ty;
+    if (Math.abs(dx) > 60 && Math.abs(dy) < 100 && this.mode === 'study') { this.isSwiping = true; if (dx > 0) this.navCard(-1); else this.navCard(1); }
+  },
+  navCard(dir) {
+    const wrap = document.getElementById('cardWrapper');
+    if (dir === -1 && this.sessionIdx === 0) return;
+    const out = dir === 1 ? 'slide-out-left' : 'slide-out-right';
+    wrap.classList.remove('slide-in'); wrap.classList.add(out);
+    setTimeout(() => {
+      if (dir === -1) { this.sessionIdx--; this.renderStudy(); }
+      else if (this.sessionIdx < this.sessionWords.length - 1) { this.sessionIdx++; this.renderStudy(); }
+      else { wrap.classList.remove(out); this.switchMode('quiz'); return; }
+      wrap.classList.remove(out); void wrap.offsetWidth; wrap.classList.add('slide-in');
+    }, 300);
+  },
+  startSession(day, key) {
+    this.sessionWords = day.items; this.sessionIdx = 0; this.mode = 'study'; this.currentKey = key; this.currentDay = day.label;
+    document.getElementById('sessionLayer').classList.remove('hidden');
+    document.getElementById('sessionDayLabel').textContent = day.label;
+    document.getElementById('sessionTotal').textContent = day.items.length;
+    this.renderStudy();
+  },
+  renderStudy() {
+    const w = this.sessionWords[this.sessionIdx];
+    document.getElementById('flashcard').classList.remove('flipped');
+    document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
+    document.getElementById('lCategory').textContent = 'No.' + String(w.no).padStart(3, '0');
+    document.getElementById('lQuestion').textContent = w.front;
+    document.getElementById('lHanja').textContent = w.hanja || '';
+    document.getElementById('lPron').textContent = w.pron || '';
+    document.getElementById('lAnswer').textContent = w.answer;
+    const box = document.getElementById('lSections'); box.innerHTML = '';
+    (w.sections || []).forEach(s => {
+      const d = document.createElement('div');
+      d.className = 'bg-slate-50 p-4 rounded-2xl border border-slate-100';
+      d.innerHTML = '<p class="text-[10px] font-black text-slate-400 uppercase mb-1">' + s.k + '</p><p class="text-[13px] font-bold text-slate-700 leading-relaxed break-keep whitespace-pre-line">' + s.v + '</p>';
+      box.appendChild(d);
+    });
+    const tb = document.getElementById('lTalk'); tb.innerHTML = '';
+    (w.talk || []).forEach(t => {
+      const b = document.createElement('div');
+      b.className = 'max-w-[85%] px-4 py-2.5 text-[12.5px] font-medium leading-relaxed break-keep ' + (t.side === 'r' ? 'bubble-r ml-auto' : 'bubble-l');
+      b.textContent = t.t; tb.appendChild(b);
+    });
+    document.getElementById('nextBtn').textContent = this.sessionIdx === this.sessionWords.length - 1 ? '테스트 시작' : '다음';
+    this.ri();
+  },
+  switchMode(m) {
+    this.mode = m;
+    ['studyUI', 'quizUI', 'resultUI'].forEach(id => document.getElementById(id).classList.add('hidden'));
+    if (m === 'result') { document.getElementById('resultUI').classList.remove('hidden'); document.getElementById('resultUI').classList.add('flex'); return; }
+    document.getElementById(m + 'UI').classList.remove('hidden');
+    document.getElementById(m + 'UI').classList.add('flex');
+    if (m === 'quiz') { this.sessionIdx = 0; this.score = 0; this.wrongs = []; this.loadQuiz(); }
+    else { this.sessionIdx = 0; this.renderStudy(); }
+  },
+  pool() {
+    const others = [];
+    this.db.forEach(d => d.items.forEach(it => { if (!this.sessionWords.some(s => s.answer === it.answer)) others.push(it); }));
+    return others;
+  },
+  loadQuiz() {
+    if (this.sessionIdx >= this.sessionWords.length) return this.showResult();
+    this.isAns = false;
+    const w = this.sessionWords[this.sessionIdx];
+    document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
+    document.getElementById('qBar').style.width = (this.sessionIdx / this.sessionWords.length * 100) + '%';
+    document.getElementById('qHint').classList.add('hidden');
+    const hintBtn = document.getElementById('qHint').previousElementSibling;
+    if (hintBtn && hintBtn.tagName === 'BUTTON') hintBtn.classList.remove('hidden');
+    const firstSec = (w.sections || [])[0];
+    document.getElementById('qHintPrinciple').textContent = firstSec ? firstSec.v : w.answer;
+    const cont = document.getElementById('qOptions'); cont.innerHTML = '';
+    const opts = [w.answer];
+    const others = this.db.flatMap(d => d.items).filter(it => it.answer !== w.answer);
+    while (opts.length < 4 && others.length) {
+      const pick = others[Math.floor(Math.random() * others.length)];
+      if (!opts.includes(pick.answer)) opts.push(pick.answer);
+    }
+    opts.sort(() => Math.random() - 0.5);
+    const prompt = '“' + w.front + '” 의 뜻으로 알맞은 것은?';
+    document.getElementById('qSentence').textContent = prompt;
+    opts.forEach(opt => {
+      const b = document.createElement('button');
+      b.className = 'w-full text-left p-4 rounded-2xl border-2 border-slate-200 bg-white font-bold text-slate-700 text-[15px] transition-all leading-snug';
+      b.textContent = opt;
+      b.onclick = () => {
+        if (this.isAns) return;
+        this.isAns = true;
+        if (opt === w.answer) {
+          b.className = 'w-full text-left p-4 rounded-2xl border-2 accent-border accent-soft font-black accent text-[15px]';
+          this.score++;
+          setTimeout(() => { this.sessionIdx++; this.loadQuiz(); }, 900);
+        } else {
+          b.className = 'w-full text-left p-4 rounded-2xl border-2 border-rose-400 bg-rose-50 font-black text-rose-600 text-[15px] animate-shake';
+          this.wrongs.push(w);
+          setTimeout(() => { this.sessionIdx++; this.loadQuiz(); }, 1400);
+        }
+      };
+      cont.appendChild(b);
+    });
+    this.ri();
+  },
+  showResult() {
+    this.mode = 'result';
+    this.switchMode('result');
+    document.getElementById('fCorrect').textContent = this.score;
+    document.getElementById('fTotal').textContent = this.sessionWords.length;
+    this.history[this.currentKey] = this.score + '/' + this.sessionWords.length;
+    localStorage.setItem(STORE_KEY, JSON.stringify(this.history));
+    const list = document.getElementById('wrongList'); list.innerHTML = '';
+    if (this.wrongs.length) {
+      document.getElementById('wrongReview').classList.remove('hidden');
+      list.innerHTML = this.wrongs.map(w => '<li class="bg-white p-3 rounded-xl border border-rose-100"><span class="font-black text-slate-800 text-[13px]">' + w.front + '</span><p class="text-rose-500 text-[12px] font-bold mt-1 break-keep">' + w.answer + '</p></li>').join('');
+    } else { document.getElementById('wrongReview').classList.add('hidden'); }
+    this.ri();
+  },
+  confirmExit() { document.getElementById('exitModal').classList.remove('hidden'); },
+  exitNow() { document.getElementById('exitModal').classList.add('hidden'); document.getElementById('sessionLayer').classList.add('hidden'); this.renderGrid(); },
+  resetHistory() { if (confirm('학습 기록을 삭제할까요?')) { localStorage.removeItem(STORE_KEY); location.reload(); } },
+  ri() { if (window.lucide) window.lucide.createIcons(); }
+};
+window.onload = () => app.init();
+</script>
+</body>
+</html>
