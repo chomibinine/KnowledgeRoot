@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>나머지정리 — x = a를 넣으면 몫이 사라지는 이유 | 지식뿌리 칼럼</title>
+<meta name="description" content="고차식을 (x − a)로 나눈 나머지는 왜 f(a)일까요. 나머지정리의 구조와 조립제법, 인수정리까지 한 줄의 식에서 이어서 설명합니다.">
+<meta name="keywords" content="나머지정리, 인수정리, 조립제법, 다항식의 나눗셈, 공통수학1, 고차방정식">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/math-ask-remainder-theorem.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="나머지정리 — x = a를 넣으면 몫이 사라지는 이유 | 지식뿌리 칼럼">
+<meta property="og:description" content="고차식을 (x − a)로 나눈 나머지는 왜 f(a)일까요. 나머지정리의 구조와 조립제법, 인수정리까지 한 줄의 식에서 이어서 설명합니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/math-ask-remainder-theorem.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="나머지정리 — x = a를 넣으면 몫이 사라지는 이유 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="고차식을 (x − a)로 나눈 나머지는 왜 f(a)일까요. 나머지정리의 구조와 조립제법, 인수정리까지 한 줄의 식에서 이어서 설명합니다.">
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"나머지정리 — x = a를 넣으면 몫이 사라지는 이유","description":"고차식을 (x − a)로 나눈 나머지는 왜 f(a)일까요. 나머지정리의 구조와 조립제법, 인수정리까지 한 줄의 식에서 이어서 설명합니다.",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-ask-remainder-theorem.html"}}
+</script>
+</head>
+<body class="kr">
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="../index.html">홈</a>
+      <a href="../articles/index.html" aria-current="page">지식 칼럼</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+<main class="kr-wrap">
+  <article class="kr-article" style="--kr-accent:#f1c40f;--kr-accent-soft:#f1c40f24">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="../math/ask/index.html#card-common1-2" style="color:#f1c40f;background:#f1c40f18;border-color:#f1c40f44">수학 개념 · 공통수학1</a>
+      <h1>나머지정리 — x = a를 넣으면 몫이 사라지는 이유</h1>
+      <p>고차식을 (x − a)로 나눈 나머지는 왜 f(a)일까요. 나머지정리의 구조와 조립제법, 인수정리까지 한 줄의 식에서 이어서 설명합니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
+      <span>약 4분</span><span>·</span>
+      <span>1,833자</span>
+    </div>
+    <div class="kr-prose">
+
+<p>삼차식을 일차식으로 나누는 세로셈은 길고, 부호 하나만 틀려도 처음부터 다시 해야 한다. 그런데 시험에서 정작 필요한 것은 몫 전체가 아니라 <strong>나머지</strong>인 경우가 많다. 이때 세로셈을 통째로 하지 않고 나머지만 곧바로 얻는 도구가 나머지정리다. 결론부터 말하면, f(x)를 (x − a)로 나눈 나머지는 <strong>f(a)</strong>다.</p>
+
+<h2>1. 왜 몫이 사라질까</h2>
+<p>다항식의 나눗셈은 초등학교 나눗셈과 같은 구조를 갖는다. 17을 5로 나누면 17 = 5 × 3 + 2, 즉 (나누어지는 수) = (나누는 수) × (몫) + (나머지)다. 다항식도 똑같이</p>
+<p style="text-align:center"><strong>f(x) = (x − a) · Q(x) + R</strong></p>
+<p>로 쓸 수 있다. 여기서 Q(x)는 몫, R은 나머지다. 이 항등식에 x = a를 넣어 보자. (a − a) = 0이므로 (x − a) 항이 통째로 0이 되고, 남는 것은 R = f(a) 하나뿐이다. 몫 Q(a)가 무엇이든 상관없이 사라진다는 점이 핵심이다. 나머지정리는 계산 기술이 아니라 <strong>“0을 만드는 값을 넣는다”</strong>는 한 가지 아이디어에서 나온다.</p>
+
+<h2>2. 숫자로 확인하기</h2>
+<p>x³ − 3x² + 2를 x − 1로 나눈 몫과 나머지를 구해 보자. 조립제법으로 계수 1, −3, 0, 2를 내려 쓰면 몫 x² − 2x − 2, 나머지 0이 나온다. 나머지정리로 검산하면 f(1) = 1 − 3 + 0 + 2 = 0으로 같다.</p>
+<div class="kr-table-wrap">
+<table class="kr-table">
+  <caption>표 1. 나누는 식과 대입하는 값</caption>
+  <thead><tr><th>나누는 식</th><th>대입하는 값</th><th>나머지</th></tr></thead>
+  <tbody>
+    <tr><td>x − 1</td><td>x = 1</td><td>f(1)</td></tr>
+    <tr><td>x + 2</td><td>x = −2</td><td>f(−2)</td></tr>
+    <tr><td>2x − 1</td><td>x = 1/2</td><td>f(1/2)</td></tr>
+    <tr><td>x − a 로 나누어떨어짐</td><td>x = a</td><td>0</td></tr>
+  </tbody>
+</table>
+</div>
+<p>나누는 식이 2x − 1처럼 x의 계수가 1이 아니어도 원리는 같다. 0이 되는 값 x = 1/2을 넣으면 된다. 다만 나머지를 구할 때는 (x − 1/2)로 나눈 나머지와 (2x − 1)로 나눈 나머지가 상수배만큼 다를 수 있으므로, 식을 정확히 읽는 습관이 필요하다.</p>
+
+<h2>3. 조립제법은 왜 계수만 쓸까</h2>
+<p>세로셈에서 실제로 움직이는 것은 문자 x가 아니라 계수다. 차수는 자리 순서로 이미 정해져 있기 때문이다. 그래서 계수만 내려 쓰고, 곱해서 더하는 과정을 표로 압축한 것이 조립제법이다. 조립제법의 마지막 숫자가 바로 나머지, 즉 f(a)다. 계산을 줄이는 동시에 나머지정리를 자동으로 검산하는 셈이다.</p>
+
+<h2>4. 인수정리로 이어지는 이유</h2>
+<p>나머지가 0이라는 것은 f(a) = 0이라는 뜻이고, 이는 (x − a)로 나누어떨어진다는 뜻이다. 나누어떨어진다는 것은 다시 (x − a)가 f(x)의 인수라는 뜻이다. 그래서 나머지정리와 인수정리는 같은 사실의 두 이름이다. 고차방정식을 풀 때 “어떤 값을 넣으면 0이 되는가”를 찾는 이유가 여기에 있다.</p>
+
+<h2>5. 실전: 삼차방정식 풀기</h2>
+<p>x³ − 3x² + 2 = 0을 풀어 보자. x = 1을 넣으면 0이므로 (x − 1)이 인수다. 조립제법으로 나누면 x³ − 3x² + 2 = (x − 1)(x² − 2x − 2)가 된다. 남은 이차식은 근의 공식으로 풀면 x = 1 ± √3이다. 인수 하나를 찾는 순간 삼차방정식이 이차방정식으로 낮아진다. 이것이 고차방정식을 다루는 표준 절차다.</p>
+
+<div class="kr-callout"><strong>기억 포인트</strong>나머지는 “나누는 식을 0으로 만드는 값을 대입한 함숫값”이다. x − a라면 x = a, 2x − 1이라면 x = 1/2을 넣는다.</div>
+
+<h2>6. 정리</h2>
+<ul>
+  <li>f(x) = (x − a)Q(x) + R에서 x = a를 넣으면 R = f(a)만 남는다.</li>
+  <li>조립제법은 이 나눗셈을 계수만으로 압축한 계산이고, 마지막 수가 나머지다.</li>
+  <li>나머지가 0이면 (x − a)는 인수이며, 인수정리로 이어진다.</li>
+  <li>인수 하나를 찾으면 고차방정식의 차수를 낮출 수 있다.</li>
+</ul>
+<p>나머지정리를 외우는 대신 “어떤 값을 넣으면 몫이 사라지는가”를 먼저 떠올려 보자. 그 질문 하나로 계산의 절반이 줄어든다.</p>
+
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>인수분해·고차방정식 카드로 복습하기</strong>공통수학1의 ‘항등식과 나머지정리’, ‘여러 가지 방정식’ 카드에서 원리와 확인 퀴즈를 볼 수 있습니다.</p>
+      <a class="kr-btn" href="../math/ask/index.html">개념 카드로 보기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./math-ask-complex-number.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathAsk</span>
+        <h3>허수 i는 왜 만들었나 — 수의 범위를 넓히는 순서</h3>
+        <p>x² = −1에 답이 없을 때 수학이 하는 일. 복소수의 탄생과 계산 규칙을 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./math-factorization.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathRoot</span>
+        <h3>인수분해는 왜 ‘해체’인가 — 곱으로 바꾸면 보이는 것</h3>
+        <p>인수분해는 복잡한 다항식을 곱으로 쪼개는 작업입니다. 공식과 근의 관계로 원리를 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<footer class="kr-footer">
+  <div class="kr-footer__links">
+    <a href="../about.html">소개</a>
+    <a href="../terms.html">이용약관</a>
+    <a href="../privacy.html">개인정보처리방침</a>
+    <a href="../contact.html">문의</a>
+  </div>
+  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
+  <p class="kr-footer__note">지식뿌리는 국어·영어·한자·사회·과학·수학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다. 이 칼럼은 『수학에게 물어봐』 시리즈의 장 구성을 바탕으로 편집부가 다시 쓴 해설입니다.</p>
+</footer>
+</body>
+</html>

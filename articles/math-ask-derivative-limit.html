@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>미분계수는 평균변화율의 극한 — ‘지금 이 순간’을 재는 방법 | 지식뿌리 칼럼</title>
+<meta name="description" content="속력은 거리를 시간으로 나눈 값인데, 지금 이 순간에는 시간이 흐르지 않습니다. 그 모순을 푸는 장치가 극한이고, 그 결과가 접선의 기울기입니다.">
+<meta name="keywords" content="미분계수, 평균변화율, 접선의 기울기, 도함수, 미분가능, 연속, 미적분">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/math-ask-derivative-limit.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="미분계수는 평균변화율의 극한 — ‘지금 이 순간’을 재는 방법 | 지식뿌리 칼럼">
+<meta property="og:description" content="속력은 거리를 시간으로 나눈 값인데, 지금 이 순간에는 시간이 흐르지 않습니다. 그 모순을 푸는 장치가 극한이고, 그 결과가 접선의 기울기입니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/math-ask-derivative-limit.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="미분계수는 평균변화율의 극한 — ‘지금 이 순간’을 재는 방법 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="속력은 거리를 시간으로 나눈 값인데, 지금 이 순간에는 시간이 흐르지 않습니다. 그 모순을 푸는 장치가 극한이고, 그 결과가 접선의 기울기입니다.">
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"미분계수는 평균변화율의 극한 — ‘지금 이 순간’을 재는 방법","description":"속력은 거리를 시간으로 나눈 값인데, 지금 이 순간에는 시간이 흐르지 않습니다. 그 모순을 푸는 장치가 극한이고, 그 결과가 접선의 기울기입니다.",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-ask-derivative-limit.html"}}
+</script>
+</head>
+<body class="kr">
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="../index.html">홈</a>
+      <a href="../articles/index.html" aria-current="page">지식 칼럼</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+<main class="kr-wrap">
+  <article class="kr-article" style="--kr-accent:#f1c40f;--kr-accent-soft:#f1c40f24">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="../math/ask/index.html#card-calculus1-5" style="color:#f1c40f;background:#f1c40f18;border-color:#f1c40f44">수학 개념 · 미적분Ⅰ</a>
+      <h1>미분계수는 평균변화율의 극한 — ‘지금 이 순간’을 재는 방법</h1>
+      <p>속력은 거리를 시간으로 나눈 값인데, 지금 이 순간에는 시간이 흐르지 않습니다. 그 모순을 푸는 장치가 극한이고, 그 결과가 접선의 기울기입니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
+      <span>약 4분</span><span>·</span>
+      <span>1,686자</span>
+    </div>
+    <div class="kr-prose">
+
+<p>자동차 계기판은 “지금 이 순간”의 속력을 보여 준다. 그런데 속력은 거리를 시간으로 나눈 값이다. 지금 이 순간에는 시간이 흐르지 않으므로 나눌 것이 없다. 이 모순을 해결하는 장치가 <strong>극한</strong>이고, 그 결과가 미분계수다. 미분은 어려운 계산이 아니라 “순간을 재는 방법”이다.</p>
+
+<h2>1. 평균변화율은 할선의 기울기</h2>
+<p>구간 [a, a + h]에서 함수 f의 평균변화율은 (f(a + h) − f(a)) / h다. 그래프에서는 두 점 (a, f(a))와 (a + h, f(a + h))를 잇는 직선의 기울기, 즉 할선의 기울기다. h가 크면 두 점이 멀리 떨어져 있어 “평균”의 성격이 강하고, h가 작으면 두 점이 가까워져 “그 근처”의 변화를 말하게 된다.</p>
+
+<h2>2. h를 0으로 보내면 접선이 된다</h2>
+<p>h를 한없이 0에 가깝게 보내면 할선은 곡선에 접하는 직선으로 다가간다. 그 극한값이 미분계수다.</p>
+<p style="text-align:center"><strong>f′(a) = lim (f(a + h) − f(a)) / h</strong></p>
+<p>f(x) = x², a = 3인 경우를 계산해 보자. f(3 + h) − f(3) = (9 + 6h + h²) − 9 = 6h + h²이고, 이를 h로 나누면 6 + h다. h → 0이면 6에 가까워진다. 그래서 f′(3) = 6이다. 이 값은 x = 3에서 곡선에 그은 접선의 기울기이자, 그 순간의 변화율이다.</p>
+
+<h2>3. 도함수는 미분계수를 만드는 함수</h2>
+<p>점마다 미분계수를 정의로 구하면 손목이 남아나지 않는다. 그래서 모든 x에 대해 미분계수를 한꺼번에 알려 주는 함수를 만든다. 그것이 도함수 f′(x)다. f(x) = x²이면 f′(x) = 2x이고, 여기에 3을 넣으면 위에서 구한 6이 나온다. 지수가 앞으로 내려오는 규칙 (xⁿ)′ = nxⁿ⁻¹도 같은 원리에서 나온다. (x + h)ⁿ을 전개했을 때 h의 1차 항이 n·xⁿ⁻¹·h이고, 나머지 항은 h² 이상이라 h로 나누면 0으로 가기 때문이다.</p>
+
+<h2>4. 접선의 방정식으로 바로 이어진다</h2>
+<p>기울기와 지나는 점 하나만 있으면 직선이 정해진다. 접선의 기울기는 f′(a), 지나는 점은 (a, f(a))이므로 접선의 방정식은 y − f(a) = f′(a)(x − a)다. f(x) = x², a = 3이면 y − 9 = 6(x − 3), 즉 y = 6x − 9다. 미분이 “도구만 있고 쓸 데를 모르겠다”는 느낌이 드는 순간은 대개 이 연결을 놓쳤을 때다.</p>
+
+<h2>5. 미분가능하면 연속, 그러나 반대는 아니다</h2>
+<p>미분계수가 존재하려면 좌미분계수와 우미분계수가 같아야 한다. 뾰족하게 꺾인 점에서는 왼쪽에서 오는 기울기와 오른쪽에서 오는 기울기가 달라 하나로 정할 수 없다. 그래서 |x|는 x = 0에서 연속이지만 미분가능하지 않다. 반대로 미분가능하면 반드시 연속이다. 이 방향은 한쪽만 성립한다는 점이 시험의 단골 포인트다.</p>
+
+<div class="kr-callout"><strong>기억 포인트</strong>미분계수는 평균변화율의 극한이고, 그래프에서는 접선의 기울기다. 구간을 줄이는 이미지 하나로 정의·도함수·접선이 모두 연결된다.</div>
+
+<h2>6. 정리</h2>
+<ul>
+  <li>평균변화율은 할선의 기울기, 미분계수는 그 극한이다.</li>
+  <li>미분계수는 그 점에서의 접선의 기울기다.</li>
+  <li>도함수는 모든 점의 미분계수를 한꺼번에 주는 함수다.</li>
+  <li>접선은 기울기 f′(a)와 점 (a, f(a))로 정해진다.</li>
+  <li>미분가능하면 연속이지만, 연속이라고 미분가능한 것은 아니다.</li>
+</ul>
+<p>미분을 “공식을 대입하는 계산”으로만 배우면 응용 문제에서 막힌다. 어떤 순간의 변화를 재고 싶은지, 그 순간을 어떻게 극한으로 표현하는지를 먼저 생각하면 계산은 뒤따라온다.</p>
+
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>미분계수 카드로 복습하기</strong>미적분Ⅰ의 ‘미분계수’, ‘도함수와 미분법’ 카드에서 정의와 계산 원리를 확인해 보세요.</p>
+      <a class="kr-btn" href="../math/ask/index.html">개념 카드로 보기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./math-ask-definite-integral.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathAsk</span>
+        <h3>정적분은 왜 넓이인가 — F(b) − F(a)에 담긴 뜻</h3>
+        <p>가는 띠로 쪼개 더한 값이 미분의 역과정으로 계산되는 이유를 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./math-integral.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathRoot</span>
+        <h3>적분은 왜 ‘쌓는다’는 뜻인가 — 구분구적법에서 미적분 기본정리까지</h3>
+        <p>적분의 원리와 미분과의 연결을 정리한 기존 칼럼입니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<footer class="kr-footer">
+  <div class="kr-footer__links">
+    <a href="../about.html">소개</a>
+    <a href="../terms.html">이용약관</a>
+    <a href="../privacy.html">개인정보처리방침</a>
+    <a href="../contact.html">문의</a>
+  </div>
+  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
+  <p class="kr-footer__note">지식뿌리는 국어·영어·한자·사회·과학·수학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다. 이 칼럼은 『수학에게 물어봐』 시리즈의 장 구성을 바탕으로 편집부가 다시 쓴 해설입니다.</p>
+</footer>
+</body>
+</html>

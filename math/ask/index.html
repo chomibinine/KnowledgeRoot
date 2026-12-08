@@ -1,0 +1,2119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>수학에게 물어봐 — 고교 수학 5과목 개념·원리·퀴즈 | 지식뿌리</title>
+<meta name="description" content="공통수학1·공통수학2·대수·확률과 통계·미적분Ⅰ의 핵심 개념 61개를 ‘왜 필요한가 → 왜 성립하는가 → 어디에 쓰나’ 순서로 정리했습니다. 개념 카드와 확인 퀴즈로 고교 수학의 뿌리를 잡으세요.">
+<meta name="keywords" content="수학에게 물어봐, 고교 수학 개념, 공통수학1, 공통수학2, 대수, 확률과 통계, 미적분, 수학 원리, 수학 개념 정리">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/math/ask/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="수학에게 물어봐 — 고교 수학 5과목 개념·원리·퀴즈 | 지식뿌리">
+<meta property="og:description" content="공통수학1·공통수학2·대수·확률과 통계·미적분Ⅰ의 핵심 개념 61개를 개념 카드와 확인 퀴즈로 정리했습니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/math/ask/index.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"수학에게 물어봐 — 고교 수학 5과목","description":"공통수학1·공통수학2·대수·확률과 통계·미적분Ⅰ의 핵심 개념 61개를 개념·원리·활용 순서로 정리한 학습 페이지입니다.","inLanguage":"ko","url":"https://knowledge-root.vercel.app/math/ask/index.html","isPartOf":{"@type":"WebSite","name":"지식뿌리","url":"https://knowledge-root.vercel.app/"}}
+</script>
+<style>
+  :root { --ask-accent: #f1c40f; --ask-soft: rgba(241, 196, 15, 0.12); --ask-line: rgba(241, 196, 15, 0.28); }
+
+  .ask-wrap { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padding: 0 20px 72px; }
+
+  .ask-hero { padding: 56px 0 26px; text-align: center; }
+  .ask-hero h1 { margin: 0 0 12px; font-size: 2.3rem; line-height: 1.28; font-weight: 900; letter-spacing: -1.2px;
+    background: linear-gradient(180deg, #fff 0%, #d8d2ab 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .ask-hero p { margin: 0 auto; max-width: 640px; color: var(--kr-muted); font-size: 1rem; }
+  .ask-hero__meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+  .ask-hero__meta span { font-size: 0.76rem; font-weight: 700; color: #d9cf94; background: var(--ask-soft);
+    border: 1px solid var(--ask-line); padding: 5px 12px; border-radius: 999px; }
+
+  .ask-tabs { display: flex; gap: 6px; padding: 6px; margin: 8px 0 26px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    background: rgba(255,255,255,0.035); border: 1px solid var(--kr-border); border-radius: 999px; scrollbar-width: none; }
+  .ask-tabs::-webkit-scrollbar { display: none; }
+  .ask-tab { flex: 1 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap;
+    padding: 11px 16px; border: 0; border-radius: 999px; background: transparent; cursor: pointer;
+    color: var(--kr-muted); font-family: inherit; font-size: 0.92rem; font-weight: 800; letter-spacing: -0.3px;
+    transition: background .2s, color .2s; }
+  .ask-tab:hover { color: #fff; background: rgba(255,255,255,0.05); }
+  .ask-tab.is-active { background: var(--ask-accent); color: #17140a; box-shadow: 0 8px 24px -12px rgba(241,196,15,0.9); }
+  .ask-tab__count { font-size: 0.72rem; font-weight: 900; padding: 1px 7px; border-radius: 999px;
+    background: rgba(255,255,255,0.12); color: inherit; }
+  .ask-tab.is-active .ask-tab__count { background: rgba(0,0,0,0.16); }
+
+  .ask-panel { display: none; }
+  .ask-panel.is-active { display: block; animation: askFade .28s ease both; }
+  @keyframes askFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+  .ask-panel__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    padding: 20px 22px; margin-bottom: 18px; background: var(--kr-surface); border: 1px solid var(--kr-border); border-radius: 20px; }
+  .ask-panel__book { margin: 0 0 4px; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.6px; color: #b9ae74; text-transform: uppercase; }
+  .ask-panel__title { margin: 0 0 6px; font-size: 1.5rem; font-weight: 900; letter-spacing: -0.6px; }
+  .ask-panel__tag { margin: 0; color: var(--kr-muted); font-size: 0.9rem; }
+  .ask-quiz-btn { flex: 0 0 auto; padding: 12px 20px; border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--ask-accent); color: #17140a; font-family: inherit; font-size: 0.9rem; font-weight: 900; }
+  .ask-quiz-btn:hover { filter: brightness(1.06); }
+
+  .ask-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+  .ask-card { background: var(--kr-surface); border: 1px solid var(--kr-border); border-radius: 18px; overflow: hidden;
+    transition: border-color .22s, background .22s; }
+  .ask-card:hover { border-color: rgba(241,196,15,0.32); }
+  .ask-card[open] { background: var(--kr-surface-2); border-color: var(--ask-line); }
+  .ask-card__sum { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; cursor: pointer; list-style: none; }
+  .ask-card__sum::-webkit-details-marker { display: none; }
+  .ask-card__no { flex: 0 0 auto; width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 10px; background: var(--ask-soft); border: 1px solid var(--ask-line); color: var(--ask-accent);
+    font-size: 0.8rem; font-weight: 900; margin-top: 1px; }
+  .ask-card__head { display: block; flex: 1 1 auto; min-width: 0; }
+  .ask-card__title { margin: 0 0 4px; font-size: 1.08rem; font-weight: 800; letter-spacing: -0.4px; line-height: 1.4; color: #fff; }
+  .ask-card__lead { display: block; color: var(--kr-muted); font-size: 0.87rem; line-height: 1.55; }
+  .ask-card__formula { display: inline-block; margin-top: 9px; padding: 5px 10px; border-radius: 8px;
+    background: rgba(241,196,15,0.08); border: 1px solid rgba(241,196,15,0.22); color: #f4d782;
+    font-family: "Times New Roman", Georgia, serif; font-style: italic; font-size: 0.88rem; line-height: 1.5;
+    overflow-wrap: anywhere; }
+  .ask-card__toggle { flex: 0 0 auto; position: relative; width: 22px; height: 22px; margin-top: 6px; }
+  .ask-card__toggle::before, .ask-card__toggle::after { content: ''; position: absolute; background: #8b93a1; border-radius: 2px; transition: transform .2s; }
+  .ask-card__toggle::before { top: 10px; left: 4px; width: 14px; height: 2px; }
+  .ask-card__toggle::after { top: 4px; left: 10px; width: 2px; height: 14px; }
+  .ask-card[open] .ask-card__toggle::after { transform: scaleY(0); }
+  .ask-card__body { padding: 2px 20px 20px 68px; }
+  .ask-card__block { margin-bottom: 14px; }
+  .ask-card__block h4 { margin: 0 0 5px; font-size: 0.76rem; font-weight: 900; letter-spacing: 0.4px; color: #b9ae74; }
+  .ask-card__block p { margin: 0; color: #d5dbe3; font-size: 0.94rem; line-height: 1.78; }
+  .ask-card__tip { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--ask-soft);
+    border: 1px solid rgba(241,196,15,0.2); color: #f3e6b0; font-size: 0.88rem; line-height: 1.6; }
+  .ask-card__tip strong { color: var(--ask-accent); margin-right: 6px; }
+
+  .ask-index { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--kr-border); }
+  .ask-index h2 { margin: 24px 0 6px; font-size: 1.24rem; font-weight: 900; letter-spacing: -0.5px; }
+  .ask-index__note { color: var(--kr-muted); font-size: 0.9rem; margin: 0 0 22px; }
+  .ask-index__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px 26px; }
+  .ask-index__col h3 { margin: 0 0 10px; font-size: 1rem; font-weight: 900; color: #fff; }
+  .ask-index__col h3 small { font-size: 0.76rem; font-weight: 600; color: var(--kr-dim); margin-left: 4px; }
+  .ask-index__col ul { margin: 0; padding-left: 18px; }
+  .ask-index__col li { margin-bottom: 7px; color: #b8c0cc; font-size: 0.87rem; line-height: 1.6; }
+  .ask-index__col li strong { color: #eceff3; font-weight: 700; }
+
+  /* 퀴즈 */
+  .ask-quiz { position: fixed; inset: 0; z-index: 300; display: none; align-items: center; justify-content: center; padding: 18px;
+    background: rgba(6,7,11,0.9); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .ask-quiz.is-open { display: flex; }
+  .ask-quiz__box { width: 100%; max-width: 620px; max-height: 90vh; overflow-y: auto; padding: 26px 24px 24px;
+    background: #0f1118; border: 1px solid var(--kr-border); border-radius: 24px; box-shadow: 0 30px 80px -30px #000; }
+  .ask-quiz__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  .ask-quiz__label { font-size: 0.74rem; font-weight: 900; letter-spacing: 0.6px; color: #b9ae74; text-transform: uppercase; }
+  .ask-quiz__close { border: 0; background: transparent; color: var(--kr-muted); font-size: 1.4rem; line-height: 1; cursor: pointer; padding: 2px 6px; }
+  .ask-quiz__bar { height: 4px; border-radius: 999px; background: rgba(255,255,255,0.08); overflow: hidden; margin-bottom: 20px; }
+  .ask-quiz__bar i { display: block; height: 100%; width: 0; background: var(--ask-accent); transition: width .3s; }
+  .ask-quiz__q { margin: 0 0 6px; font-size: 1.02rem; font-weight: 800; line-height: 1.55; color: #fff; }
+  .ask-quiz__prompt { margin: 0 0 18px; padding: 16px 18px; border-radius: 14px; background: var(--ask-soft);
+    border: 1px solid rgba(241,196,15,0.22); color: #f3e6b0; font-size: 0.95rem; line-height: 1.7; overflow-wrap: anywhere; }
+  .ask-quiz__opts { display: flex; flex-direction: column; gap: 9px; }
+  .ask-quiz__opt { text-align: left; padding: 14px 16px; border-radius: 13px; background: rgba(255,255,255,0.04);
+    border: 1px solid var(--kr-border); color: #e3e8ee; font-family: inherit; font-size: 0.95rem; font-weight: 700; cursor: pointer;
+    transition: background .18s, border-color .18s; }
+  .ask-quiz__opt:hover:not(:disabled) { background: rgba(255,255,255,0.08); border-color: rgba(241,196,15,0.35); }
+  .ask-quiz__opt.is-correct { background: rgba(46,204,113,0.16); border-color: #2ecc71; color: #b7f5cf; }
+  .ask-quiz__opt.is-wrong { background: rgba(231,76,60,0.16); border-color: #e74c3c; color: #ffc4bb; }
+  .ask-quiz__opt:disabled { cursor: default; }
+  .ask-quiz__feedback { margin: 16px 0 0; font-size: 0.9rem; line-height: 1.65; color: var(--kr-muted); min-height: 22px; }
+  .ask-quiz__feedback strong { color: #fff; }
+  .ask-quiz__next { margin-top: 16px; width: 100%; padding: 14px; border: 0; border-radius: 14px; cursor: pointer;
+    background: var(--ask-accent); color: #17140a; font-family: inherit; font-size: 0.96rem; font-weight: 900; display: none; }
+  .ask-quiz__next.is-show { display: block; }
+  .ask-quiz__result { text-align: center; padding: 10px 0 4px; }
+  .ask-quiz__result .score { font-size: 3.2rem; font-weight: 900; color: var(--ask-accent); line-height: 1; }
+  .ask-quiz__result p { color: var(--kr-muted); margin: 10px 0 22px; }
+  .ask-quiz__actions { display: flex; gap: 10px; }
+  .ask-quiz__actions button { flex: 1; padding: 14px; border-radius: 14px; font-family: inherit; font-weight: 900; cursor: pointer; font-size: 0.94rem; }
+  .ask-quiz__again { border: 0; background: var(--ask-accent); color: #17140a; }
+  .ask-quiz__quit { border: 1px solid var(--kr-border); background: transparent; color: #cfd6df; }
+
+  @media (max-width: 640px) {
+    .ask-wrap { padding: 0 14px 56px; }
+    .ask-hero h1 { font-size: 1.72rem; }
+    .ask-tabs { border-radius: 16px; }
+    .ask-tab { font-size: 0.86rem; padding: 10px 13px; }
+    .ask-panel__head { padding: 16px 18px; }
+    .ask-quiz-btn { width: 100%; }
+    .ask-card__sum { padding: 15px 15px; gap: 11px; }
+    .ask-card__body { padding: 2px 16px 18px 16px; }
+    .ask-quiz__box { padding: 22px 18px 20px; }
+  }
+</style>
+</head>
+<body class="kr">
+
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="../../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="../../index.html">홈</a>
+      <a href="../../articles/index.html">지식 칼럼</a>
+      <a href="../../about.html">소개</a>
+      <a href="../../contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+
+<header class="ask-hero">
+  <span class="kr-eyebrow" style="color:#f1c40f;background:#f1c40f16;border-color:#f1c40f44">고교 수학 5과목</span>
+  <h1>수학에게 물어봐</h1>
+  <p>공식을 외우기 전에 “왜 이 개념이 필요하고, 왜 성립하며, 어디에 쓰이는지”부터 확인하세요. 5권의 개념을 과목별 카드와 확인 퀴즈로 정리했습니다.</p>
+  <div class="ask-hero__meta">
+    <span>개념 61개</span><span>5개 과목</span><span>개념 카드 + 확인 퀴즈</span>
+  </div>
+</header>
+
+<main class="ask-wrap">
+
+  <div class="ask-tabs" role="tablist" aria-label="과목 선택">
+      <button class="ask-tab is-active" role="tab" id="tab-common1" aria-controls="panel-common1" aria-selected="true" data-tab="common1" tabindex="0">공통수학1<span class="ask-tab__count">10</span></button>
+      <button class="ask-tab" role="tab" id="tab-common2" aria-controls="panel-common2" aria-selected="false" data-tab="common2" tabindex="-1">공통수학2<span class="ask-tab__count">8</span></button>
+      <button class="ask-tab" role="tab" id="tab-algebra" aria-controls="panel-algebra" aria-selected="false" data-tab="algebra" tabindex="-1">대수<span class="ask-tab__count">11</span></button>
+      <button class="ask-tab" role="tab" id="tab-probstat" aria-controls="panel-probstat" aria-selected="false" data-tab="probstat" tabindex="-1">확률과 통계<span class="ask-tab__count">14</span></button>
+      <button class="ask-tab" role="tab" id="tab-calculus1" aria-controls="panel-calculus1" aria-selected="false" data-tab="calculus1" tabindex="-1">미적분Ⅰ<span class="ask-tab__count">18</span></button>
+  </div>
+
+    <section class="ask-panel is-active" id="panel-common1" role="tabpanel" aria-labelledby="tab-common1">
+      <div class="ask-panel__head">
+        <div>
+          <p class="ask-panel__book">수학에게 물어봐 · 공통수학 1</p>
+          <h2 class="ask-panel__title">공통수학1</h2>
+          <p class="ask-panel__tag">식과 방정식의 뼈대 — 다항식에서 행렬까지</p>
+        </div>
+        <button class="ask-quiz-btn" data-quiz="common1">확인 퀴즈 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="ask-grid">
+        <details class="ask-card" id="card-common1-1">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">01</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">다항식의 연산</h3>
+              <span class="ask-card__lead">식 다듬기의 출발선 — 내림차순 정리, 사칙연산, 곱셈 공식, 다항식의 나눗셈</span>
+              <span class="ask-card__formula">(a + b)² = a² + 2ab + b² · A = BQ + R</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>서랍이 뒤죽박죽이면 무엇이 어디 있는지 몰라 매번 뒤지게 된다. 다항식도 항이 흩어져 있으면 같은 짝(동류항)을 찾기 어렵고 계산할 때마다 하나씩 빠뜨린다. 그래서 모든 계산은 차수가 높은 항부터 줄을 세우는 내림차순 정리에서 시작한다. 정리하기 → 계산하기 → 공식으로 줄이기 → 나누기, 이 네 단계가 이 장의 전부다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>곱셈 공식은 분배법칙을 여러 번 적용한 결과를 미리 묶어 둔 것이다. (a + b)² = a² + 2ab + b²의 가운데 항 2ab는 a와 b가 서로 한 번씩 짝지어 나오는 경우의 수다. (a + b)(a − b)에서는 두 짝이 서로 지워져 가운데 항이 사라진다. 다항식의 나눗셈도 A = BQ + R(나머지의 차수 &lt; 나누는 식의 차수)로 적으면 몫과 나머지의 구조가 그대로 드러난다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>방정식·부등식·함수 단원의 모든 계산이 여기서 출발한다. 인수분해는 곱셈 공식을 오른쪽에서 왼쪽으로 읽는 일이고, 조립제법은 다항식의 나눗셈을 계수만으로 줄인 계산이다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 내림차순으로 줄을 세우면 계산이 절반으로 줄어든다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-2">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">02</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">항등식과 나머지정리</h3>
+              <span class="ask-card__lead">고차식을 쪼개는 열쇠 — 미정계수법, 나머지·인수정리, 조립제법</span>
+              <span class="ask-card__formula">f(x) = (x − a)Q(x) + f(a)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>고차식을 인수분해하려면 먼저 무엇으로 나누어떨어지는지를 알아야 한다. 그때마다 세로셈으로 나누는 대신, x = a를 대입해 나머지를 곧바로 얻는 지름길이 나머지정리다. 계수가 미지수로 남은 식은 문자에 무엇을 넣어도 성립하는 항등식의 성질을 이용해, 양변의 계수를 비교하거나 편한 값을 대입해 계수를 찾는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>f(x) = (x − a)Q(x) + R에서 x = a를 넣으면 (a − a)Q(a) = 0이 되어 R = f(a)만 남는다. 몫이 통째로 사라지는 것이 핵심이다. 나머지가 0이면 f(a) = 0이고, 이는 (x − a)가 인수라는 뜻이므로 인수정리로 이어진다. 조립제법은 이 나눗셈을 계수만 내려 쓰는 표 계산으로 압축한 것이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>삼차·사차방정식의 인수 찾기, 복이차식 분해, 그래프의 x절편 찾기까지 이어진다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> x = a를 넣으면 몫이 사라지고 나머지만 남는다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-3">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">03</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">인수분해</h3>
+              <span class="ask-card__lead">펼친 식을 다시 알맹이로 — 공식, 치환, 인수정리를 이용한 고차식, 복이차식</span>
+              <span class="ask-card__formula">묶기 → 공식 → 치환 → 인수정리</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>전개는 누구나 할 수 있지만 인수분해는 거꾸로 가야 해서 막막하다. 비빔밥에 섞인 재료를 도로 골라내는 일과 같다. 그래서 순서가 필요하다. 공통인수로 묶고, 곱셈 공식을 오른쪽에서 왼쪽으로 읽고, 반복되는 덩어리는 한 문자로 치환하고, 그래도 안 되면 인수정리로 근 하나를 찾아 차수를 낮춘다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>인수분해가 힘을 갖는 이유는 곱이 0이면 각 인수가 0이라는 성질 때문이다. 식을 곱의 꼴로 바꾸는 순간 방정식의 해가 각 인수에서 바로 읽힌다. 복이차식 x⁴ + ax² + b는 x²을 t로 치환해 이차식으로 낮춘 뒤 다시 되돌린다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>방정식·부등식 풀이의 첫 단계이며, 약분과 통분이 필요한 유리식 계산의 기본이 된다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 인수분해 결과는 반드시 전개해서 검산한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-4">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">04</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">복소수</h3>
+              <span class="ask-card__lead">제곱해서 음수가 되는 세계 — 허수단위 i, 사칙연산, 켤레복소수, i의 거듭제곱</span>
+              <span class="ask-card__formula">i² = −1 · (a + bi)(a − bi) = a² + b²</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>x² = −1처럼 실수 안에서 답이 없는 방정식이 있다. 수학은 답 없는 문제를 남겨 두지 않고 수의 범위를 넓힌다. x² = −1을 만족하는 새 수 i를 약속하면 모든 이차방정식이 해를 갖는다. 허수단위 i는 있으면 편한 수가 아니라, 없으면 방정식의 이야기가 끝나지 않는 수로 등장했다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>계산 규칙은 새로 외우지 않는다. i를 문자처럼 계산하다가 i²이 나오면 −1로 바꾸기만 하면 된다. 분모에 허수가 있으면 켤레복소수를 곱해 분모를 실수로 만든다. (a + bi)(a − bi) = a² + b²이므로 분모가 실수가 된다. i의 거듭제곱은 i, −1, −i, 1 네 가지가 반복된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>이차방정식의 허근과 판별식, 고차방정식의 ω 계산으로 이어진다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> i는 문자처럼 계산하고, i²이 나오면 −1로 바꾼다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-5">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">05</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">이차방정식</h3>
+              <span class="ask-card__lead">근의 성질과 식의 구조 — 근의 공식, 판별식, 근과 계수의 관계</span>
+              <span class="ask-card__formula">x = (−b ± √(b² − 4ac)) / 2a · D = b² − 4ac · α + β = −b/a, αβ = c/a</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>인수분해가 되지 않는 이차방정식을 만나면 손을 놓게 된다. 근의 공식은 완전제곱식을 강제로 만들어 어떤 이차방정식도 풀게 해 준다. 더 나아가 근을 구하지 않고도 근의 종류는 판별식이, 근의 합과 곱은 근과 계수의 관계가 알려 준다. 풀지 않고도 아는 세 가지 도구가 이 장의 핵심이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>ax² + bx + c = 0의 양변을 a로 나누고 (x + b/2a)² = (b² − 4ac)/4a² 꼴로 만들면 근의 공식이 나온다. 근호 안의 b² − 4ac가 판별식 D이고, D의 부호가 √D의 성질을 정하므로 근의 종류가 결정된다. 또 ax² + bx + c = a(x − α)(x − β)를 전개해 계수를 비교하면 α + β = −b/a, αβ = c/a가 나온다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>이차함수의 x축 교점, 고차방정식의 인수 찾기, 최대·최소 문제의 경계값 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 풀지 않고 알 수 있다 — 판별식과 근과 계수의 관계가 지름길이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-6">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">06</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">이차방정식과 이차함수</h3>
+              <span class="ask-card__lead">포물선과 직선의 만남 — 그래프, 교점과 판별식, 꼭짓점과 최대·최소</span>
+              <span class="ask-card__formula">D의 부호 = 교점의 개수 · y = a(x − p)² + q</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>이차방정식과 이차함수는 같은 이야기를 식으로 하느냐 그림으로 하느냐의 차이다. 이차방정식의 근은 그래프가 x축과 만나는 점의 x좌표다. 직선과의 만남도 두 식을 연립해 만든 이차방정식의 판별식으로 읽는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>교점은 두 식의 y값이 같아지는 x이므로 연립하면 이차방정식이 되고, 그 근의 개수가 곧 교점의 개수다. 그래서 D &gt; 0이면 두 점에서 만나고, D = 0이면 접하며, D &lt; 0이면 만나지 않는다. 꼭짓점 꼴 y = a(x − p)² + q로 고치면 최대·최소가 바로 보이고, 구간이 정해지면 꼭짓점이 구간 안인지 밖인지로 답이 갈린다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>포물선의 위치 관계, 구간별 최댓값·최솟값, 실생활 최적화 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 그래프의 만남은 판별식으로 — D의 부호가 교점의 개수다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-7">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">07</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">여러 가지 방정식</h3>
+              <span class="ask-card__lead">차수와 문자를 다듬는 힘 — 삼·사차방정식, 복이차방정식, x³ = 1의 허근, 연립방정식</span>
+              <span class="ask-card__formula">인수분해 · 치환 · ω³ = 1, ω² + ω + 1 = 0</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>삼차·사차방정식에는 근의 공식을 실전에서 쓰지 않는다. 대신 차수를 낮추는 길이 있다. 곰을 한 마리씩 잡듯 인수분해로 낮은 차수로 쪼개면 이미 아는 방법으로 풀린다. 인수분해의 열쇠는 인수정리와 조립제법이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>곱이 0이면 각 인수가 0이라는 성질이 차수를 낮추는 근거다. 복이차방정식은 x²을 t로 두어 이차방정식으로 바꾼다. x³ = 1은 (x − 1)(x² + x + 1) = 0으로 쪼개지고, 허근 ω는 ω³ = 1, ω² + ω + 1 = 0, ω³ⁿ = 1의 주기성을 갖는다. 연립방정식은 한 문자를 소거해 차수를 낮춘다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>고차함수의 x절편, ω를 이용한 식 값 계산, 연립방정식의 해 구하기에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 높은 차수는 쪼개서 푼다 — 인수정리와 조립제법으로 차수를 낮춘다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-8">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">08</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">여러 가지 부등식</h3>
+              <span class="ask-card__lead">경계와 그래프의 위·아래 — 일차·연립·절댓값·이차부등식</span>
+              <span class="ask-card__formula">음수를 곱하면 부등호 방향이 바뀐다 · x² − 4x + 3 &lt; 0 ⇔ 1 &lt; x &lt; 3</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>부등식은 방정식에 부등호 하나를 더한 것처럼 보이지만 답의 성격이 다르다. 방정식의 답은 점이고 부등식의 답은 범위다. 범위는 수직선에 그려야 빠뜨리지 않고, 음수를 곱하거나 나눌 때 부등호 방향이 뒤집히는 함정을 따로 챙겨야 한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>이차부등식은 그래프가 x축 위에 있는지 아래에 있는지로 읽는다. 인수분해해 근을 경계로 잡고, 위로 볼록인지 아래로 볼록인지에 따라 부호가 바뀌는 구간을 정한다. 절댓값 부등식은 |x|의 정의로 경우를 나누거나 양변을 제곱한다. 모든 실수에서 성립한다는 것은 그래프가 x축과 만나지 않는다는 뜻이므로 판별식이 등장한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>정의역 결정, 함수의 부호 조사, 항상 성립 조건(판별식) 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 답은 범위 — 수직선에 그려서 확인한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-9">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">09</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">경우의 수</h3>
+              <span class="ask-card__lead">세는 기준과 연결의 힘 — 합의 법칙, 곱의 법칙, 순열, 조합</span>
+              <span class="ask-card__formula">또는 → m + n · 차례로 → m × n · ₙCᵣ = ₙPᵣ / r!</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>경우의 수는 무작정 세면 반드시 빠뜨리거나 겹친다. 그래서 세는 기준이 필요하다. 동시에 일어나지 않는 일은 더하고, 이어서 일어나는 일은 곱한다. 줄을 세우는 것(순열)과 뽑기만 하는 것(조합)은 순서가 답을 바꾸느냐로 갈린다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>합의 법칙은 갈림길, 곱의 법칙은 이어지는 단계라는 그림으로 이해된다. 순열은 자리를 하나씩 채우는 곱의 법칙을 기호로 줄인 것이고, 조합은 같은 r개를 줄 세우는 r!가지가 모두 같은 경우이므로 순열을 r!로 나눈 것이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>확률의 분자와 분모를 세는 도구이고, 이항정리와 이항분포의 계수로 이어진다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 하나만 하면 끝이면 더하고, 둘 다 해야 끝이면 곱한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common1-10">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">10</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">행렬</h3>
+              <span class="ask-card__lead">가로줄과 세로줄의 격자 — 행렬의 뜻, 상등, 덧셈·뺄셈·실수배, 곱셈, 단위행렬</span>
+              <span class="ask-card__formula">같은 자리끼리 ± · 곱셈은 행 × 열 · AI = IA = A</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>숫자가 많아지면 하나씩 계산하기 어렵다. 가격표와 판매량처럼 표와 표를 곱해 총액을 한 번에 구하려고 만든 도구가 행렬이다. 그래서 덧셈은 같은 자리끼리, 곱셈은 행과 열을 맞춰 계산하도록 약속했다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>행렬의 덧셈은 같은 자리의 성분끼리, 곱셈은 왼쪽 행렬의 행과 오른쪽 행렬의 열을 차례로 곱해 더한다. 이 약속 때문에 곱셈에서 교환법칙이 성립하지 않는 경우가 생긴다. 단위행렬 I은 곱해도 상대를 바꾸지 않는 항등원이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>연립일차방정식의 표현, 도형의 이동(일차변환), 공통수학2와 선형대수로 이어진다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 행렬은 숫자의 표 — 같은 자리끼리, 곱셈은 행 × 열이다.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="ask-panel" id="panel-common2" role="tabpanel" aria-labelledby="tab-common2" hidden>
+      <div class="ask-panel__head">
+        <div>
+          <p class="ask-panel__book">수학에게 물어봐 · 공통수학 2</p>
+          <h2 class="ask-panel__title">공통수학2</h2>
+          <p class="ask-panel__tag">도형과 논리의 언어 — 좌표에서 함수까지</p>
+        </div>
+        <button class="ask-quiz-btn" data-quiz="common2">확인 퀴즈 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="ask-grid">
+        <details class="ask-card" id="card-common2-1">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">01</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">평면좌표</h3>
+              <span class="ask-card__lead">도형을 수로 다루는 첫걸음 — 두 점 사이의 거리, 내분점·외분점, 무게중심</span>
+              <span class="ask-card__formula">AB = √((x₂−x₁)² + (y₂−y₁)²) · 내분 (mx₂ + nx₁)/(m + n)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>도형은 그림이라서 길이와 위치를 눈으로 어림할 수밖에 없었다. 점마다 (x, y)라는 주소를 붙이면 사정이 달라진다. 두 점 사이의 거리, 선분을 나누는 점, 삼각형의 무게중심이 모두 계산으로 나온다. 좌표평면은 도형을 수의 언어로 번역하는 사전이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>두 점 사이의 거리는 가로 차이와 세로 차이를 직각삼각형의 두 변으로 보고 피타고라스 정리를 적용한 것이다. 내분점은 두 점을 m : n의 비율로 섞는 가중 평균이라서, 비율이 큰 쪽 점의 좌표가 더 많이 반영된다. 무게중심은 세 꼭짓점 좌표의 평균이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>직선과 원의 방정식, 도형의 이동, 함수 그래프의 거리 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 도형은 주소로 말한다 — 점마다 (x, y)를 붙이면 길이도 위치도 계산된다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common2-2">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">02</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">직선의 방정식</h3>
+              <span class="ask-card__lead">두 점이 정하는 직선 — 기울기, 일반형, 위치 관계, 점과 직선 사이의 거리</span>
+              <span class="ask-card__formula">y − y₁ = m(x − x₁) · 평행 m₁ = m₂, 수직 m₁m₂ = −1 · d = |ax₁ + by₁ + c|/√(a² + b²)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>평면 위의 직선은 무수히 많지만, 기울기와 지나는 점 하나만 정해지면 직선은 하나로 고정된다. 그래서 직선의 방정식은 이 두 정보를 담는 형식이다. 평행과 수직은 만나지 않느냐, 직각으로 만나느냐의 문제이므로 기울기의 관계로 바뀐다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>기울기는 x가 1만큼 늘 때 y가 얼마나 변하는가라는 일정한 비율이다. 수직인 두 직선은 방향이 정확히 90° 돌아간 것이므로 기울기의 곱이 −1이 된다. 점과 직선 사이의 거리는 그 점에서 직선에 내린 수선의 길이이고, 분자의 절댓값은 직선의 식에 점을 넣은 값, 분모는 법선의 길이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>원과 직선의 위치 관계, 접선, 도형의 대칭이동 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 기울기와 점 하나만 있으면 직선이 딱 정해진다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common2-3">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">03</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">원의 방정식</h3>
+              <span class="ask-card__lead">거리가 일정한 점들의 모임 — 표준형·일반형, 원과 직선, 접선</span>
+              <span class="ask-card__formula">(x − a)² + (y − b)² = r² · 중심까지의 거리 d = r이면 접선</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>원은 동그라미라서 식으로 쓰기 어려워 보인다. 그러나 정의는 한 문장이다. 한 점(중심)에서 같은 거리에 있는 점들의 모임. 이 문장을 거리 공식으로 옮기면 그대로 원의 방정식이 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>중심에서 직선까지의 거리 d와 반지름 r을 비교하면 위치 관계가 결정된다. d &lt; r이면 두 점에서 만나고, d = r이면 접하며, d &gt; r이면 만나지 않는다. 접점에서는 반지름과 접선이 수직이므로 접선의 기울기는 반지름의 기울기와 곱해서 −1이 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>원의 접선, 현의 길이, 도형의 이동, 삼각함수의 정의(단위원)로 이어진다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 원은 중심과 반지름부터 확정한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common2-4">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">04</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">도형의 이동</h3>
+              <span class="ask-card__lead">도형을 옮기고 뒤집기 — 평행이동, 대칭이동</span>
+              <span class="ask-card__formula">(x, y) → (x + a, y + b) · 도형의 식에는 x → x − a, y → y − b</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>종이 위에서는 도형을 밀거나 뒤집으면 끝이지만, 시험에서는 식으로 답해야 한다. 도형 위의 점 하나하나가 어떻게 움직이는지 규칙만 알면 도형 전체의 식은 저절로 따라온다. 점이 먼저, 도형은 나중이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>평행이동한 도형의 식을 구할 때는 옮긴 점을 원래 자리로 되돌려 대입한다. 그래서 x 대신 x − a를 넣는다. 대칭이동은 x축·y축·원점·직선 y = x에 대한 네 가지 규칙으로 정리되고, 축에 대한 대칭은 좌표의 부호를 바꾸는 일이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>유리함수·무리함수 그래프의 이동, 삼각함수 그래프의 평행이동, 도형의 방정식 마무리에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 점의 이동 규칙이 곧 도형의 이동 규칙이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common2-5">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">05</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">집합</h3>
+              <span class="ask-card__lead">대상들을 한데 묶어 다루기 — 부분집합, 집합의 연산, 원소의 개수</span>
+              <span class="ask-card__formula">부분집합 2ⁿ개 · n(A ∪ B) = n(A) + n(B) − n(A ∩ B)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>키 큰 사람의 모임은 사람마다 기준이 달라 집합이 되지 못한다. 키 170cm 이상인 사람의 모임은 누가 봐도 같은 답이 나오므로 집합이다. 수학이 기준의 명확함을 요구하는 이유는, 그래야 세고 비교하고 증명할 수 있기 때문이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>부분집합은 각 원소를 넣을지 말지 선택하는 일이므로 n개의 원소에서 2ⁿ가지가 나온다. 합집합의 원소 개수에서 교집합을 빼는 이유는 겹친 원소가 두 번 세어지기 때문이다. 드모르간의 법칙은 여집합이 합집합과 교집합을 서로 바꾼다는 규칙이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>명제의 참·거짓 판별, 함수의 정의역과 치역, 확률의 표본공간까지 집합의 언어로 이어진다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 기준이 분명해야 집합이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common2-6">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">06</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">명제</h3>
+              <span class="ask-card__lead">참과 거짓을 판별하는 말의 규칙 — 역·이·대우, 충분·필요조건, 증명</span>
+              <span class="ask-card__formula">p이면 q ⇔ p ⊂ q · 역·이·대우 · 산술평균 ≥ 기하평균</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>모든과 어떤, 이면이 섞이면 문장의 참·거짓이 어려워진다. 그래서 명제를 집합의 포함 관계로 번역한다. p이면 q라는 말은 p를 만족하는 것들의 모임이 q의 모임 안에 들어간다는 뜻이다. 번역하고 나면 판단은 포함 관계 확인이 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>명제와 대우는 참·거짓이 같고, 역과 이는 서로 참·거짓이 같지만 원래 명제와는 다를 수 있다. 그래서 증명에는 대우를 이용하는 방법이 자주 쓰인다. 충분조건과 필요조건도 포함 관계의 방향을 말로 바꾼 것이다. 반례 하나면 명제는 무너진다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>증명 문제, 산술·기하평균으로 최솟값 구하기, 존재 조건 판단에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 참·거짓은 집합의 포함 관계로 번역하면 쉬워진다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common2-7">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">07</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">함수</h3>
+              <span class="ask-card__lead">입력과 출력의 대응 규칙 — 함수의 뜻, 합성함수, 역함수</span>
+              <span class="ask-card__formula">같은 입력에 출력은 하나 · (g ∘ f)(x) = g(f(x)) · 역함수는 x와 y를 바꾼다</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>중학교에서는 y = ax + b 같은 식으로 함수를 봤다. 고등학교에서는 대응이라는 눈으로 본다. 자판기에서 같은 버튼을 눌렀는데 음료가 두 개 나오면 곤란하듯, 같은 입력에 출력이 둘이면 함수가 아니다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>합성함수는 f를 통과한 결과를 다시 g에 넣는 이중 통과이므로 정의역과 치역의 연결을 확인해야 한다. 역함수는 출력에서 입력으로 되돌아가는 규칙이므로 x와 y를 바꾸고 y에 대해 풀어 얻는다. 역함수가 존재하려면 원래 함수가 일대일 대응이어야 한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>지수함수와 로그함수의 거울 관계, 유리·무리함수의 그래프, 함수의 개수 세기에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 입력 하나에 출력 하나 — 출력이 둘이면 함수가 아니다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-common2-8">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">08</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">유리함수와 무리함수</h3>
+              <span class="ask-card__lead">분수와 근호가 만드는 곡선 — 점근선, 정의역·치역, 무리방정식</span>
+              <span class="ask-card__formula">y = k/(x − p) + q · y = √(a(x − p)) + q</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>유리함수는 분모에 x가 있고, 무리함수는 근호 안에 x가 있다. 이름만 무섭지 둘 다 기본 곡선 y = k/x와 y = √x를 옮긴 것이다. 4장에서 배운 평행이동이 여기서 한꺼번에 쓰인다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>유리함수의 그래프는 분모가 0이 되는 곳에 수직 점근선, x가 한없이 커질 때 향하는 값에 수평 점근선을 갖는다. 무리함수는 근호 안이 0 이상이어야 하므로 정의역이 제한되고, 시작점에서 그래프가 출발한다. 무리방정식은 양변을 제곱해 풀되, 제곱이 만든 무연근을 원래 식에 대입해 반드시 걸러야 한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>정의역과 치역 판단, 그래프의 이동, 방정식·부등식의 해의 개수 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 기본 곡선 둘만 알자 — y = k/x와 y = √x를 옮기면 전부 나온다.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="ask-panel" id="panel-algebra" role="tabpanel" aria-labelledby="tab-algebra" hidden>
+      <div class="ask-panel__head">
+        <div>
+          <p class="ask-panel__book">수학에게 물어봐 · 대수</p>
+          <h2 class="ask-panel__title">대수</h2>
+          <p class="ask-panel__tag">지수·로그·삼각함수·수열 — 규칙을 확장하는 법</p>
+        </div>
+        <button class="ask-quiz-btn" data-quiz="algebra">확인 퀴즈 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="ask-grid">
+        <details class="ask-card" id="card-algebra-1">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">01</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">거듭제곱과 거듭제곱근</h3>
+              <span class="ask-card__lead">거듭제곱에서 거꾸로 되돌아가기 — n제곱근, 근호의 성질, 크기 비교</span>
+              <span class="ask-card__formula">(ⁿ√a)ⁿ = a · n이 짝수면 ±, 홀수면 하나</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>제곱근은 2번 곱해서 a가 되는 수였다. 여기서 세제곱, 네제곱, n제곱으로 넓히면 n번 곱해서 a가 되는 수를 찾는 일이 된다. 규칙은 새로 만들지 않고, n이 짝수인지 홀수인지만 구분하면 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>짝수 제곱은 음수까지 양수로 만들어 버리므로 실수인 n제곱근이 두 개(±) 나오고, 홀수 제곱은 부호를 보존하므로 하나만 나온다. 근호끼리 곱하고 나눌 때는 지수를 맞춰야 하고, 크기를 비교할 때는 같은 지수로 고쳐 안쪽 수를 비교한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>지수법칙의 확장, 무리함수, 지수방정식 계산의 기초가 된다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> (−2)⁴와 −2⁴는 다르다 — 부호와 괄호를 구분한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-2">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">02</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">지수의 확장과 지수법칙</h3>
+              <span class="ask-card__lead">지수의 범위를 늘려 가기 — 정수·유리수·실수 지수</span>
+              <span class="ask-card__formula">a⁰ = 1 · a⁻ⁿ = 1/aⁿ · a^(m/n) = ⁿ√(aᵐ)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>지수는 몇 번 곱했나라는 뜻이다. 그런데 0번 곱했다, −3번 곱했다는 말은 할 수 없다. 그래서 지수법칙이 계속 성립하도록 값을 정해 준다. 약속이 먼저가 아니라 규칙을 깨지 않는 값이 먼저다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>a³ ÷ a³ = 1이고 지수를 빼면 a⁰이므로 a⁰ = 1로 정한다. a⁰ ÷ a = a⁻¹이므로 a⁻¹ = 1/a이다. 분수 지수는 (a^(1/2))² = a가 되어야 하므로 제곱근과 같아진다. 이렇게 정하면 지수법칙이 정수·유리수·실수 전체에서 그대로 유지된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>로그의 성질, 지수함수, 등비수열의 일반항 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 새 규칙을 외우는 것이 아니라, 기존 지수법칙이 깨지지 않게 값을 정한 것이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-3">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">03</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">로그의 뜻과 성질</h3>
+              <span class="ask-card__lead">지수를 거꾸로 묻는 수 — 정의, 계산 성질, 밑의 변환</span>
+              <span class="ask-card__formula">aˣ = N ⇔ x = logₐN · logₐMN = logₐM + logₐN · logₐb = log b / log a</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>2를 몇 번 곱해야 8이 되는가? 답은 3이다. 그 몇 번을 부르는 이름이 로그다. log₂8 = 3은 새로운 개념이 아니라 지수를 거꾸로 묻는 기호다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>로그의 성질은 지수법칙을 로그의 언어로 옮긴 것이다. 곱은 지수의 덧셈이므로 로그에서는 합이 되고, 나눗셈은 차, 거듭제곱은 곱이 된다. 밑의 변환은 같은 값을 다른 밑으로 표현하는 방법이며, 계산기에서 상용로그만 쓸 수 있는 이유이기도 하다. 밑은 1이 아닌 양수, 진수는 양수라는 조건을 늘 확인한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>지수방정식·부등식, 상용로그의 자릿수, 지수함수와 로그함수의 그래프에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> aˣ = N을 x = logₐN으로 바꿔 쓰고 조건을 확인한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-4">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">04</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">상용로그</h3>
+              <span class="ask-card__lead">밑이 10인 로그 — 지표와 가수, 자릿수, 실생활 활용</span>
+              <span class="ask-card__formula">log N = 지표 + 가수 · N = a × 10ⁿ이면 자릿수는 n + 1</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>우리는 10진법으로 수를 쓴다. 그래서 밑이 10인 로그는 자릿수와 소수점 위치를 말할 때 특히 편하다. 늘 쓰는 로그라는 뜻으로 상용로그라고 부른다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>1000은 네 자리 수이고 log 1000 = 3이다. 로그의 정수 부분(지표)이 자릿수보다 1 작다는 규칙이 여기서 나온다. 소수 부분(가수)은 숫자의 배열을, 지표는 크기의 자릿수를 담당한다. 그래서 가수가 같으면 숫자의 배열이 같다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>큰 수의 자릿수, 소수점 아래 첫 유효숫자의 위치, 소리의 세기(dB)와 산성도(pH) 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 정수 부분은 자릿수, 소수 부분은 숫자의 배열이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-5">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">05</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">지수함수와 로그함수</h3>
+              <span class="ask-card__lead">증가와 감소, 그리고 거울상 — 그래프, 대소 비교, 방정식·부등식</span>
+              <span class="ask-card__formula">y = aˣ (a &gt; 1 증가, 0 &lt; a &lt; 1 감소) · y = logₐx는 y = aˣ의 거울상</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>지수함수와 로그함수는 이름만 다를 뿐 서로 거울상이다. y = 2ˣ의 그래프를 직선 y = x에 대해 뒤집으면 y = log₂x가 된다. 7장에서 배운 역함수 관계 그대로다. 그래서 하나를 이해하면 다른 하나도 함께 이해된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>밑이 1보다 크면 증가하고 0과 1 사이면 감소한다. 이 사실이 대소 비교와 부등식의 부등호 방향을 결정한다. 지수함수는 항상 양수라 x축을 점근선으로 갖고, 로그함수는 진수가 양수인 범위에서만 정의되어 y축을 점근선으로 갖는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>인구·이자·방사성 붕괴 같은 증가·감소 모델, 로그 스케일 그래프에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 밑이 1보다 큰지 작은지가 증가·감소와 부등호 방향을 정한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-6">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">06</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">삼각함수의 뜻</h3>
+              <span class="ask-card__lead">각을 숫자로 읽는 법 — 일반각, 호도법, 삼각함수의 정의</span>
+              <span class="ask-card__formula">180° = π rad · sin θ = y/r, cos θ = x/r, tan θ = y/x</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>삼각비는 직각삼각형에서 정의되므로 90°보다 큰 각을 다룰 수 없다. 그래서 좌표평면 위의 원으로 옮긴다. 시계 바늘이 한 바퀴 돌아도, 거꾸로 돌아도 각을 셀 수 있게 되고, 어떤 각에도 sin과 cos을 정의할 수 있다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>반지름 r인 원 위의 점 (x, y)를 잡으면 sin θ = y/r, cos θ = x/r, tan θ = y/x이다. 호도법은 호의 길이로 각을 재는 방식이라 180° = π라디안이 된다. 이 정의에서는 부호가 사분면에 따라 달라지고, sin²θ + cos²θ = 1이 좌표평면의 피타고라스 정리로 그대로 성립한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>삼각함수 그래프, 사인·코사인법칙, 파동·계절 같은 주기적 현상의 모델링에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 도와 라디안을 바꾸고, 호의 길이와 부채꼴의 넓이를 구할 수 있어야 한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-7">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">07</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">삼각함수의 그래프</h3>
+              <span class="ask-card__lead">출렁이는 곡선의 규칙 — 주기·진폭, 변환, 방정식과 최대·최소</span>
+              <span class="ask-card__formula">y = a sin(bx + c) + d · 진폭 |a|, 주기 2π/|b|, 중심선 d</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>파도에는 높이, 한 번 출렁이는 길이, 가운데 선의 위치가 있다. 삼각함수 그래프도 이 세 가지로 모양이 정해진다. 그래서 계수 하나하나를 읽으면 그래프를 그리지 않고도 모양을 알 수 있다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>y = a sin(bx + c) + d에서 |a|는 진폭, 2π/|b|는 주기, d는 중심선, −c/b는 좌우 이동이다. sin과 cos은 주기 2π, tan는 주기 π를 갖고 tan는 점근선을 가진다. 방정식은 그래프와 수평선의 교점을 세는 문제로 바뀌고, 최대·최소는 진폭과 중심선에서 바로 나온다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>소리·빛·전류의 파형, 주기적 현상의 예측, 삼각방정식의 근의 개수 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 주기, 치역, 대칭, 점근선을 말할 수 있어야 한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-8">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">08</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">사인법칙과 코사인법칙</h3>
+              <span class="ask-card__lead">삼각형의 변과 각을 잇는 다리 — 두 법칙과 삼각형의 넓이</span>
+              <span class="ask-card__formula">a/sin A = 2R · a² = b² + c² − 2bc cos A · S = ½ab sin C</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>직각삼각형이 아닌 삼각형에서는 삼각비를 그대로 쓸 수 없다. 그래서 두 개의 법칙이 필요하다. 사인법칙은 각과 마주 보는 변의 비가 일정하다는 규칙이고, 코사인법칙은 피타고라스 정리의 확장판이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>코사인법칙에서 A = 90°이면 cos 90° = 0이라 −2bc cos A 항이 사라지고 피타고라스 정리가 된다. 그래서 코사인법칙은 피타고라스 정리를 둔각·예각까지 넓힌 것이다. 사인법칙의 비례상수 2R은 외접원의 지름이므로 외접원이 등장하면 사인법칙을 쓴다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>한 변과 두 각이 주어질 때, 두 변과 끼인각이 주어질 때, 외접원의 반지름과 넓이 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 한 변과 두 각, 또는 외접원의 반지름이 나오면 사인법칙을 쓴다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-9">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">09</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">수열과 등차수열</h3>
+              <span class="ask-card__lead">규칙을 따라 줄 서 있는 수 — 수열의 뜻, 일반항과 합</span>
+              <span class="ask-card__formula">aₙ = a₁ + (n − 1)d · Sₙ = n(a₁ + aₙ)/2</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>1, 2, 3, 4도 수열이고 2, 4, 6, 8도 수열이다. 중요한 것은 순서다. 그중 이웃한 두 수의 차가 일정한 것이 등차수열이다. 같은 높이로 계단을 오르는 일과 같아서, 몇 번째 계단인지 알면 높이를 계산할 수 있다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>첫째항에서 공차를 n − 1번 더하므로 일반항이 a₁ + (n − 1)d이다. 합은 첫째항과 끝항의 평균에 항의 개수를 곱한 것과 같다. 등차중항은 두 수의 정확히 가운데 값이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>규칙적인 증가·감소 문제, 수열의 합, 등비수열과의 비교에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 첫째항, 공차, 일반항 사이의 관계를 먼저 확인한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-10">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">10</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">등비수열과 수열의 합</h3>
+              <span class="ask-card__lead">곱으로 늘어나는 규칙과 더하기의 기호 — 등비수열, 합의 공식, 시그마</span>
+              <span class="ask-card__formula">aₙ = arⁿ⁻¹ · Sₙ = a(rⁿ − 1)/(r − 1) (r ≠ 1) · Σ</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>등차수열이 더해서 늘어나는 수열이라면 등비수열은 곱해서 늘어난다. 종이를 접으면 두 배, 또 접으면 또 두 배가 되듯 값이 매우 빠르게 커진다. 은행의 복리도 같은 구조다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>등비수열의 합은 Sₙ과 rSₙ을 빼서 가운데 항을 모두 지우는 방법으로 구한다. 그래서 r ≠ 1 조건이 붙고, r = 1이면 같은 항을 n번 더한 것이 된다. 등비중항은 b² = ac를 만족한다. 시그마는 더하기를 짧게 쓰는 기호일 뿐, 계산 규칙은 합의 성질과 같다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>복리와 감가상각, 도형의 반복 분할, 확률의 독립시행 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 등차는 더하고, 등비는 곱한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-algebra-11">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">11</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">수학적 귀납법</h3>
+              <span class="ask-card__lead">도미노처럼 끝없이 증명하기 — 귀납법의 원리와 증명</span>
+              <span class="ask-card__formula">① n = 1 성립 ② n = k 성립 ⇒ n = k + 1 성립</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>모든 자연수 n에 대하여를 증명하려면 무한히 많은 경우를 확인해야 한다. 그것은 불가능하다. 그래서 도미노를 쓴다. 첫 번째 도미노를 쓰러뜨리고, k번째가 쓰러지면 k + 1번째도 쓰러진다는 것을 보이면 끝없는 도미노가 모두 쓰러진다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>첫 단계는 출발점을 세우고, 둘째 단계는 이웃으로 번지는 규칙을 보인다. 둘째 단계에서 n = k일 때의 가정을 반드시 사용해야 한다. 가정을 쓰지 않으면 그것은 귀납법이 아니라 별개의 증명이다. 부등식과 배수 증명에서도 식을 세우는 순서는 같다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>등식·부등식·배수의 증명, 점화식으로 정의된 수열의 일반항 확인에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> n = 1과 n = k → n = k + 1, 두 단계가 왜 모든 자연수를 보장하는지 이해한다.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="ask-panel" id="panel-probstat" role="tabpanel" aria-labelledby="tab-probstat" hidden>
+      <div class="ask-panel__head">
+        <div>
+          <p class="ask-panel__book">수학에게 물어봐 · 확률과 통계</p>
+          <h2 class="ask-panel__title">확률과 통계</h2>
+          <p class="ask-panel__tag">세고, 나누고, 예측한다 — 수포자도 처음부터</p>
+        </div>
+        <button class="ask-quiz-btn" data-quiz="probstat">확인 퀴즈 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="ask-grid">
+        <details class="ask-card" id="card-probstat-0">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">00</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">확률과 통계 준비운동</h3>
+              <span class="ask-card__lead">확률과 통계의 출발선 — 집합, 수형도, 분수와 비율</span>
+              <span class="ask-card__formula">n(A ∪ B) = n(A) + n(B) − n(A ∩ B)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>확률과 통계는 세 가지로 이루어진다. 빠짐없이 겹치지 않게 세는 법(경우의 수), 그것을 분수로 나타내는 법(확률), 자료를 한눈에 보는 법(통계). 그 셋 모두 집합·수형도·분수라는 기초 도구 위에 서 있다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>합집합의 원소 개수에서 교집합을 빼는 이유는 겹친 원소가 두 번 세어지기 때문이다. 수형도는 갈래를 하나씩 그려 내려가므로 빠짐없이 셀 수 있게 해 준다. 분수로 나타낼 때 분모를 같게 만드는 것은 전체를 같은 크기로 자르는 일이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>뒤에 나오는 모든 장의 계산 바탕이 되고, 확률을 0과 1 사이의 수로 다루는 감각을 만든다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 확률과 통계는 세기에서 시작한다 — 세는 방법만 제대로 알면 확률은 분수 하나로 끝난다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-1">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">01</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">경우의 수</h3>
+              <span class="ask-card__lead">세기의 두 기둥 — 합의 법칙, 곱의 법칙, 약수의 개수</span>
+              <span class="ask-card__formula">또는 → m + n · 차례로 → m × n</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>경우의 수는 무작정 세면 자꾸 빠뜨린다. 가계부가 필요하듯 경우의 수에는 법칙이 필요하다. 모든 계산은 두 가지로 시작한다. 또는이면 더하고, 차례로이면 곱한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>더할지 곱할지는 질문 하나로 갈린다. 둘 중 하나만 하면 끝인가, 둘 다 해야 끝인가. 갈림길은 칸을 더하고, 단계는 칸을 곱한다. 약수의 개수도 소인수분해한 뒤 각 지수에 1을 더해 곱하는 방식으로, 곱의 법칙을 그대로 쓴 것이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>순열·조합·확률의 분모를 세는 기본 도구가 된다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 하나만 하면 끝이면 더하고, 둘 다 해야 끝이면 곱한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-2">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">02</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">순열</h3>
+              <span class="ask-card__lead">차례가 중요한 선택 — ₙPᵣ, 팩토리얼, 이웃하는·이웃하지 않는 배열</span>
+              <span class="ask-card__formula">ₙPᵣ = n(n − 1)…(n − r + 1) · n!</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>줄을 세우라는 문제가 나오면 머리가 하얘진다. 그러나 줄 세우기는 첫째 자리에 누구를, 둘째 자리에 누구를 정하는 곱의 법칙일 뿐이다. 그것을 줄여 쓴 기호가 순열이다. 공식은 외우는 것이 아니라 곱의 법칙을 압축한 것이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>자리를 하나 채울 때마다 후보가 하나씩 줄어들므로 곱이 이어진다. 이웃해야 하는 것은 한 덩어리로 묶어 줄을 세운 뒤 덩어리 안에서 다시 줄을 세우고, 이웃하지 않아야 하는 것은 나머지를 먼저 세운 뒤 사이 빈자리에 끼워 넣는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>문자 배열, 자리 배치, 확률에서 순서가 있는 사건의 경우의 수를 셀 때 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 자리를 하나씩 채운다고 생각하면 공식이 필요 없다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-3">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">03</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">조합</h3>
+              <span class="ask-card__lead">순서 없이 고르기 — ₙCᵣ, 조합의 성질, 뽑기와 여사건</span>
+              <span class="ask-card__formula">ₙCᵣ = ₙPᵣ / r! = n!/(r!(n − r)!)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>순서가 있으면 순열, 순서가 없으면 조합이다. 대표 3명을 뽑아 회장·부회장·총무를 정하면 순서가 있고, 그냥 3명을 뽑기만 하면 순서가 없다. 같은 3명이면 줄 세우는 순서가 달라도 같은 경우로 본다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>같은 r개를 줄 세우는 r!가지가 모두 한 경우로 합쳐지므로 조합은 순열을 r!로 나눈 것이다. 그래서 ₙCᵣ = ₙC₍ₙ₋ᵣ₎이 성립한다. 적어도 하나는 여사건, 즉 전체에서 하나도 없을 경우를 빼는 방법으로 세는 것이 빠르다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>뽑기·당번·위원회 구성, 이항정리의 계수, 확률의 분자 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 순서가 있으면 순열, 없으면 조합 — 순열을 r!로 나누면 조합이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-4">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">04</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">중복순열과 같은 것이 있는 순열</h3>
+              <span class="ask-card__lead">같은 것을 또 써도 될 때와 같은 것이 섞여 있을 때 — nʳ, n!/(p!q!…), 최단 경로</span>
+              <span class="ask-card__formula">중복순열 nʳ · 같은 것이 있는 순열 n!/(p! q! …)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>비밀번호는 같은 숫자를 다시 써도 된다. 그래서 매번 선택지가 줄지 않는다. 반대로 AABB처럼 같은 것이 섞여 있으면, 줄을 세운 뒤 같은 것끼리 바꿔 놓은 경우가 모두 같은 배열이 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>후보가 줄지 않으면 n가지를 r번 곱해 nʳ이다. 같은 것이 섞여 있을 때는 전체 n!에서 같은 것끼리의 순서(p!, q! …)를 나누어 지운다. 최단 경로 문제는 오른쪽으로 가는 횟수와 위로 가는 횟수를 같은 것이 있는 순열로 세는 것과 같다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>비밀번호·중복 허용 배치, 같은 글자가 있는 단어의 배열, 격자 최단 경로에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 중복 허용이면 거듭제곱 — 매번 n가지이므로 n을 r번 곱한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-5">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">05</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">중복조합과 이항정리</h3>
+              <span class="ask-card__lead">중복을 허용하는 조합과 이항정리 — ₙHᵣ, 방정식의 정수해, 이항계수</span>
+              <span class="ask-card__formula">ₙHᵣ = ₙ₊ᵣ₋₁Cᵣ · (a + b)ⁿ의 일반항 ₙCᵣ aⁿ⁻ʳ bʳ</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>사과·배·귤 중에서 5개를 고를 때 사과만 5개 사도 된다. 종류가 같은 것을 여러 개 골라도 되는 조합이 중복조합이다. 각 종류를 몇 개씩인지만 정하면 되므로 순서는 상관없다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>중복조합은 별과 칸막이 그림으로 센다. 사과·배·귤을 별로 놓고 종류 사이에 칸막이를 세우면 별과 칸막이를 늘어놓는 순열이 되어 ₙHᵣ = ₙ₊ᵣ₋₁Cᵣ가 나온다. 이항정리에서는 (a + b)ⁿ을 전개할 때 b를 r번 고르는 경우가 ₙCᵣ가지이므로 계수가 이항계수가 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>방정식의 음이 아닌 정수해 개수, 전개식의 특정 항 계수와 상수항 찾기에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 중복조합은 별과 칸막이 — 종류 사이에 칸막이를 놓는다고 생각한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-6">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">06</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">확률의 뜻과 활용</h3>
+              <span class="ask-card__lead">확률의 뜻 — 표본공간, 수학적 확률, 통계적 확률</span>
+              <span class="ask-card__formula">P(A) = n(A)/n(S)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>비 올 확률 30%는 우산을 챙기라는 명령이 아니라 가능성을 수로 나타낸 것이다. 주사위 눈이 짝수일 확률은 6가지 중 3가지라 1/2이다. 그런데 비 오는 것은 주사위처럼 같은 가능성이 아니다. 그래서 확률의 뜻이 두 가지로 나뉜다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>같은 정도로 일어날 때는 경우의 수의 비로 구하는 수학적 확률을 쓰고, 실제로 많이 반복해 얻은 상대도수는 통계적 확률이다. 반복 횟수가 늘수록 통계적 확률은 수학적 확률에 가까워진다. 확률은 0 이상 1 이하이고, 모든 근원사건의 확률 합은 1이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>덧셈정리, 조건부확률, 확률분포로 이어지는 모든 계산의 출발점이다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 확률은 0과 1 사이의 수 — 경우의 수를 센 뒤 분수로 나타내면 된다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-7">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">07</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">확률의 덧셈정리</h3>
+              <span class="ask-card__lead">또는은 더하고 겹침은 빼고, 적어도는 1에서 뺀다 — 덧셈정리, 배반사건, 여사건</span>
+              <span class="ask-card__formula">P(A ∪ B) = P(A) + P(B) − P(A ∩ B) · P(Aᶜ) = 1 − P(A)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>주사위에서 짝수 또는 3의 배수가 나올 확률을 1/2 + 1/3 = 5/6이라 하면 틀린다. 실제 합집합은 {2, 3, 4, 6}으로 4/6 = 2/3이다. 6이 두 번 세어졌기 때문이다. 겹친 사건은 출석을 두 번 한 셈이므로 한 번 빼 준다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>두 사건이 동시에 일어날 수 없으면(배반) 교집합이 비어 있어 그냥 더하면 된다. 겹치면 겹친 만큼을 뺀다. 적어도 하나가 나오는 문제는 정면으로 세기 어려우므로, 하나도 일어나지 않을 확률을 1에서 빼는 여사건이 훨씬 빠르다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>또는이 나오는 확률 문제, 적어도 조건 문제, 조건부확률의 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 또는이면 겹침을 빼고, 적어도면 1에서 뺀다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-8">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">08</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">조건부확률</h3>
+              <span class="ask-card__lead">…일 때의 확률 — 조건부확률, 곱셈정리, 전확률</span>
+              <span class="ask-card__formula">P(B|A) = P(A ∩ B)/P(A) · P(A ∩ B) = P(A)P(B|A)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>짝수가 나왔을 때 3의 배수일 확률은 그냥 3의 배수일 확률과 다르다. 이미 짝수라는 것을 알고 있으므로 세계가 {2, 4, 6}으로 줄어든다. 시험 범위가 줄었다는 소식을 들은 것과 같다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>범위가 줄면 분모도 줄어든다. 조건이 일어난 세계가 새로운 전체가 되므로 분모가 P(A)가 된다. 이 식을 뒤집으면 P(A ∩ B) = P(A)P(B|A)인 곱셈정리가 되고, 차례로 일어나는 사건의 확률을 곱으로 계산하는 근거가 된다. 결과에서 원인을 되짚는 문제도 이 식으로 푼다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>…일 때 조건이 붙은 확률, 차례로 뽑기, 원인을 추정하는 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 분모는 조건 — 조건이 일어난 세계가 새로운 전체다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-9">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">09</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">사건의 독립과 독립시행</h3>
+              <span class="ask-card__lead">서로 영향을 주지 않는 사건 — 독립·종속, ₙCᵣ pʳ qⁿ⁻ʳ</span>
+              <span class="ask-card__formula">P(A ∩ B) = P(A)P(B) · ₙCᵣ pʳ qⁿ⁻ʳ</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>동전에서 앞면이 5번 연속 나왔다고 다음에 뒷면이 나올 확률이 높아지지는 않는다. 동전에는 기억이 없기 때문이다. 이전 결과가 다음 결과에 영향을 주지 않는 것을 독립이라고 한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>독립이면 동시에 일어날 확률이 각 확률의 곱이 된다. 독립인 시행을 n번 반복할 때 성공 횟수가 r인 확률은, 성공 r번과 실패 n − r번의 확률 곱에 성공할 위치를 고르는 ₙCᵣ를 곱해 구한다. 이 공식이 이항분포의 출발점이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>반복 시행의 확률, 이항분포, 독립 여부를 판단하는 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 독립이면 곱한다 — 이전 결과는 다음에 영향을 주지 않는다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-10">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">10</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">확률분포</h3>
+              <span class="ask-card__lead">확률을 표로 정리하다 — 확률변수, 평균(기댓값), 분산과 표준편차</span>
+              <span class="ask-card__formula">E(X) = Σ x p · V(X) = E(X²) − {E(X)}²</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>확률이 한 사건의 가능성이라면 통계는 결과 전체의 모습을 본다. 동전 2개를 던질 때 앞면의 수 X는 0, 1, 2 중 하나이고 각 값의 확률을 표로 정리할 수 있다. 이것이 확률분포다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>표에서 읽는 것은 두 가지다. 가운데가 어디쯤인지(평균 = 기댓값)와 얼마나 흩어져 있는지(분산·표준편차). 기댓값은 값 × 확률의 가중 평균이고, 분산은 편차 제곱의 평균이다. 계산은 V(X) = E(X²) − {E(X)}²로 하는 편이 빠르다. aX + b 같은 변형에서도 평균과 분산의 규칙이 정해져 있다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>이항분포·정규분포, 통계적 추정의 기초가 된다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 확률분포는 확률의 표 — 각 값과 그 확률을 한 표에.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-11">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">11</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">이항분포</h3>
+              <span class="ask-card__lead">독립시행의 분포 — B(n, p), 평균 np와 분산 npq</span>
+              <span class="ask-card__formula">P(X = r) = ₙCᵣ pʳ qⁿ⁻ʳ · E(X) = np, V(X) = npq</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>동전을 10번 던지면 앞면이 몇 번쯤 나올까. 평균적으로 5번이다. 10 × 1/2 = 5. 이렇게 n번 독립으로 시행했을 때 성공 횟수 X의 분포를 이항분포 B(n, p)라고 한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>확률은 9장에서 배운 ₙCᵣ pʳ qⁿ⁻ʳ 그대로다. 평균과 분산은 한 번의 시행에서 얻은 값을 n번 더한 것과 같아서 E(X) = np, V(X) = npq로 간단해진다. 그래서 분포표를 만들지 않아도 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>반복 시행의 성공 횟수, 정규분포 근사, 모평균 추정의 바탕이 된다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 성공 횟수 X의 분포가 B(n, p)이고, 평균은 np, 분산은 npq다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-12">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">12</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">정규분포</h3>
+              <span class="ask-card__lead">종 모양의 분포 — 연속확률변수, N(m, σ²), 표준화와 근사</span>
+              <span class="ask-card__formula">Z = (X − m)/σ ~ N(0, 1) · 곡선 아래 넓이 = 확률</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>키나 시험 점수처럼 하나씩 셀 수 없는 값은 확률을 어떻게 구할까. 주사위처럼 0, 1, 2로 셀 수 없으므로 곡선 아래의 넓이로 확률을 나타낸다. 이 곡선이 확률밀도함수이고, 그중 가장 중요한 모양이 종 모양의 정규분포다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>정규분포마다 모양이 다르면 표도 무수히 많아야 한다. 그래서 표준화 Z = (X − m)/σ를 한다. 평균을 0, 표준편차를 1로 맞추면 모든 정규분포가 표준정규분포 N(0, 1) 하나로 바뀌어 표 하나로 다 풀린다. 정규분포는 평균에 대해 대칭이라 넓이의 절반이 0.5라는 성질도 쓸 수 있다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>상위 몇 % 판정, 이항분포의 정규근사, 표본평균의 분포에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 표준화 한 번이면 끝 — Z = (X − m)/σ.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-probstat-13">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">13</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">통계적 추정</h3>
+              <span class="ask-card__lead">표본으로 모집단을 짐작하다 — 표본평균의 분포, 모평균의 신뢰구간</span>
+              <span class="ask-card__formula">E(X̄) = m, σ(X̄) = σ/√n · x̄ ± k·σ/√n</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>전국 고등학생의 평균 키를 알려고 모든 학생을 잴 수는 없다. 국을 끓일 때 한 숟가락만 떠먹어 보고 간을 보듯, 일부만 뽑아 조사하는 것이 표본조사다. 표본의 평균으로 전체의 평균을 추정한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>표본은 뽑을 때마다 달라지므로 표본평균도 확률변수로 보고 분포를 연구한다. 핵심은 E(X̄) = m, σ(X̄) = σ/√n이다. 표본이 클수록 흩어짐이 1/√n로 줄어들어 믿을 수 있게 되고, 여기에 신뢰도를 곱해 모평균이 들어 있을 구간을 만든다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>여론조사, 품질검사, 표본 크기 설계에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 표본이 클수록 믿음직하다 — σ/√n이 작아지기 때문이다.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="ask-panel" id="panel-calculus1" role="tabpanel" aria-labelledby="tab-calculus1" hidden>
+      <div class="ask-panel__head">
+        <div>
+          <p class="ask-panel__book">수학에게 물어봐 · 미적분Ⅰ</p>
+          <h2 class="ask-panel__title">미적분Ⅰ</h2>
+          <p class="ask-panel__tag">변화를 재는 수학 — 극한에서 적분의 활용까지</p>
+        </div>
+        <button class="ask-quiz-btn" data-quiz="calculus1">확인 퀴즈 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="ask-grid">
+        <details class="ask-card" id="card-calculus1-0">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">00</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">미적분 준비운동</h3>
+              <span class="ask-card__lead">미적분의 출발선 — 함숫값·합성함수, 인수분해와 인수정리, 기울기와 직선의 방정식</span>
+              <span class="ask-card__formula">(g ∘ f)(x) = g(f(x)) · f(a) = 0 ⇔ (x − a)가 인수 · m = Δy/Δx</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>미적분은 변화를 다루는 수학이다. 변화를 재는 가장 쉬운 도구가 기울기이고, 그 기울기를 계산하려면 함수와 식 정리가 필요하다. 새 내용이 아니라 이미 배운 세 가지를 다시 꺼내 쓰는 것이 출발선이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>합성함수는 통과가 두 번인 함수이고, 인수분해는 곱이 0이면 한쪽이 0이라는 성질로 근을 드러낸다. 나머지정리 f(a)는 다항식을 나눈 나머지를 대입만으로 얻는다. 두 점을 지나는 직선의 기울기는 변화의 비가 일정하다는 뜻이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>극한의 대입, 0/0 꼴의 약분, 미분계수의 계산이 모두 이 세 도구 위에서 이루어진다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 미적분은 변화를 다루는 수학 — 변화를 재는 가장 쉬운 도구가 기울기다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-1">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">01</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">극한의 뜻</h3>
+              <span class="ask-card__lead">한없이 가까워진다는 말의 정체 — 수렴과 극한값, 좌극한·우극한, x → ∞와 발산</span>
+              <span class="ask-card__formula">lim f(x) = L ⇔ 좌극한 = 우극한 = L</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>벽을 향해 걸어가며 남은 거리의 절반씩만 간다고 생각해 보자. 벽에 닿지는 않지만 한없이 가까워진다. 이것이 극한의 느낌이다. 도착했다고 하면 극한이 아니라 그냥 함숫값이므로, 극한은 저자가 아니라 향하는 값이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>x가 a에 가까워질 때 f(x)가 어디로 향하는가가 극한값이고, 그 점에서의 함숫값 f(a)와는 다른 이야기다. 그래서 극한값과 함숫값이 달라도 된다. 왼쪽에서 오는 길과 오른쪽에서 오는 길이 다르면 하나의 극한값이 정해지지 않으므로, 좌극한과 우극한이 같을 때만 극한값이 존재한다. 한없이 커지는 상태는 수가 아니므로 ∞를 수처럼 계산하지 않는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>연속의 정의, 미분계수, 정적분으로 정의된 함수까지 미적분 전체의 언어가 된다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 극한은 도착한 값이 아니라 향하는 값이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-2">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">02</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">극한의 계산</h3>
+              <span class="ask-card__lead">식으로 극한값 구하기 — 극한의 성질, 0/0·∞/∞·∞−∞ 꼴, 미정계수</span>
+              <span class="ask-card__formula">0/0 → 약분·유리화 · ∞/∞ → 최고차항으로 나누기</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>극한값을 매번 표에 숫자를 넣어 찾을 수는 없다. 그래서 식만 보고 계산하는 방법이 필요하다. 극한끼리는 더하고 곱해도 되지만, 0/0이나 ∞/∞처럼 계산이 막히는 꼴이 나온다. 이름은 무섭지만 해결은 식을 정리하는 일이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>0/0 꼴은 분모와 분자가 함께 0이 되는 것이므로, 공통인수 (x − a)를 찾아 약분하면 막힘이 풀린다. 제곱근이 있으면 켤레를 곱해 유리화한다. ∞/∞ 꼴은 최고차항으로 분모와 분자를 나누면 남는 항이 0으로 가서 판정된다. 극한값이 주어진 상수 문제에서는 분모가 0으로 가면 분자도 0으로 가야 한다는 조건으로 미정계수를 찾는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>미분계수의 정의 계산, 점근선 판정, 연속 조건 찾기에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 계산이 막히면 식을 정리한다 — 0/0은 약분, ∞/∞는 최고차항.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-3">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">03</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">함수의 연속</h3>
+              <span class="ask-card__lead">연필을 떼지 않고 그린다는 말의 정체 — 연속의 조건, 불연속, 연속함수</span>
+              <span class="ask-card__formula">좌극한 = 우극한 = f(a)이면 x = a에서 연속</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>연속은 그래프가 이어져 있다는 뜻이다. 수학은 그 느낌을 세 가지 조건으로 정확하게 말한다. 함숫값이 있는지, 극한값이 있는지, 둘이 같은지. 1장에서 극한값과 함숫값은 달라도 된다고 했는데, 둘이 같을 때를 연속이라고 부른다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>세 조건 중 하나라도 어긋나면 그래프에 구멍이나 점프가 생긴다. 함숫값이 없으면 점이 비어 있고, 극한값이 없으면 좌우가 갈라지며, 둘이 다르면 점이 떨어져 있다. 구간별로 정의된 함수는 연결점 하나만 확인하면 되고, 구간의 끝점에서는 한쪽 극한만 본다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>사잇값 정리와 최대·최소 정리, 미분가능성의 전제 조건이 된다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 연속 = 극한값과 함숫값이 같다 — 세 번만 확인하면 된다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-4">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">04</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">연속함수의 성질</h3>
+              <span class="ask-card__lead">연속이 주는 세 가지 선물 — 사칙연산, 최대·최소 정리, 사잇값 정리</span>
+              <span class="ask-card__formula">연속 + 닫힌구간 ⇒ 최대·최소 존재 · 연속 + f(a)f(b) &lt; 0 ⇒ 근 존재</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>연속이면 무엇이 좋은가. 연속이면 세 가지를 보장받는다. 연속함수끼리 더하고 곱해도 계속 연속이고, 닫힌구간에서 가장 큰 값과 작은 값이 반드시 있으며, 값이 −1에서 2로 가면 0을 반드시 지나간다. 엘리베이터가 1층에서 5층으로 갈 때 3층을 지나지 않을 수 없는 것과 같다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>이 당연한 느낌 덕분에 방정식의 해가 어느 구간에 있는지 풀지 않고도 장담할 수 있다. 부호가 다른 두 끝값을 가지면 그래프가 x축을 가로질러야 하므로 근이 존재한다. 다만 부호가 같다고 근이 없다고 단정할 수는 없는데, 두 번 만나고 돌아올 수 있기 때문이다. 몫의 연속은 분모가 0이 아닐 때만 보장된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>방정식 실근의 존재와 구간 찾기, 최대·최소의 존재 보장, 그래프 개형 추론에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 연속에는 보장이 따라온다 — 닫힌구간이면 최대·최소, 부호가 다르면 근.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-5">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">05</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">미분계수</h3>
+              <span class="ask-card__lead">순간의 변화를 재는 방법 — 평균변화율, 미분계수, 접선의 기울기</span>
+              <span class="ask-card__formula">f′(a) = lim (f(a + h) − f(a))/h = 접선의 기울기</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>자동차 계기판의 속력계는 지금 이 순간의 속력을 보여 준다. 그런데 속력은 거리를 시간으로 나눈 값이고, 지금 이 순간에는 시간이 흐르지 않는다. 짧은 구간의 평균 속력을 구하고 그 구간을 한없이 줄이면 지금의 속력에 가까워진다. 1장의 극한이 여기서 쓰인다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>평균변화율은 두 점을 잇는 할선의 기울기이고, 구간을 한없이 줄이면 할선이 접선으로 다가간다. 그래서 미분계수는 접선의 기울기다. 정의식은 두 가지 모양이 있지만 같은 말이며, 분모를 분자의 h에 맞추는 것이 계산의 핵심이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>속도·가속도, 접선의 방정식, 도함수와 그래프 분석의 출발점이 된다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 미분계수는 평균변화율의 극한 — 구간을 줄이면 접선이 된다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-6">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">06</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">미분가능성과 연속</h3>
+              <span class="ask-card__lead">미분계수가 있는 조건 — 좌·우미분계수, 미분가능이면 연속</span>
+              <span class="ask-card__formula">미분가능 ⇒ 연속 · 연결점에서 연속 + 좌미분계수 = 우미분계수</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>모든 점에서 미분계수가 있는 것은 아니다. 편의점이 모든 동네에 있지 않듯, 뾰족하게 꺾인 점에서는 접선이 어느 쪽이냐를 하나로 정할 수 없다. 왼쪽에서 오는 기울기와 오른쪽에서 오는 기울기가 다르기 때문이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>좌미분계수와 우미분계수가 같을 때 그 점에서 미분가능하다. 미분가능하면 반드시 연속이지만, 연속이라고 해서 미분가능한 것은 아니다. 꺾인 점이 대표적인 반례다. 불연속이면 변화량의 비가 발산하므로 미분계수 자체가 존재하지 않는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>구간별 함수의 미분가능 조건 찾기, |x − a| 꼴 함수의 판정, 그래프의 뾰족한 점 설명에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 미분가능이면 연속, 하지만 연속이라고 미분가능한 것은 아니다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-7">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">07</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">도함수와 미분법</h3>
+              <span class="ask-card__lead">모든 점의 미분계수를 한꺼번에 — 도함수, 다항함수의 미분법, 곱의 미분법</span>
+              <span class="ask-card__formula">(xⁿ)′ = nxⁿ⁻¹ · (fg)′ = f′g + fg′</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>점마다 미분계수를 정의로 구하면 손목이 남아나지 않는다. 그래서 모든 x에 대해 미분계수를 한꺼번에 알려 주는 함수를 만든다. 그것이 도함수다. 도함수에 x = a를 넣으면 그 점의 미분계수가 나온다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>지수가 앞으로 내려오는 이유는 (x + h)ⁿ을 전개했을 때 h의 1차 항이 n·xⁿ⁻¹·h이기 때문이다. 나머지 항은 h² 이상이라 h로 나누면 0으로 간다. 합과 차는 항별로 미분해도 되고, 곱은 f′g + fg′로 두 덩어리가 나온다. 상수를 곱한 것은 상수가 그대로 남는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>접선의 방정식, 증가·감소와 극값, 그래프 개형, 속도와 가속도 계산에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 도함수는 미분계수를 만들어 주는 함수다 — f′(a)는 x에 a를 넣은 값.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-8">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">08</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">접선의 방정식</h3>
+              <span class="ask-card__lead">미분계수 = 접선의 기울기 — 접점, 기울기, 곡선 밖의 점에서 그은 접선</span>
+              <span class="ask-card__formula">y − f(a) = f′(a)(x − a) · 수직이면 기울기의 곱은 −1</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>도함수를 배웠는데 어디에 쓰는지 모르면 도구만 있고 쓸 데를 모르는 셈이다. 첫 번째 쓸모는 곡선에 딱 한 점에서 스치는 직선, 접선을 구하는 일이다. 기울기 f′(a)와 지나는 점 (a, f(a))만 있으면 직선이 정해진다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>접선의 방정식은 중학교에서 배운 직선의 방정식과 같고, 기울기 자리에 미분계수를 넣은 것뿐이다. 기울기가 주어진 경우에는 f′(x) = m으로 접점을 찾고, 곡선 밖의 점이 주어진 경우에는 접점을 t로 놓아 그 점을 지나는 조건을 세운다. 접선에 수직인 직선은 기울기의 곱이 −1이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>곡선과 직선의 접함 판정, 두 곡선의 공통접선, 최단 거리 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 접선은 기울기 f′(a)와 점 (a, f(a))로 정해진다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-9">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">09</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">함수의 증가와 감소</h3>
+              <span class="ask-card__lead">f′(x)의 부호로 오르막·내리막을 읽는다 — 평균값 정리, 증감표, 항상 증가할 조건</span>
+              <span class="ask-card__formula">f′ &gt; 0 ⇒ 증가, f′ &lt; 0 ⇒ 감소 · 항상 증가 ⇒ f′ ≥ 0 (D ≤ 0)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>기울기가 양수면 그래프는 오르막, 음수면 내리막이다. 그래서 f′(x)의 부호만 알면 그래프를 그리지 않고도 어디서 올라가고 어디서 내려가는지 알 수 있다. 점을 하나하나 찍을 필요가 없어진다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>평균값 정리에 따르면 어떤 구간에서 평균변화율은 그 구간 어딘가의 순간변화율과 같다. 그래서 f′ ≥ 0이면 그 구간 전체가 증가한다. f′의 부호는 f′ = 0이 되는 근에서만 바뀌므로 그 근을 경계로 부호를 조사하고 증감표로 정리한다. 항상 증가하려면 f′ ≥ 0이 모든 x에서 성립해야 하므로 이차함수 f′의 판별식이 0 이하라는 조건이 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>극대·극소 판정, 그래프 개형, 방정식의 근의 개수, 부등식 증명에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 기울기의 부호가 그래프의 방향이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-10">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">10</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">함수의 극대와 극소</h3>
+              <span class="ask-card__lead">증가에서 감소로, 감소에서 증가로 — 극값의 판정, 극값을 가질 조건</span>
+              <span class="ask-card__formula">f′(a) = 0 그리고 부호 변화 · 삼차함수가 극값을 가지면 f′의 D &gt; 0</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>증가하다가 감소로 바뀌는 곳은 산꼭대기라서 극대, 감소하다가 증가로 바뀌는 곳은 골짜기라서 극소다. 둘을 합쳐 극값이라고 한다. 등산로의 이정표처럼 그래프의 방향이 바뀌는 지점에 이름을 붙인 것이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>f′ = 0인 점이 모두 극값은 아니다. 그 점을 지나며 f′의 부호가 실제로 바뀌어야 한다. 부호가 바뀌지 않으면 잠깐 평평해졌다가 같은 방향으로 계속 가므로 극값이 아니다. 삼차함수가 극값을 가지려면 도함수인 이차함수가 부호를 바꿔야 하므로 판별식이 양수여야 한다. 극값은 근처에서의 최대·최소이고 전체에서의 최대·최소와는 다르다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>그래프 개형, 최댓값·최솟값 찾기, 근의 개수 판정에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 극값은 f′ = 0이고 부호가 바뀌는 점 — f′ = 0만으로는 부족하다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-11">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">11</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">함수의 그래프</h3>
+              <span class="ask-card__lead">증감표를 설계도 삼아 — 삼차·사차함수의 개형, f′의 그래프 읽기</span>
+              <span class="ask-card__formula">증감표 + 극값 + 절편 + 양 끝 모양</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>그래프를 그리라고 하면 점을 막 찍게 된다. 그러나 점을 많이 찍을 필요가 없다. 극값 두 개, 절편, 양 끝 모양만 알면 그래프의 뼈대가 나오고, 그 뼈대를 매끄럽게 이으면 된다. 증감표가 곧 그래프의 설계도다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>양 끝 모양은 최고차항이 정한다. 최고차항의 차수와 계수 부호만 보면 오른쪽 끝과 왼쪽 끝이 어디로 향하는지 알 수 있다. 그래서 삼차함수의 개형은 네 가지로 정리되고, 사차함수의 극값은 1개 또는 3개다. 반대로 f′의 그래프에서 f′의 부호를 읽으면 f의 증감을 되살릴 수 있다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>방정식·부등식의 해의 개수, 최대·최소, 그래프를 이용한 추론 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 그래프는 극값 + 절편 + 양 끝 모양으로 그린다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-12">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">12</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">방정식·부등식에의 활용</h3>
+              <span class="ask-card__lead">방정식의 근 = 그래프의 교점 — 근의 개수, k 분리, 부등식은 최솟값으로</span>
+              <span class="ask-card__formula">근 = 교점 · (극댓값)×(극솟값) &lt; 0이면 서로 다른 세 실근 · 항상 성립 ⇔ 최솟값 ≥ 0</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>삼차방정식은 인수분해가 되지 않으면 근이 몇 개인지 알기 어렵다. 그런데 방정식 f(x) = 0의 실근은 y = f(x)의 그래프가 x축과 만나는 점의 x좌표다. 그래프를 그리면 풀지 않고도 근의 개수를 셀 수 있다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>문자 k가 들어간 방정식은 k를 한쪽으로 몰아 y = f(x)와 y = k의 교점을 세는 문제로 바꾼다. 고정된 그래프 위로 수평선을 움직이며 교점 수를 세는 것이다. 극값의 부호로 근의 개수를 판정할 수 있는 이유도 같다. 부등식은 그래프의 위·아래, 즉 최솟값이나 최댓값으로 판정한다. 모든 x에서 성립한다는 것은 최솟값이 0 이상이라는 뜻이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>근의 개수와 k의 범위, 접하는 조건, 항상 성립하는 부등식 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 풀지 말고 그려서 세어 보자 — 근의 개수는 교점의 개수다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-13">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">13</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">최댓값과 최솟값</h3>
+              <span class="ask-card__lead">가장 큰 값, 가장 작은 값 — 극값과 양 끝값의 비교, 문장제</span>
+              <span class="ask-card__formula">최대·최소 후보 = 극값 + 양 끝값</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>극댓값이 전체에서 가장 큰 값이라고 착각하기 쉽다. 그러나 극값은 근처에서만 가장 큰·작은 값이다. 전체 범위에서 가장 큰 값은 최댓값, 가장 작은 값은 최솟값이라고 따로 부른다. 모든 x를 넣어 볼 수는 없으니 후보를 좁혀야 한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>닫힌구간에서는 극값과 양 끝의 값만 비교하면 된다. 안쪽에서 최대가 되면 그 점은 극대이고, 그렇지 않으면 끝점이다. 닫힌구간에서는 연속이라는 조건 덕분에 최대·최소가 반드시 존재한다. 정의역이 바뀌면 답도 바뀌므로 범위를 먼저 확인한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>실생활 최적화(가장 넓은, 가장 싼, 가장 빠른), 그래프 문제의 마무리에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 후보는 극값과 양 끝값뿐 — 모아서 크기만 비교한다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-14">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">14</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">속도와 가속도</h3>
+              <span class="ask-card__lead">위치를 미분하면 속도, 속도를 미분하면 가속도 — 움직이는 점의 분석</span>
+              <span class="ask-card__formula">v = x′ = f′(t) · a = v′ = f″(t) · v·a &gt; 0이면 속력 증가</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>자동차 계기판의 속도는 미분과 관련이 있다. 시간 t에 따른 위치를 x = f(t)라 하면 속도는 위치의 순간변화율, 즉 f′(t)다. 5장에서 배운 미분계수 그대로다. 가속도는 속도의 순간변화율이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>위치를 한 번 미분하면 속도, 속도를 한 번 더 미분하면 가속도다. 속도의 부호는 방향을 알려 주므로 부호가 바뀌면 방향이 바뀐 것이다. 속도와 가속도의 부호가 같으면 속력이 커지고 다르면 줄어든다. 방향이 바뀌면 움직인 거리와 위치의 변화량이 달라지므로 구간을 나눠 계산한다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>운동 분석, 위치·거리·속력 문제, 정적분의 활용으로 이어진다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 미분을 한 번 할 때마다 위치 → 속도 → 가속도로 넘어간다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-15">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">15</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">부정적분</h3>
+              <span class="ask-card__lead">미분의 거꾸로 — 적분 공식, 적분상수 C 정하기</span>
+              <span class="ask-card__formula">∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>지금까지는 함수를 미분만 했다. 영화를 거꾸로 돌리듯, 미분하기 전의 함수를 찾을 수도 있다. 그것이 부정적분이다. 재미있는 점은 x²과 x² + 5가 둘 다 미분하면 2x라는 것이다. 그래서 답이 하나로 정해지지 않는다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>상수를 미분하면 0이므로 미분의 역과정에서는 C만큼 평행이동한 함수들이 모두 답이 된다. 그래서 적분상수 C를 붙인다. 조건이 하나 더 주어지면 그 점을 지나는 함수 하나로 C가 정해진다. 지수를 올리고 올린 지수로 나누는 규칙은 미분의 규칙을 거꾸로 읽은 것이며, 검산은 결과를 미분해 원래 함수가 나오는지 보면 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>정적분 계산, 속도에서 위치 구하기, f′과 한 점이 주어진 함수 복원에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 부정적분은 미분해서 f가 되는 함수 + C — 검산은 미분이다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-16">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">16</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">정적분</h3>
+              <span class="ask-card__lead">부정적분의 값의 차 — 계산과 성질, 대칭 구간, 정적분으로 정의된 함수</span>
+              <span class="ask-card__formula">∫ₐᵇ f dx = F(b) − F(a) · ∫₋ₐᵃ (홀수차수) dx = 0 · d/dx ∫ₐˣ f dt = f(x)</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>부정적분은 C가 붙어 답이 하나가 아니었다. 답이 딱 하나인 적분도 있다. 구간 [a, b]를 정해 적분하면 부정적분의 값의 차를 구하게 되고, C가 서로 지워져 하나의 수가 나온다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>정적분은 F(b) − F(a), 즉 원시함수의 변화량이다. 그래서 구간을 나누거나 합쳐도 값이 맞고, 위끝과 아래끝을 바꾸면 부호가 바뀐다. 대칭구간에서 홀수 차수 항은 양쪽이 상쇄되어 0이 되고 짝수 차수 항은 두 배가 된다. 위끝이 x인 정적분을 x로 미분하면 다시 f(x)가 되는데, 넓이의 변화율이 높이라는 뜻이다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>넓이와 거리 계산, 정적분으로 정의된 함수의 미분, 미분과 적분을 잇는 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 정적분은 F(b) − F(a) — 답은 하나의 수이고 C는 사라진다.</p>
+          </div>
+        </details>
+        <details class="ask-card" id="card-calculus1-17">
+          <summary class="ask-card__sum">
+            <span class="ask-card__no">17</span>
+            <span class="ask-card__head">
+              <h3 class="ask-card__title">정적분의 활용</h3>
+              <span class="ask-card__lead">넓이와 거리 구하기 — 부호가 바뀌는 곳에서 구간을 나누는 것이 핵심</span>
+              <span class="ask-card__formula">S = ∫|f| dx = ∫(위 − 아래) dx · 변화량 ∫v, 움직인 거리 ∫|v|</span>
+            </span>
+            <span class="ask-card__toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="ask-card__body">
+            <div class="ask-card__block">
+              <h4>왜 이 개념이 필요할까</h4>
+              <p>정적분이 값의 차라는 것을 알면 도형의 넓이를 구할 수 있다. 곡선 아래 넓이를 아주 가는 띠로 쪼개서 더한 것이 정적분이기 때문이다. 그래서 x축 위의 곡선은 정적분이 곧 넓이이고, 아래에 있으면 부호만 바꾸면 된다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>왜 성립할까 (원리)</h4>
+              <p>넓이는 항상 양수지만 정적분은 음수가 될 수 있다. 그래서 부호가 바뀌는 곳에서 구간을 나누고 절댓값을 취한다. 두 곡선 사이의 넓이는 위쪽에서 아래쪽을 뺀 것을 적분한다. 속도를 적분하면 위치의 변화량이고, 속력(|v|)을 적분하면 실제로 움직인 거리다. 방향이 바뀌면 두 값이 달라진다.</p>
+            </div>
+            <div class="ask-card__block">
+              <h4>어디에 쓰나</h4>
+              <p>곡선으로 둘러싸인 넓이, 위치와 이동 거리, 미분·적분 융합 문제에 쓰인다.</p>
+            </div>
+            <p class="ask-card__tip"><strong>기억 포인트</strong> 넓이는 항상 양수, 정적분은 음수가 될 수 있다 — 부호가 바뀌면 구간을 나눈다.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+  <section class="ask-index" aria-labelledby="index-title">
+    <h2 id="index-title">5권 전체 개념 한눈에 보기</h2>
+    <p class="ask-index__note">각 과목의 장을 순서대로 모은 색인입니다. 카드에서 원리와 활용까지 펼쳐 볼 수 있습니다.</p>
+    <div class="ask-index__grid">
+        <div class="ask-index__col">
+          <h3>공통수학1 <small>10개 개념</small></h3>
+          <ul>
+          <li><strong>다항식의 연산</strong> — 식 다듬기의 출발선 — 내림차순 정리, 사칙연산, 곱셈 공식, 다항식의 나눗셈</li>
+          <li><strong>항등식과 나머지정리</strong> — 고차식을 쪼개는 열쇠 — 미정계수법, 나머지·인수정리, 조립제법</li>
+          <li><strong>인수분해</strong> — 펼친 식을 다시 알맹이로 — 공식, 치환, 인수정리를 이용한 고차식, 복이차식</li>
+          <li><strong>복소수</strong> — 제곱해서 음수가 되는 세계 — 허수단위 i, 사칙연산, 켤레복소수, i의 거듭제곱</li>
+          <li><strong>이차방정식</strong> — 근의 성질과 식의 구조 — 근의 공식, 판별식, 근과 계수의 관계</li>
+          <li><strong>이차방정식과 이차함수</strong> — 포물선과 직선의 만남 — 그래프, 교점과 판별식, 꼭짓점과 최대·최소</li>
+          <li><strong>여러 가지 방정식</strong> — 차수와 문자를 다듬는 힘 — 삼·사차방정식, 복이차방정식, x³ = 1의 허근, 연립방정식</li>
+          <li><strong>여러 가지 부등식</strong> — 경계와 그래프의 위·아래 — 일차·연립·절댓값·이차부등식</li>
+          <li><strong>경우의 수</strong> — 세는 기준과 연결의 힘 — 합의 법칙, 곱의 법칙, 순열, 조합</li>
+          <li><strong>행렬</strong> — 가로줄과 세로줄의 격자 — 행렬의 뜻, 상등, 덧셈·뺄셈·실수배, 곱셈, 단위행렬</li>
+          </ul>
+        </div>
+        <div class="ask-index__col">
+          <h3>공통수학2 <small>8개 개념</small></h3>
+          <ul>
+          <li><strong>평면좌표</strong> — 도형을 수로 다루는 첫걸음 — 두 점 사이의 거리, 내분점·외분점, 무게중심</li>
+          <li><strong>직선의 방정식</strong> — 두 점이 정하는 직선 — 기울기, 일반형, 위치 관계, 점과 직선 사이의 거리</li>
+          <li><strong>원의 방정식</strong> — 거리가 일정한 점들의 모임 — 표준형·일반형, 원과 직선, 접선</li>
+          <li><strong>도형의 이동</strong> — 도형을 옮기고 뒤집기 — 평행이동, 대칭이동</li>
+          <li><strong>집합</strong> — 대상들을 한데 묶어 다루기 — 부분집합, 집합의 연산, 원소의 개수</li>
+          <li><strong>명제</strong> — 참과 거짓을 판별하는 말의 규칙 — 역·이·대우, 충분·필요조건, 증명</li>
+          <li><strong>함수</strong> — 입력과 출력의 대응 규칙 — 함수의 뜻, 합성함수, 역함수</li>
+          <li><strong>유리함수와 무리함수</strong> — 분수와 근호가 만드는 곡선 — 점근선, 정의역·치역, 무리방정식</li>
+          </ul>
+        </div>
+        <div class="ask-index__col">
+          <h3>대수 <small>11개 개념</small></h3>
+          <ul>
+          <li><strong>거듭제곱과 거듭제곱근</strong> — 거듭제곱에서 거꾸로 되돌아가기 — n제곱근, 근호의 성질, 크기 비교</li>
+          <li><strong>지수의 확장과 지수법칙</strong> — 지수의 범위를 늘려 가기 — 정수·유리수·실수 지수</li>
+          <li><strong>로그의 뜻과 성질</strong> — 지수를 거꾸로 묻는 수 — 정의, 계산 성질, 밑의 변환</li>
+          <li><strong>상용로그</strong> — 밑이 10인 로그 — 지표와 가수, 자릿수, 실생활 활용</li>
+          <li><strong>지수함수와 로그함수</strong> — 증가와 감소, 그리고 거울상 — 그래프, 대소 비교, 방정식·부등식</li>
+          <li><strong>삼각함수의 뜻</strong> — 각을 숫자로 읽는 법 — 일반각, 호도법, 삼각함수의 정의</li>
+          <li><strong>삼각함수의 그래프</strong> — 출렁이는 곡선의 규칙 — 주기·진폭, 변환, 방정식과 최대·최소</li>
+          <li><strong>사인법칙과 코사인법칙</strong> — 삼각형의 변과 각을 잇는 다리 — 두 법칙과 삼각형의 넓이</li>
+          <li><strong>수열과 등차수열</strong> — 규칙을 따라 줄 서 있는 수 — 수열의 뜻, 일반항과 합</li>
+          <li><strong>등비수열과 수열의 합</strong> — 곱으로 늘어나는 규칙과 더하기의 기호 — 등비수열, 합의 공식, 시그마</li>
+          <li><strong>수학적 귀납법</strong> — 도미노처럼 끝없이 증명하기 — 귀납법의 원리와 증명</li>
+          </ul>
+        </div>
+        <div class="ask-index__col">
+          <h3>확률과 통계 <small>14개 개념</small></h3>
+          <ul>
+          <li><strong>확률과 통계 준비운동</strong> — 확률과 통계의 출발선 — 집합, 수형도, 분수와 비율</li>
+          <li><strong>경우의 수</strong> — 세기의 두 기둥 — 합의 법칙, 곱의 법칙, 약수의 개수</li>
+          <li><strong>순열</strong> — 차례가 중요한 선택 — ₙPᵣ, 팩토리얼, 이웃하는·이웃하지 않는 배열</li>
+          <li><strong>조합</strong> — 순서 없이 고르기 — ₙCᵣ, 조합의 성질, 뽑기와 여사건</li>
+          <li><strong>중복순열과 같은 것이 있는 순열</strong> — 같은 것을 또 써도 될 때와 같은 것이 섞여 있을 때 — nʳ, n!/(p!q!…), 최단 경로</li>
+          <li><strong>중복조합과 이항정리</strong> — 중복을 허용하는 조합과 이항정리 — ₙHᵣ, 방정식의 정수해, 이항계수</li>
+          <li><strong>확률의 뜻과 활용</strong> — 확률의 뜻 — 표본공간, 수학적 확률, 통계적 확률</li>
+          <li><strong>확률의 덧셈정리</strong> — 또는은 더하고 겹침은 빼고, 적어도는 1에서 뺀다 — 덧셈정리, 배반사건, 여사건</li>
+          <li><strong>조건부확률</strong> — …일 때의 확률 — 조건부확률, 곱셈정리, 전확률</li>
+          <li><strong>사건의 독립과 독립시행</strong> — 서로 영향을 주지 않는 사건 — 독립·종속, ₙCᵣ pʳ qⁿ⁻ʳ</li>
+          <li><strong>확률분포</strong> — 확률을 표로 정리하다 — 확률변수, 평균(기댓값), 분산과 표준편차</li>
+          <li><strong>이항분포</strong> — 독립시행의 분포 — B(n, p), 평균 np와 분산 npq</li>
+          <li><strong>정규분포</strong> — 종 모양의 분포 — 연속확률변수, N(m, σ²), 표준화와 근사</li>
+          <li><strong>통계적 추정</strong> — 표본으로 모집단을 짐작하다 — 표본평균의 분포, 모평균의 신뢰구간</li>
+          </ul>
+        </div>
+        <div class="ask-index__col">
+          <h3>미적분Ⅰ <small>18개 개념</small></h3>
+          <ul>
+          <li><strong>미적분 준비운동</strong> — 미적분의 출발선 — 함숫값·합성함수, 인수분해와 인수정리, 기울기와 직선의 방정식</li>
+          <li><strong>극한의 뜻</strong> — 한없이 가까워진다는 말의 정체 — 수렴과 극한값, 좌극한·우극한, x → ∞와 발산</li>
+          <li><strong>극한의 계산</strong> — 식으로 극한값 구하기 — 극한의 성질, 0/0·∞/∞·∞−∞ 꼴, 미정계수</li>
+          <li><strong>함수의 연속</strong> — 연필을 떼지 않고 그린다는 말의 정체 — 연속의 조건, 불연속, 연속함수</li>
+          <li><strong>연속함수의 성질</strong> — 연속이 주는 세 가지 선물 — 사칙연산, 최대·최소 정리, 사잇값 정리</li>
+          <li><strong>미분계수</strong> — 순간의 변화를 재는 방법 — 평균변화율, 미분계수, 접선의 기울기</li>
+          <li><strong>미분가능성과 연속</strong> — 미분계수가 있는 조건 — 좌·우미분계수, 미분가능이면 연속</li>
+          <li><strong>도함수와 미분법</strong> — 모든 점의 미분계수를 한꺼번에 — 도함수, 다항함수의 미분법, 곱의 미분법</li>
+          <li><strong>접선의 방정식</strong> — 미분계수 = 접선의 기울기 — 접점, 기울기, 곡선 밖의 점에서 그은 접선</li>
+          <li><strong>함수의 증가와 감소</strong> — f′(x)의 부호로 오르막·내리막을 읽는다 — 평균값 정리, 증감표, 항상 증가할 조건</li>
+          <li><strong>함수의 극대와 극소</strong> — 증가에서 감소로, 감소에서 증가로 — 극값의 판정, 극값을 가질 조건</li>
+          <li><strong>함수의 그래프</strong> — 증감표를 설계도 삼아 — 삼차·사차함수의 개형, f′의 그래프 읽기</li>
+          <li><strong>방정식·부등식에의 활용</strong> — 방정식의 근 = 그래프의 교점 — 근의 개수, k 분리, 부등식은 최솟값으로</li>
+          <li><strong>최댓값과 최솟값</strong> — 가장 큰 값, 가장 작은 값 — 극값과 양 끝값의 비교, 문장제</li>
+          <li><strong>속도와 가속도</strong> — 위치를 미분하면 속도, 속도를 미분하면 가속도 — 움직이는 점의 분석</li>
+          <li><strong>부정적분</strong> — 미분의 거꾸로 — 적분 공식, 적분상수 C 정하기</li>
+          <li><strong>정적분</strong> — 부정적분의 값의 차 — 계산과 성질, 대칭 구간, 정적분으로 정의된 함수</li>
+          <li><strong>정적분의 활용</strong> — 넓이와 거리 구하기 — 부호가 바뀌는 곳에서 구간을 나누는 것이 핵심</li>
+          </ul>
+        </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="ask-quiz" id="askQuiz" role="dialog" aria-modal="true" aria-labelledby="quizTitle" hidden>
+  <div class="ask-quiz__box">
+    <div class="ask-quiz__top">
+      <span class="ask-quiz__label" id="quizTitle">확인 퀴즈</span>
+      <button class="ask-quiz__close" type="button" aria-label="퀴즈 닫기" data-quiz-close>×</button>
+    </div>
+    <div class="ask-quiz__bar"><i id="quizBar"></i></div>
+    <div id="quizBody"></div>
+  </div>
+</div>
+
+<footer class="kr-footer">
+  <div class="kr-footer__links">
+    <a href="../../index.html">홈</a>
+    <a href="../../math/concept/index.html">공식의 뿌리</a>
+    <a href="../../articles/index.html">지식 칼럼</a>
+    <a href="../../about.html">소개</a>
+    <a href="../../terms.html">이용약관</a>
+    <a href="../../privacy.html">개인정보처리방침</a>
+    <a href="../../contact.html">문의</a>
+  </div>
+  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
+  <p class="kr-footer__note">이 페이지의 개념 정리는 『수학에게 물어봐』 공통수학1·공통수학2·대수·확률과 통계·미적분Ⅰ의 장 구성을 바탕으로 지식뿌리 편집부가 학습용으로 재구성했습니다. 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ── 탭 전환 ─────────────────────────────── */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".ask-tab"));
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".ask-panel"));
+
+  function activate(slug) {
+    tabs.forEach(function (t) {
+      var on = t.dataset.tab === slug;
+      t.classList.toggle("is-active", on);
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(function (p) {
+      var on = p.id === "panel-" + slug;
+      p.classList.toggle("is-active", on);
+      p.hidden = !on;
+    });
+  }
+
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { activate(t.dataset.tab); });
+    t.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      e.preventDefault();
+      var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+      next.focus();
+      activate(next.dataset.tab);
+    });
+  });
+
+  /* ── 확인 퀴즈 ───────────────────────────── */
+  var DATA = {"common1":{"subject":"공통수학1","items":[{"t":"다항식의 연산","f":"(a + b)² = a² + 2ab + b² · A = BQ + R","p":"곱셈 공식은 분배법칙을 여러 번 적용한 결과를 미리 묶어 둔 것이다. (a + b)² = a² + 2ab + b²의 가운데 항 2ab는 a와 b가 서로 한 번씩 짝지어 나오는 경우의 수다. (a + b)(a − b)에서는 두 짝이 서로 지워져 가운데 항이 사라진다. 다항식의 나눗셈도 A = BQ + R(나머지의 차수 < 나누는 식의 차수)로 적으면 몫과 나머지의 구조가 그대로 드러난다."},{"t":"항등식과 나머지정리","f":"f(x) = (x − a)Q(x) + f(a)","p":"f(x) = (x − a)Q(x) + R에서 x = a를 넣으면 (a − a)Q(a) = 0이 되어 R = f(a)만 남는다. 몫이 통째로 사라지는 것이 핵심이다. 나머지가 0이면 f(a) = 0이고, 이는 (x − a)가 인수라는 뜻이므로 인수정리로 이어진다. 조립제법은 이 나눗셈을 계수만 내려 쓰는 표 계산으로 압축한 것이다."},{"t":"인수분해","f":"묶기 → 공식 → 치환 → 인수정리","p":"인수분해가 힘을 갖는 이유는 곱이 0이면 각 인수가 0이라는 성질 때문이다. 식을 곱의 꼴로 바꾸는 순간 방정식의 해가 각 인수에서 바로 읽힌다. 복이차식 x⁴ + ax² + b는 x²을 t로 치환해 이차식으로 낮춘 뒤 다시 되돌린다."},{"t":"복소수","f":"i² = −1 · (a + bi)(a − bi) = a² + b²","p":"계산 규칙은 새로 외우지 않는다. i를 문자처럼 계산하다가 i²이 나오면 −1로 바꾸기만 하면 된다. 분모에 허수가 있으면 켤레복소수를 곱해 분모를 실수로 만든다. (a + bi)(a − bi) = a² + b²이므로 분모가 실수가 된다. i의 거듭제곱은 i, −1, −i, 1 네 가지가 반복된다."},{"t":"이차방정식","f":"x = (−b ± √(b² − 4ac)) / 2a · D = b² − 4ac · α + β = −b/a, αβ = c/a","p":"ax² + bx + c = 0의 양변을 a로 나누고 (x + b/2a)² = (b² − 4ac)/4a² 꼴로 만들면 근의 공식이 나온다. 근호 안의 b² − 4ac가 판별식 D이고, D의 부호가 √D의 성질을 정하므로 근의 종류가 결정된다. 또 ax² + bx + c = a(x − α)(x − β)를 전개해 계수를 비교하면 α + β = −b/a, αβ = c/a가 나온다."},{"t":"이차방정식과 이차함수","f":"D의 부호 = 교점의 개수 · y = a(x − p)² + q","p":"교점은 두 식의 y값이 같아지는 x이므로 연립하면 이차방정식이 되고, 그 근의 개수가 곧 교점의 개수다. 그래서 D > 0이면 두 점에서 만나고, D = 0이면 접하며, D < 0이면 만나지 않는다. 꼭짓점 꼴 y = a(x − p)² + q로 고치면 최대·최소가 바로 보이고, 구간이 정해지면 꼭짓점이 구간 안인지 밖인지로 답이 갈린다."},{"t":"여러 가지 방정식","f":"인수분해 · 치환 · ω³ = 1, ω² + ω + 1 = 0","p":"곱이 0이면 각 인수가 0이라는 성질이 차수를 낮추는 근거다. 복이차방정식은 x²을 t로 두어 이차방정식으로 바꾼다. x³ = 1은 (x − 1)(x² + x + 1) = 0으로 쪼개지고, 허근 ω는 ω³ = 1, ω² + ω + 1 = 0, ω³ⁿ = 1의 주기성을 갖는다. 연립방정식은 한 문자를 소거해 차수를 낮춘다."},{"t":"여러 가지 부등식","f":"음수를 곱하면 부등호 방향이 바뀐다 · x² − 4x + 3 < 0 ⇔ 1 < x < 3","p":"이차부등식은 그래프가 x축 위에 있는지 아래에 있는지로 읽는다. 인수분해해 근을 경계로 잡고, 위로 볼록인지 아래로 볼록인지에 따라 부호가 바뀌는 구간을 정한다. 절댓값 부등식은 |x|의 정의로 경우를 나누거나 양변을 제곱한다. 모든 실수에서 성립한다는 것은 그래프가 x축과 만나지 않는다는 뜻이므로 판별식이 등장한다."},{"t":"경우의 수","f":"또는 → m + n · 차례로 → m × n · ₙCᵣ = ₙPᵣ / r!","p":"합의 법칙은 갈림길, 곱의 법칙은 이어지는 단계라는 그림으로 이해된다. 순열은 자리를 하나씩 채우는 곱의 법칙을 기호로 줄인 것이고, 조합은 같은 r개를 줄 세우는 r!가지가 모두 같은 경우이므로 순열을 r!로 나눈 것이다."},{"t":"행렬","f":"같은 자리끼리 ± · 곱셈은 행 × 열 · AI = IA = A","p":"행렬의 덧셈은 같은 자리의 성분끼리, 곱셈은 왼쪽 행렬의 행과 오른쪽 행렬의 열을 차례로 곱해 더한다. 이 약속 때문에 곱셈에서 교환법칙이 성립하지 않는 경우가 생긴다. 단위행렬 I은 곱해도 상대를 바꾸지 않는 항등원이다."}]},"common2":{"subject":"공통수학2","items":[{"t":"평면좌표","f":"AB = √((x₂−x₁)² + (y₂−y₁)²) · 내분 (mx₂ + nx₁)/(m + n)","p":"두 점 사이의 거리는 가로 차이와 세로 차이를 직각삼각형의 두 변으로 보고 피타고라스 정리를 적용한 것이다. 내분점은 두 점을 m : n의 비율로 섞는 가중 평균이라서, 비율이 큰 쪽 점의 좌표가 더 많이 반영된다. 무게중심은 세 꼭짓점 좌표의 평균이다."},{"t":"직선의 방정식","f":"y − y₁ = m(x − x₁) · 평행 m₁ = m₂, 수직 m₁m₂ = −1 · d = |ax₁ + by₁ + c|/√(a² + b²)","p":"기울기는 x가 1만큼 늘 때 y가 얼마나 변하는가라는 일정한 비율이다. 수직인 두 직선은 방향이 정확히 90° 돌아간 것이므로 기울기의 곱이 −1이 된다. 점과 직선 사이의 거리는 그 점에서 직선에 내린 수선의 길이이고, 분자의 절댓값은 직선의 식에 점을 넣은 값, 분모는 법선의 길이다."},{"t":"원의 방정식","f":"(x − a)² + (y − b)² = r² · 중심까지의 거리 d = r이면 접선","p":"중심에서 직선까지의 거리 d와 반지름 r을 비교하면 위치 관계가 결정된다. d < r이면 두 점에서 만나고, d = r이면 접하며, d > r이면 만나지 않는다. 접점에서는 반지름과 접선이 수직이므로 접선의 기울기는 반지름의 기울기와 곱해서 −1이 된다."},{"t":"도형의 이동","f":"(x, y) → (x + a, y + b) · 도형의 식에는 x → x − a, y → y − b","p":"평행이동한 도형의 식을 구할 때는 옮긴 점을 원래 자리로 되돌려 대입한다. 그래서 x 대신 x − a를 넣는다. 대칭이동은 x축·y축·원점·직선 y = x에 대한 네 가지 규칙으로 정리되고, 축에 대한 대칭은 좌표의 부호를 바꾸는 일이다."},{"t":"집합","f":"부분집합 2ⁿ개 · n(A ∪ B) = n(A) + n(B) − n(A ∩ B)","p":"부분집합은 각 원소를 넣을지 말지 선택하는 일이므로 n개의 원소에서 2ⁿ가지가 나온다. 합집합의 원소 개수에서 교집합을 빼는 이유는 겹친 원소가 두 번 세어지기 때문이다. 드모르간의 법칙은 여집합이 합집합과 교집합을 서로 바꾼다는 규칙이다."},{"t":"명제","f":"p이면 q ⇔ p ⊂ q · 역·이·대우 · 산술평균 ≥ 기하평균","p":"명제와 대우는 참·거짓이 같고, 역과 이는 서로 참·거짓이 같지만 원래 명제와는 다를 수 있다. 그래서 증명에는 대우를 이용하는 방법이 자주 쓰인다. 충분조건과 필요조건도 포함 관계의 방향을 말로 바꾼 것이다. 반례 하나면 명제는 무너진다."},{"t":"함수","f":"같은 입력에 출력은 하나 · (g ∘ f)(x) = g(f(x)) · 역함수는 x와 y를 바꾼다","p":"합성함수는 f를 통과한 결과를 다시 g에 넣는 이중 통과이므로 정의역과 치역의 연결을 확인해야 한다. 역함수는 출력에서 입력으로 되돌아가는 규칙이므로 x와 y를 바꾸고 y에 대해 풀어 얻는다. 역함수가 존재하려면 원래 함수가 일대일 대응이어야 한다."},{"t":"유리함수와 무리함수","f":"y = k/(x − p) + q · y = √(a(x − p)) + q","p":"유리함수의 그래프는 분모가 0이 되는 곳에 수직 점근선, x가 한없이 커질 때 향하는 값에 수평 점근선을 갖는다. 무리함수는 근호 안이 0 이상이어야 하므로 정의역이 제한되고, 시작점에서 그래프가 출발한다. 무리방정식은 양변을 제곱해 풀되, 제곱이 만든 무연근을 원래 식에 대입해 반드시 걸러야 한다."}]},"algebra":{"subject":"대수","items":[{"t":"거듭제곱과 거듭제곱근","f":"(ⁿ√a)ⁿ = a · n이 짝수면 ±, 홀수면 하나","p":"짝수 제곱은 음수까지 양수로 만들어 버리므로 실수인 n제곱근이 두 개(±) 나오고, 홀수 제곱은 부호를 보존하므로 하나만 나온다. 근호끼리 곱하고 나눌 때는 지수를 맞춰야 하고, 크기를 비교할 때는 같은 지수로 고쳐 안쪽 수를 비교한다."},{"t":"지수의 확장과 지수법칙","f":"a⁰ = 1 · a⁻ⁿ = 1/aⁿ · a^(m/n) = ⁿ√(aᵐ)","p":"a³ ÷ a³ = 1이고 지수를 빼면 a⁰이므로 a⁰ = 1로 정한다. a⁰ ÷ a = a⁻¹이므로 a⁻¹ = 1/a이다. 분수 지수는 (a^(1/2))² = a가 되어야 하므로 제곱근과 같아진다. 이렇게 정하면 지수법칙이 정수·유리수·실수 전체에서 그대로 유지된다."},{"t":"로그의 뜻과 성질","f":"aˣ = N ⇔ x = logₐN · logₐMN = logₐM + logₐN · logₐb = log b / log a","p":"로그의 성질은 지수법칙을 로그의 언어로 옮긴 것이다. 곱은 지수의 덧셈이므로 로그에서는 합이 되고, 나눗셈은 차, 거듭제곱은 곱이 된다. 밑의 변환은 같은 값을 다른 밑으로 표현하는 방법이며, 계산기에서 상용로그만 쓸 수 있는 이유이기도 하다. 밑은 1이 아닌 양수, 진수는 양수라는 조건을 늘 확인한다."},{"t":"상용로그","f":"log N = 지표 + 가수 · N = a × 10ⁿ이면 자릿수는 n + 1","p":"1000은 네 자리 수이고 log 1000 = 3이다. 로그의 정수 부분(지표)이 자릿수보다 1 작다는 규칙이 여기서 나온다. 소수 부분(가수)은 숫자의 배열을, 지표는 크기의 자릿수를 담당한다. 그래서 가수가 같으면 숫자의 배열이 같다."},{"t":"지수함수와 로그함수","f":"y = aˣ (a > 1 증가, 0 < a < 1 감소) · y = logₐx는 y = aˣ의 거울상","p":"밑이 1보다 크면 증가하고 0과 1 사이면 감소한다. 이 사실이 대소 비교와 부등식의 부등호 방향을 결정한다. 지수함수는 항상 양수라 x축을 점근선으로 갖고, 로그함수는 진수가 양수인 범위에서만 정의되어 y축을 점근선으로 갖는다."},{"t":"삼각함수의 뜻","f":"180° = π rad · sin θ = y/r, cos θ = x/r, tan θ = y/x","p":"반지름 r인 원 위의 점 (x, y)를 잡으면 sin θ = y/r, cos θ = x/r, tan θ = y/x이다. 호도법은 호의 길이로 각을 재는 방식이라 180° = π라디안이 된다. 이 정의에서는 부호가 사분면에 따라 달라지고, sin²θ + cos²θ = 1이 좌표평면의 피타고라스 정리로 그대로 성립한다."},{"t":"삼각함수의 그래프","f":"y = a sin(bx + c) + d · 진폭 |a|, 주기 2π/|b|, 중심선 d","p":"y = a sin(bx + c) + d에서 |a|는 진폭, 2π/|b|는 주기, d는 중심선, −c/b는 좌우 이동이다. sin과 cos은 주기 2π, tan는 주기 π를 갖고 tan는 점근선을 가진다. 방정식은 그래프와 수평선의 교점을 세는 문제로 바뀌고, 최대·최소는 진폭과 중심선에서 바로 나온다."},{"t":"사인법칙과 코사인법칙","f":"a/sin A = 2R · a² = b² + c² − 2bc cos A · S = ½ab sin C","p":"코사인법칙에서 A = 90°이면 cos 90° = 0이라 −2bc cos A 항이 사라지고 피타고라스 정리가 된다. 그래서 코사인법칙은 피타고라스 정리를 둔각·예각까지 넓힌 것이다. 사인법칙의 비례상수 2R은 외접원의 지름이므로 외접원이 등장하면 사인법칙을 쓴다."},{"t":"수열과 등차수열","f":"aₙ = a₁ + (n − 1)d · Sₙ = n(a₁ + aₙ)/2","p":"첫째항에서 공차를 n − 1번 더하므로 일반항이 a₁ + (n − 1)d이다. 합은 첫째항과 끝항의 평균에 항의 개수를 곱한 것과 같다. 등차중항은 두 수의 정확히 가운데 값이다."},{"t":"등비수열과 수열의 합","f":"aₙ = arⁿ⁻¹ · Sₙ = a(rⁿ − 1)/(r − 1) (r ≠ 1) · Σ","p":"등비수열의 합은 Sₙ과 rSₙ을 빼서 가운데 항을 모두 지우는 방법으로 구한다. 그래서 r ≠ 1 조건이 붙고, r = 1이면 같은 항을 n번 더한 것이 된다. 등비중항은 b² = ac를 만족한다. 시그마는 더하기를 짧게 쓰는 기호일 뿐, 계산 규칙은 합의 성질과 같다."},{"t":"수학적 귀납법","f":"① n = 1 성립 ② n = k 성립 ⇒ n = k + 1 성립","p":"첫 단계는 출발점을 세우고, 둘째 단계는 이웃으로 번지는 규칙을 보인다. 둘째 단계에서 n = k일 때의 가정을 반드시 사용해야 한다. 가정을 쓰지 않으면 그것은 귀납법이 아니라 별개의 증명이다. 부등식과 배수 증명에서도 식을 세우는 순서는 같다."}]},"probstat":{"subject":"확률과 통계","items":[{"t":"확률과 통계 준비운동","f":"n(A ∪ B) = n(A) + n(B) − n(A ∩ B)","p":"합집합의 원소 개수에서 교집합을 빼는 이유는 겹친 원소가 두 번 세어지기 때문이다. 수형도는 갈래를 하나씩 그려 내려가므로 빠짐없이 셀 수 있게 해 준다. 분수로 나타낼 때 분모를 같게 만드는 것은 전체를 같은 크기로 자르는 일이다."},{"t":"경우의 수","f":"또는 → m + n · 차례로 → m × n","p":"더할지 곱할지는 질문 하나로 갈린다. 둘 중 하나만 하면 끝인가, 둘 다 해야 끝인가. 갈림길은 칸을 더하고, 단계는 칸을 곱한다. 약수의 개수도 소인수분해한 뒤 각 지수에 1을 더해 곱하는 방식으로, 곱의 법칙을 그대로 쓴 것이다."},{"t":"순열","f":"ₙPᵣ = n(n − 1)…(n − r + 1) · n!","p":"자리를 하나 채울 때마다 후보가 하나씩 줄어들므로 곱이 이어진다. 이웃해야 하는 것은 한 덩어리로 묶어 줄을 세운 뒤 덩어리 안에서 다시 줄을 세우고, 이웃하지 않아야 하는 것은 나머지를 먼저 세운 뒤 사이 빈자리에 끼워 넣는다."},{"t":"조합","f":"ₙCᵣ = ₙPᵣ / r! = n!/(r!(n − r)!)","p":"같은 r개를 줄 세우는 r!가지가 모두 한 경우로 합쳐지므로 조합은 순열을 r!로 나눈 것이다. 그래서 ₙCᵣ = ₙC₍ₙ₋ᵣ₎이 성립한다. 적어도 하나는 여사건, 즉 전체에서 하나도 없을 경우를 빼는 방법으로 세는 것이 빠르다."},{"t":"중복순열과 같은 것이 있는 순열","f":"중복순열 nʳ · 같은 것이 있는 순열 n!/(p! q! …)","p":"후보가 줄지 않으면 n가지를 r번 곱해 nʳ이다. 같은 것이 섞여 있을 때는 전체 n!에서 같은 것끼리의 순서(p!, q! …)를 나누어 지운다. 최단 경로 문제는 오른쪽으로 가는 횟수와 위로 가는 횟수를 같은 것이 있는 순열로 세는 것과 같다."},{"t":"중복조합과 이항정리","f":"ₙHᵣ = ₙ₊ᵣ₋₁Cᵣ · (a + b)ⁿ의 일반항 ₙCᵣ aⁿ⁻ʳ bʳ","p":"중복조합은 별과 칸막이 그림으로 센다. 사과·배·귤을 별로 놓고 종류 사이에 칸막이를 세우면 별과 칸막이를 늘어놓는 순열이 되어 ₙHᵣ = ₙ₊ᵣ₋₁Cᵣ가 나온다. 이항정리에서는 (a + b)ⁿ을 전개할 때 b를 r번 고르는 경우가 ₙCᵣ가지이므로 계수가 이항계수가 된다."},{"t":"확률의 뜻과 활용","f":"P(A) = n(A)/n(S)","p":"같은 정도로 일어날 때는 경우의 수의 비로 구하는 수학적 확률을 쓰고, 실제로 많이 반복해 얻은 상대도수는 통계적 확률이다. 반복 횟수가 늘수록 통계적 확률은 수학적 확률에 가까워진다. 확률은 0 이상 1 이하이고, 모든 근원사건의 확률 합은 1이다."},{"t":"확률의 덧셈정리","f":"P(A ∪ B) = P(A) + P(B) − P(A ∩ B) · P(Aᶜ) = 1 − P(A)","p":"두 사건이 동시에 일어날 수 없으면(배반) 교집합이 비어 있어 그냥 더하면 된다. 겹치면 겹친 만큼을 뺀다. 적어도 하나가 나오는 문제는 정면으로 세기 어려우므로, 하나도 일어나지 않을 확률을 1에서 빼는 여사건이 훨씬 빠르다."},{"t":"조건부확률","f":"P(B|A) = P(A ∩ B)/P(A) · P(A ∩ B) = P(A)P(B|A)","p":"범위가 줄면 분모도 줄어든다. 조건이 일어난 세계가 새로운 전체가 되므로 분모가 P(A)가 된다. 이 식을 뒤집으면 P(A ∩ B) = P(A)P(B|A)인 곱셈정리가 되고, 차례로 일어나는 사건의 확률을 곱으로 계산하는 근거가 된다. 결과에서 원인을 되짚는 문제도 이 식으로 푼다."},{"t":"사건의 독립과 독립시행","f":"P(A ∩ B) = P(A)P(B) · ₙCᵣ pʳ qⁿ⁻ʳ","p":"독립이면 동시에 일어날 확률이 각 확률의 곱이 된다. 독립인 시행을 n번 반복할 때 성공 횟수가 r인 확률은, 성공 r번과 실패 n − r번의 확률 곱에 성공할 위치를 고르는 ₙCᵣ를 곱해 구한다. 이 공식이 이항분포의 출발점이다."},{"t":"확률분포","f":"E(X) = Σ x p · V(X) = E(X²) − {E(X)}²","p":"표에서 읽는 것은 두 가지다. 가운데가 어디쯤인지(평균 = 기댓값)와 얼마나 흩어져 있는지(분산·표준편차). 기댓값은 값 × 확률의 가중 평균이고, 분산은 편차 제곱의 평균이다. 계산은 V(X) = E(X²) − {E(X)}²로 하는 편이 빠르다. aX + b 같은 변형에서도 평균과 분산의 규칙이 정해져 있다."},{"t":"이항분포","f":"P(X = r) = ₙCᵣ pʳ qⁿ⁻ʳ · E(X) = np, V(X) = npq","p":"확률은 9장에서 배운 ₙCᵣ pʳ qⁿ⁻ʳ 그대로다. 평균과 분산은 한 번의 시행에서 얻은 값을 n번 더한 것과 같아서 E(X) = np, V(X) = npq로 간단해진다. 그래서 분포표를 만들지 않아도 된다."},{"t":"정규분포","f":"Z = (X − m)/σ ~ N(0, 1) · 곡선 아래 넓이 = 확률","p":"정규분포마다 모양이 다르면 표도 무수히 많아야 한다. 그래서 표준화 Z = (X − m)/σ를 한다. 평균을 0, 표준편차를 1로 맞추면 모든 정규분포가 표준정규분포 N(0, 1) 하나로 바뀌어 표 하나로 다 풀린다. 정규분포는 평균에 대해 대칭이라 넓이의 절반이 0.5라는 성질도 쓸 수 있다."},{"t":"통계적 추정","f":"E(X̄) = m, σ(X̄) = σ/√n · x̄ ± k·σ/√n","p":"표본은 뽑을 때마다 달라지므로 표본평균도 확률변수로 보고 분포를 연구한다. 핵심은 E(X̄) = m, σ(X̄) = σ/√n이다. 표본이 클수록 흩어짐이 1/√n로 줄어들어 믿을 수 있게 되고, 여기에 신뢰도를 곱해 모평균이 들어 있을 구간을 만든다."}]},"calculus1":{"subject":"미적분Ⅰ","items":[{"t":"미적분 준비운동","f":"(g ∘ f)(x) = g(f(x)) · f(a) = 0 ⇔ (x − a)가 인수 · m = Δy/Δx","p":"합성함수는 통과가 두 번인 함수이고, 인수분해는 곱이 0이면 한쪽이 0이라는 성질로 근을 드러낸다. 나머지정리 f(a)는 다항식을 나눈 나머지를 대입만으로 얻는다. 두 점을 지나는 직선의 기울기는 변화의 비가 일정하다는 뜻이다."},{"t":"극한의 뜻","f":"lim f(x) = L ⇔ 좌극한 = 우극한 = L","p":"x가 a에 가까워질 때 f(x)가 어디로 향하는가가 극한값이고, 그 점에서의 함숫값 f(a)와는 다른 이야기다. 그래서 극한값과 함숫값이 달라도 된다. 왼쪽에서 오는 길과 오른쪽에서 오는 길이 다르면 하나의 극한값이 정해지지 않으므로, 좌극한과 우극한이 같을 때만 극한값이 존재한다. 한없이 커지는 상태는 수가 아니므로 ∞를 수처럼 계산하지 않는다."},{"t":"극한의 계산","f":"0/0 → 약분·유리화 · ∞/∞ → 최고차항으로 나누기","p":"0/0 꼴은 분모와 분자가 함께 0이 되는 것이므로, 공통인수 (x − a)를 찾아 약분하면 막힘이 풀린다. 제곱근이 있으면 켤레를 곱해 유리화한다. ∞/∞ 꼴은 최고차항으로 분모와 분자를 나누면 남는 항이 0으로 가서 판정된다. 극한값이 주어진 상수 문제에서는 분모가 0으로 가면 분자도 0으로 가야 한다는 조건으로 미정계수를 찾는다."},{"t":"함수의 연속","f":"좌극한 = 우극한 = f(a)이면 x = a에서 연속","p":"세 조건 중 하나라도 어긋나면 그래프에 구멍이나 점프가 생긴다. 함숫값이 없으면 점이 비어 있고, 극한값이 없으면 좌우가 갈라지며, 둘이 다르면 점이 떨어져 있다. 구간별로 정의된 함수는 연결점 하나만 확인하면 되고, 구간의 끝점에서는 한쪽 극한만 본다."},{"t":"연속함수의 성질","f":"연속 + 닫힌구간 ⇒ 최대·최소 존재 · 연속 + f(a)f(b) < 0 ⇒ 근 존재","p":"이 당연한 느낌 덕분에 방정식의 해가 어느 구간에 있는지 풀지 않고도 장담할 수 있다. 부호가 다른 두 끝값을 가지면 그래프가 x축을 가로질러야 하므로 근이 존재한다. 다만 부호가 같다고 근이 없다고 단정할 수는 없는데, 두 번 만나고 돌아올 수 있기 때문이다. 몫의 연속은 분모가 0이 아닐 때만 보장된다."},{"t":"미분계수","f":"f′(a) = lim (f(a + h) − f(a))/h = 접선의 기울기","p":"평균변화율은 두 점을 잇는 할선의 기울기이고, 구간을 한없이 줄이면 할선이 접선으로 다가간다. 그래서 미분계수는 접선의 기울기다. 정의식은 두 가지 모양이 있지만 같은 말이며, 분모를 분자의 h에 맞추는 것이 계산의 핵심이다."},{"t":"미분가능성과 연속","f":"미분가능 ⇒ 연속 · 연결점에서 연속 + 좌미분계수 = 우미분계수","p":"좌미분계수와 우미분계수가 같을 때 그 점에서 미분가능하다. 미분가능하면 반드시 연속이지만, 연속이라고 해서 미분가능한 것은 아니다. 꺾인 점이 대표적인 반례다. 불연속이면 변화량의 비가 발산하므로 미분계수 자체가 존재하지 않는다."},{"t":"도함수와 미분법","f":"(xⁿ)′ = nxⁿ⁻¹ · (fg)′ = f′g + fg′","p":"지수가 앞으로 내려오는 이유는 (x + h)ⁿ을 전개했을 때 h의 1차 항이 n·xⁿ⁻¹·h이기 때문이다. 나머지 항은 h² 이상이라 h로 나누면 0으로 간다. 합과 차는 항별로 미분해도 되고, 곱은 f′g + fg′로 두 덩어리가 나온다. 상수를 곱한 것은 상수가 그대로 남는다."},{"t":"접선의 방정식","f":"y − f(a) = f′(a)(x − a) · 수직이면 기울기의 곱은 −1","p":"접선의 방정식은 중학교에서 배운 직선의 방정식과 같고, 기울기 자리에 미분계수를 넣은 것뿐이다. 기울기가 주어진 경우에는 f′(x) = m으로 접점을 찾고, 곡선 밖의 점이 주어진 경우에는 접점을 t로 놓아 그 점을 지나는 조건을 세운다. 접선에 수직인 직선은 기울기의 곱이 −1이다."},{"t":"함수의 증가와 감소","f":"f′ > 0 ⇒ 증가, f′ < 0 ⇒ 감소 · 항상 증가 ⇒ f′ ≥ 0 (D ≤ 0)","p":"평균값 정리에 따르면 어떤 구간에서 평균변화율은 그 구간 어딘가의 순간변화율과 같다. 그래서 f′ ≥ 0이면 그 구간 전체가 증가한다. f′의 부호는 f′ = 0이 되는 근에서만 바뀌므로 그 근을 경계로 부호를 조사하고 증감표로 정리한다. 항상 증가하려면 f′ ≥ 0이 모든 x에서 성립해야 하므로 이차함수 f′의 판별식이 0 이하라는 조건이 된다."},{"t":"함수의 극대와 극소","f":"f′(a) = 0 그리고 부호 변화 · 삼차함수가 극값을 가지면 f′의 D > 0","p":"f′ = 0인 점이 모두 극값은 아니다. 그 점을 지나며 f′의 부호가 실제로 바뀌어야 한다. 부호가 바뀌지 않으면 잠깐 평평해졌다가 같은 방향으로 계속 가므로 극값이 아니다. 삼차함수가 극값을 가지려면 도함수인 이차함수가 부호를 바꿔야 하므로 판별식이 양수여야 한다. 극값은 근처에서의 최대·최소이고 전체에서의 최대·최소와는 다르다."},{"t":"함수의 그래프","f":"증감표 + 극값 + 절편 + 양 끝 모양","p":"양 끝 모양은 최고차항이 정한다. 최고차항의 차수와 계수 부호만 보면 오른쪽 끝과 왼쪽 끝이 어디로 향하는지 알 수 있다. 그래서 삼차함수의 개형은 네 가지로 정리되고, 사차함수의 극값은 1개 또는 3개다. 반대로 f′의 그래프에서 f′의 부호를 읽으면 f의 증감을 되살릴 수 있다."},{"t":"방정식·부등식에의 활용","f":"근 = 교점 · (극댓값)×(극솟값) < 0이면 서로 다른 세 실근 · 항상 성립 ⇔ 최솟값 ≥ 0","p":"문자 k가 들어간 방정식은 k를 한쪽으로 몰아 y = f(x)와 y = k의 교점을 세는 문제로 바꾼다. 고정된 그래프 위로 수평선을 움직이며 교점 수를 세는 것이다. 극값의 부호로 근의 개수를 판정할 수 있는 이유도 같다. 부등식은 그래프의 위·아래, 즉 최솟값이나 최댓값으로 판정한다. 모든 x에서 성립한다는 것은 최솟값이 0 이상이라는 뜻이다."},{"t":"최댓값과 최솟값","f":"최대·최소 후보 = 극값 + 양 끝값","p":"닫힌구간에서는 극값과 양 끝의 값만 비교하면 된다. 안쪽에서 최대가 되면 그 점은 극대이고, 그렇지 않으면 끝점이다. 닫힌구간에서는 연속이라는 조건 덕분에 최대·최소가 반드시 존재한다. 정의역이 바뀌면 답도 바뀌므로 범위를 먼저 확인한다."},{"t":"속도와 가속도","f":"v = x′ = f′(t) · a = v′ = f″(t) · v·a > 0이면 속력 증가","p":"위치를 한 번 미분하면 속도, 속도를 한 번 더 미분하면 가속도다. 속도의 부호는 방향을 알려 주므로 부호가 바뀌면 방향이 바뀐 것이다. 속도와 가속도의 부호가 같으면 속력이 커지고 다르면 줄어든다. 방향이 바뀌면 움직인 거리와 위치의 변화량이 달라지므로 구간을 나눠 계산한다."},{"t":"부정적분","f":"∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1)","p":"상수를 미분하면 0이므로 미분의 역과정에서는 C만큼 평행이동한 함수들이 모두 답이 된다. 그래서 적분상수 C를 붙인다. 조건이 하나 더 주어지면 그 점을 지나는 함수 하나로 C가 정해진다. 지수를 올리고 올린 지수로 나누는 규칙은 미분의 규칙을 거꾸로 읽은 것이며, 검산은 결과를 미분해 원래 함수가 나오는지 보면 된다."},{"t":"정적분","f":"∫ₐᵇ f dx = F(b) − F(a) · ∫₋ₐᵃ (홀수차수) dx = 0 · d/dx ∫ₐˣ f dt = f(x)","p":"정적분은 F(b) − F(a), 즉 원시함수의 변화량이다. 그래서 구간을 나누거나 합쳐도 값이 맞고, 위끝과 아래끝을 바꾸면 부호가 바뀐다. 대칭구간에서 홀수 차수 항은 양쪽이 상쇄되어 0이 되고 짝수 차수 항은 두 배가 된다. 위끝이 x인 정적분을 x로 미분하면 다시 f(x)가 되는데, 넓이의 변화율이 높이라는 뜻이다."},{"t":"정적분의 활용","f":"S = ∫|f| dx = ∫(위 − 아래) dx · 변화량 ∫v, 움직인 거리 ∫|v|","p":"넓이는 항상 양수지만 정적분은 음수가 될 수 있다. 그래서 부호가 바뀌는 곳에서 구간을 나누고 절댓값을 취한다. 두 곡선 사이의 넓이는 위쪽에서 아래쪽을 뺀 것을 적분한다. 속도를 적분하면 위치의 변화량이고, 속력(|v|)을 적분하면 실제로 움직인 거리다. 방향이 바뀌면 두 값이 달라진다."}]}};
+  var quiz = document.getElementById("askQuiz");
+  var body = document.getElementById("quizBody");
+  var bar = document.getElementById("quizBar");
+  var state = null;
+
+  function shuffle(a) {
+    var arr = a.slice();
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+    }
+    return arr;
+  }
+
+  function firstSentence(text) {
+    var cut = text.search(/\.\s/);
+    return cut > 20 ? text.slice(0, cut + 1) : text;
+  }
+
+  function buildQuestions(slug) {
+    var sub = DATA[slug];
+    var pool = sub.items;
+    var picked = shuffle(pool);
+    var n = Math.min(8, picked.length);
+    var qs = [];
+    for (var i = 0; i < n; i++) {
+      var item = picked[i];
+      var others = shuffle(pool.filter(function (x) { return x.t !== item.t; })).slice(0, 3);
+      var useFormula = Math.random() < 0.5;
+      qs.push({
+        answer: item.t,
+        promptKind: useFormula ? "규칙" : "원리",
+        prompt: useFormula ? item.f : firstSentence(item.p),
+        options: shuffle([item.t].concat(others.map(function (x) { return x.t; })))
+      });
+    }
+    return { slug: slug, subject: sub.subject, questions: qs, idx: 0, score: 0 };
+  }
+
+  function openQuiz(slug) {
+    state = buildQuestions(slug);
+    quiz.hidden = false;
+    quiz.classList.add("is-open");
+    document.body.style.overflow = "hidden";
+    renderQuestion();
+  }
+
+  function closeQuiz() {
+    quiz.classList.remove("is-open");
+    quiz.hidden = true;
+    document.body.style.overflow = "";
+    state = null;
+  }
+
+  function renderQuestion() {
+    var s = state, q = s.questions[s.idx];
+    bar.style.width = (s.idx / s.questions.length) * 100 + "%";
+    var html = '<p class="ask-quiz__label" style="margin:0 0 10px">' + s.subject + ' · ' + (s.idx + 1) + ' / ' + s.questions.length + '</p>' +
+      '<h3 class="ask-quiz__q">다음 ' + q.promptKind + '이 말하는 개념은?</h3>' +
+      '<p class="ask-quiz__prompt">' + escapeHtml(q.prompt) + '</p><div class="ask-quiz__opts" id="quizOpts">';
+    q.options.forEach(function (o) {
+      html += '<button type="button" class="ask-quiz__opt" data-opt="' + escapeHtml(o) + '">' + escapeHtml(o) + '</button>';
+    });
+    html += '</div><p class="ask-quiz__feedback" id="quizFeedback"></p>' +
+      '<button type="button" class="ask-quiz__next" id="quizNext">다음 문제</button>';
+    body.innerHTML = html;
+    document.getElementById("quizNext").addEventListener("click", nextQuestion);
+    Array.prototype.forEach.call(document.querySelectorAll(".ask-quiz__opt"), function (btn) {
+      btn.addEventListener("click", function () { answer(btn, q); });
+    });
+  }
+
+  function answer(btn, q) {
+    var opts = document.querySelectorAll(".ask-quiz__opt");
+    var correct = btn.dataset.opt === q.answer;
+    Array.prototype.forEach.call(opts, function (o) {
+      o.disabled = true;
+      if (o.dataset.opt === q.answer) o.classList.add("is-correct");
+    });
+    if (!correct) btn.classList.add("is-wrong");
+    if (correct) state.score++;
+    var fb = document.getElementById("quizFeedback");
+    fb.innerHTML = (correct ? "<strong>정답입니다.</strong> " : "<strong>아쉽습니다.</strong> ") +
+      "정답은 ‘" + escapeHtml(q.answer) + "’입니다.";
+    var next = document.getElementById("quizNext");
+    next.textContent = state.idx === state.questions.length - 1 ? "결과 보기" : "다음 문제";
+    next.classList.add("is-show");
+    next.focus();
+  }
+
+  function nextQuestion() {
+    if (state.idx === state.questions.length - 1) return renderResult();
+    state.idx++;
+    renderQuestion();
+  }
+
+  function renderResult() {
+    bar.style.width = "100%";
+    var s = state;
+    var msg = s.score === s.questions.length ? "완벽합니다. 개념이 제대로 잡혀 있습니다."
+      : s.score >= Math.ceil(s.questions.length * 0.7) ? "좋습니다. 틀린 개념만 카드에서 다시 확인해 보세요."
+      : "카드의 ‘왜 성립할까’ 부분을 먼저 읽고 다시 도전해 보세요.";
+    body.innerHTML = '<div class="ask-quiz__result">' +
+      '<p class="ask-quiz__label" style="margin:0 0 8px">' + s.subject + ' 확인 퀴즈</p>' +
+      '<div class="score">' + s.score + ' <span style="color:#6f7a89;font-size:1.4rem">/ ' + s.questions.length + '</span></div>' +
+      '<p>' + msg + '</p>' +
+      '<div class="ask-quiz__actions">' +
+      '<button type="button" class="ask-quiz__again" id="quizAgain">다시 풀기</button>' +
+      '<button type="button" class="ask-quiz__quit" id="quizQuit">닫기</button></div></div>';
+    document.getElementById("quizAgain").addEventListener("click", function () { openQuiz(s.slug); });
+    document.getElementById("quizQuit").addEventListener("click", closeQuiz);
+  }
+
+  function escapeHtml(str) {
+    return String(str).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".ask-quiz-btn"), function (b) {
+    b.addEventListener("click", function () { openQuiz(b.dataset.quiz); });
+  });
+  document.querySelector("[data-quiz-close]").addEventListener("click", closeQuiz);
+  quiz.addEventListener("click", function (e) { if (e.target === quiz) closeQuiz(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && state) closeQuiz(); });
+})();
+</script>
+</body>
+</html>

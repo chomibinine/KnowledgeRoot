@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>삼각함수는 왜 원에서 정의할까 — 90도를 넘는 각을 다루는 법 | 지식뿌리 칼럼</title>
+<meta name="description" content="직각삼각형에는 90도보다 큰 각이 없습니다. 그래서 삼각비를 좌표평면의 원으로 옮깁니다. 그 순간 시계처럼 도는 각과 부호의 규칙이 생깁니다.">
+<meta name="keywords" content="삼각함수, 일반각, 호도법, 사인법칙, 코사인법칙, 삼각비, 대수">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/math-ask-trig-circle.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="삼각함수는 왜 원에서 정의할까 — 90도를 넘는 각을 다루는 법 | 지식뿌리 칼럼">
+<meta property="og:description" content="직각삼각형에는 90도보다 큰 각이 없습니다. 그래서 삼각비를 좌표평면의 원으로 옮깁니다. 그 순간 시계처럼 도는 각과 부호의 규칙이 생깁니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/math-ask-trig-circle.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="삼각함수는 왜 원에서 정의할까 — 90도를 넘는 각을 다루는 법 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="직각삼각형에는 90도보다 큰 각이 없습니다. 그래서 삼각비를 좌표평면의 원으로 옮깁니다. 그 순간 시계처럼 도는 각과 부호의 규칙이 생깁니다.">
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"삼각함수는 왜 원에서 정의할까 — 90도를 넘는 각을 다루는 법","description":"직각삼각형에는 90도보다 큰 각이 없습니다. 그래서 삼각비를 좌표평면의 원으로 옮깁니다. 그 순간 시계처럼 도는 각과 부호의 규칙이 생깁니다.",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-ask-trig-circle.html"}}
+</script>
+</head>
+<body class="kr">
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="../index.html">홈</a>
+      <a href="../articles/index.html" aria-current="page">지식 칼럼</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+<main class="kr-wrap">
+  <article class="kr-article" style="--kr-accent:#f1c40f;--kr-accent-soft:#f1c40f24">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="../math/ask/index.html#card-algebra-6" style="color:#f1c40f;background:#f1c40f18;border-color:#f1c40f44">수학 개념 · 대수</a>
+      <h1>삼각함수는 왜 원에서 정의할까 — 90도를 넘는 각을 다루는 법</h1>
+      <p>직각삼각형에는 90도보다 큰 각이 없습니다. 그래서 삼각비를 좌표평면의 원으로 옮깁니다. 그 순간 시계처럼 도는 각과 부호의 규칙이 생깁니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
+      <span>약 4분</span><span>·</span>
+      <span>1,646자</span>
+    </div>
+    <div class="kr-prose">
+
+<p>삼각비는 직각삼각형에서 정의된다. 그런데 직각삼각형에는 90도보다 큰 각이 없다. 그렇다면 120도, 270도, −30도의 사인과 코사인은 어떻게 정의할까. 답은 무대를 바꾸는 것이다. 삼각비를 좌표평면의 <strong>원</strong> 위로 옮기면, 어떤 각에도 sin과 cos을 정의할 수 있다.</p>
+
+<h2>1. 원 위의 점으로 정의하기</h2>
+<p>원점을 중심으로 하고 반지름이 r인 원을 그린다. 각 θ의 동경(시초선에서 반시계 방향으로 θ만큼 회전한 반직선)이 원과 만나는 점을 (x, y)라 하자. 이때</p>
+<p style="text-align:center"><strong>sin θ = y/r, cos θ = x/r, tan θ = y/x</strong></p>
+<p>로 정의한다. 직각삼각형에서 “높이/빗변”이던 sin이 “y좌표/반지름”이 된 것뿐이지만, 이 변화가 결정적이다. x와 y에 음수가 올 수 있기 때문이다. 그래서 90도를 넘는 각에도 부호가 붙은 값이 자연스럽게 정의된다.</p>
+
+<h2>2. 호도법은 각을 길이로 재는 방법</h2>
+<p>각을 도로 재는 것은 바빌로니아의 60진법 유산이다. 수학에서는 반지름과 같은 길이의 호가 만드는 중심각을 1라디안으로 정한다. 원둘레가 2πr이므로 한 바퀴는 2π라디안이고, 따라서 180° = π라디안이다. 이 정의를 쓰면 호의 길이는 l = rθ, 부채꼴의 넓이는 S = ½r²θ로 간단해진다. 도를 쓰면 매번 180으로 나눠야 하지만, 라디안은 길이 그 자체라서 계산이 깔끔해진다.</p>
+
+<h2>3. 사분면에 따른 부호</h2>
+<div class="kr-table-wrap">
+<table class="kr-table">
+  <caption>표 1. 사분면과 삼각함수의 부호</caption>
+  <thead><tr><th>사분면</th><th>sin</th><th>cos</th><th>tan</th></tr></thead>
+  <tbody>
+    <tr><td>제1사분면</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>제2사분면</td><td>+</td><td>−</td><td>−</td></tr>
+    <tr><td>제3사분면</td><td>−</td><td>−</td><td>+</td></tr>
+    <tr><td>제4사분면</td><td>−</td><td>+</td><td>−</td></tr>
+  </tbody>
+</table>
+</div>
+<p>부호를 외우지 않아도 된다. sin은 y좌표, cos은 x좌표이므로 그 점이 어느 사분면에 있는지만 보면 된다. tan는 y/x이므로 부호가 같은 사분면에서 양수다.</p>
+
+<h2>4. 피타고라스 정리가 그대로 살아 있다</h2>
+<p>원 위의 점 (x, y)는 x² + y² = r²을 만족한다. 양변을 r²으로 나누면 (x/r)² + (y/r)² = 1, 즉 sin²θ + cos²θ = 1이 된다. 삼각함수의 기본 관계식은 새로운 공식이 아니라 좌표평면 위의 피타고라스 정리다. 그래서 sin 값만 알면 cos의 크기를 구할 수 있고, 부호는 사분면으로 결정한다.</p>
+
+<h2>5. 직각이 아닌 삼각형으로 확장</h2>
+<p>원에서 정의한 삼각함수는 직각삼각형 밖으로도 나아간다. 사인법칙 a/sin A = 2R은 각과 마주 보는 변의 비가 일정하다는 규칙이고, 코사인법칙 a² = b² + c² − 2bc cos A는 피타고라스 정리의 확장이다. A = 90°이면 cos 90° = 0이라 마지막 항이 사라져 피타고라스 정리가 되기 때문이다. 그래서 코사인법칙은 “직각이 아닐 때의 피타고라스 정리”라고 부를 수 있다.</p>
+
+<div class="kr-callout"><strong>기억 포인트</strong>삼각함수는 원 위의 좌표다. sin은 y, cos은 x, tan는 y/x. 부호는 사분면이 정하고, sin²θ + cos²θ = 1은 피타고라스 정리다.</div>
+
+<h2>6. 정리</h2>
+<ul>
+  <li>삼각비를 원으로 옮기면 90도보다 큰 각과 음의 각을 다룰 수 있다.</li>
+  <li>180° = π라디안이고, 호의 길이는 l = rθ다.</li>
+  <li>부호는 좌표의 부호에서 나오므로 외울 필요가 없다.</li>
+  <li>sin²θ + cos²θ = 1은 원의 방정식에서 나온다.</li>
+  <li>사인법칙과 코사인법칙은 직각이 아닌 삼각형으로의 확장이다.</li>
+</ul>
+<p>삼각함수가 갑자기 어려워지는 지점은 정의가 바뀌는 순간이다. 직각삼각형의 비율에서 원 위의 좌표로 옮겨졌다는 사실만 붙잡으면, 그래프와 방정식도 같은 그림 위에서 이해된다.</p>
+
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>삼각함수 카드로 복습하기</strong>대수의 ‘삼각함수의 뜻’, ‘사인법칙과 코사인법칙’ 카드에서 원리와 활용을 확인해 보세요.</p>
+      <a class="kr-btn" href="../math/ask/index.html">개념 카드로 보기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./math-ask-log-definition.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathAsk</span>
+        <h3>로그는 지수를 거꾸로 묻는 수 — 성질은 지수법칙의 번역이다</h3>
+        <p>지수의 역으로 정의되는 로그의 구조를 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./math-ask-circle-equation.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathAsk</span>
+        <h3>원의 방정식은 거리 공식이다 — 중심과 반지름만 남기는 정리</h3>
+        <p>원의 정의를 식으로 옮기는 과정과 접선의 성질을 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<footer class="kr-footer">
+  <div class="kr-footer__links">
+    <a href="../about.html">소개</a>
+    <a href="../terms.html">이용약관</a>
+    <a href="../privacy.html">개인정보처리방침</a>
+    <a href="../contact.html">문의</a>
+  </div>
+  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
+  <p class="kr-footer__note">지식뿌리는 국어·영어·한자·사회·과학·수학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다. 이 칼럼은 『수학에게 물어봐』 시리즈의 장 구성을 바탕으로 편집부가 다시 쓴 해설입니다.</p>
+</footer>
+</body>
+</html>

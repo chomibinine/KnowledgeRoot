@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>명제는 집합의 포함 관계다 — 대우·충분조건·반례로 판단하기 | 지식뿌리 칼럼</title>
+<meta name="description" content="‘p이면 q’는 p를 만족하는 것들의 모임이 q 안에 들어간다는 뜻입니다. 명제를 집합으로 번역하면 역·이·대우와 충분·필요조건이 한 번에 정리됩니다.">
+<meta name="keywords" content="명제, 집합, 포함관계, 대우, 충분조건, 필요조건, 반례, 공통수학2">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/math-ask-proposition-set.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="명제는 집합의 포함 관계다 — 대우·충분조건·반례로 판단하기 | 지식뿌리 칼럼">
+<meta property="og:description" content="‘p이면 q’는 p를 만족하는 것들의 모임이 q 안에 들어간다는 뜻입니다. 명제를 집합으로 번역하면 역·이·대우와 충분·필요조건이 한 번에 정리됩니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/math-ask-proposition-set.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="명제는 집합의 포함 관계다 — 대우·충분조건·반례로 판단하기 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="‘p이면 q’는 p를 만족하는 것들의 모임이 q 안에 들어간다는 뜻입니다. 명제를 집합으로 번역하면 역·이·대우와 충분·필요조건이 한 번에 정리됩니다.">
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"명제는 집합의 포함 관계다 — 대우·충분조건·반례로 판단하기","description":"‘p이면 q’는 p를 만족하는 것들의 모임이 q 안에 들어간다는 뜻입니다. 명제를 집합으로 번역하면 역·이·대우와 충분·필요조건이 한 번에 정리됩니다.",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-ask-proposition-set.html"}}
+</script>
+</head>
+<body class="kr">
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="../index.html">홈</a>
+      <a href="../articles/index.html" aria-current="page">지식 칼럼</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+<main class="kr-wrap">
+  <article class="kr-article" style="--kr-accent:#f1c40f;--kr-accent-soft:#f1c40f24">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="../math/ask/index.html#card-common2-6" style="color:#f1c40f;background:#f1c40f18;border-color:#f1c40f44">수학 개념 · 공통수학2</a>
+      <h1>명제는 집합의 포함 관계다 — 대우·충분조건·반례로 판단하기</h1>
+      <p>‘p이면 q’는 p를 만족하는 것들의 모임이 q 안에 들어간다는 뜻입니다. 명제를 집합으로 번역하면 역·이·대우와 충분·필요조건이 한 번에 정리됩니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
+      <span>약 4분</span><span>·</span>
+      <span>1,709자</span>
+    </div>
+    <div class="kr-prose">
+
+<p>“모든”, “어떤”, “이면”이 섞이면 문장의 참·거짓을 판단하기가 갑자기 어려워진다. 해결책은 번역이다. 명제를 <strong>집합의 포함 관계</strong>로 바꾸면 판단이 단순해진다. “p이면 q다”는 p를 만족하는 것들의 모임이 q의 모임 안에 들어간다는 뜻이기 때문이다.</p>
+
+<h2>1. 집합이 되려면 기준이 분명해야 한다</h2>
+<p>“키 큰 사람의 모임”은 집합이 아니다. 누가 키가 큰지는 사람마다 다르게 판단하기 때문이다. 반면 “키 170cm 이상인 사람의 모임”은 누가 봐도 같은 답이 나오므로 집합이다. 수학이 기준의 명확함을 요구하는 이유는 그래야 세고, 비교하고, 증명할 수 있기 때문이다. 명제 단원이 어려운 이유도 여기에 있다. 문장을 집합으로 바꾸려면 먼저 기준이 분명해야 한다.</p>
+
+<h2>2. “p이면 q”는 포함 관계다</h2>
+<p>p를 참으로 만드는 대상들의 집합을 P, q를 참으로 만드는 집합을 Q라 하자. “p이면 q다”가 참이라는 것은 P의 모든 원소가 Q에 속한다는 뜻, 즉 P ⊂ Q다. 이 번역 하나로 판단이 쉬워진다. 예를 들어 “4의 배수이면 짝수다”는 {4의 배수} ⊂ {짝수}이므로 참이다. 반대로 “짝수이면 4의 배수다”는 {짝수} ⊂ {4의 배수}가 아니므로 거짓이다. 거짓임을 보이는 데는 반례 하나로 충분하다. 2는 짝수지만 4의 배수가 아니다.</p>
+
+<h2>3. 역·이·대우는 참·거짓이 어떻게 이어지는가</h2>
+<div class="kr-table-wrap">
+<table class="kr-table">
+  <caption>표 1. 명제와 그 변형의 참·거짓 관계</caption>
+  <thead><tr><th>이름</th><th>모양</th><th>원래 명제와의 관계</th></tr></thead>
+  <tbody>
+    <tr><td>원래 명제</td><td>p → q</td><td>기준</td></tr>
+    <tr><td>역</td><td>q → p</td><td>참·거짓이 다를 수 있음</td></tr>
+    <tr><td>이</td><td>~p → ~q</td><td>역과 참·거짓이 같음</td></tr>
+    <tr><td>대우</td><td>~q → ~p</td><td>원래 명제와 참·거짓이 같음</td></tr>
+  </tbody>
+</table>
+</div>
+<p>집합으로 보면 이유가 분명하다. P ⊂ Q와 Qᶜ ⊂ Pᶜ는 같은 말이다. 그래서 대우는 언제나 원래 명제와 참·거짓이 같다. 반면 역은 포함 관계의 방향을 뒤집은 것이므로 성립하지 않을 수 있다. 증명에서 대우를 쓰는 이유가 여기 있다. 직접 증명하기 어려운 명제도 대우로 바꾸면 쉬워지는 경우가 많다.</p>
+
+<h2>4. 충분조건과 필요조건</h2>
+<p>P ⊂ Q일 때 p는 q이기 위한 충분조건, q는 p이기 위한 필요조건이라고 한다. “충분하다”는 것은 p만 알면 q를 결론 내릴 수 있다는 뜻이고, “필요하다”는 것은 q가 아니면 p일 수 없다는 뜻이다. 두 방향이 모두 성립하면 필요충분조건이고, 이때 두 집합은 같다. 용어가 헷갈릴 때는 문장을 “p를 만족하면 q를 만족한다”로 되돌려 읽는 것이 가장 안전하다.</p>
+
+<h2>5. 반례의 힘</h2>
+<p>“모든 자연수 n에 대하여 n² + n + 41은 소수다”라는 명제는 n = 1부터 39까지 모두 참이다. 그러나 n = 40에서 40² + 40 + 41 = 41²이므로 거짓이다. 이처럼 많은 경우를 확인해도 명제는 참이 되지 않지만, 반례 하나면 즉시 거짓이 된다. 그래서 참을 보일 때는 증명이 필요하고, 거짓을 보일 때는 반례 하나로 충분하다. 이 비대칭을 이해하면 명제 문제의 절반이 정리된다.</p>
+
+<div class="kr-callout"><strong>기억 포인트</strong>명제는 집합의 포함 관계로 번역한다. 참은 증명으로, 거짓은 반례로 판정하고, 대우는 원래 명제와 운명을 같이한다.</div>
+
+<h2>6. 정리</h2>
+<ul>
+  <li>집합이 되려면 누가 봐도 같은 기준이 있어야 한다.</li>
+  <li>p → q는 P ⊂ Q와 같은 말이다.</li>
+  <li>대우는 원래 명제와 참·거짓이 같고, 역과 이는 서로 같다.</li>
+  <li>충분·필요조건은 포함 관계의 방향을 말로 옮긴 것이다.</li>
+  <li>반례 하나면 명제는 무너진다.</li>
+</ul>
+<p>논리 단원은 새로운 내용을 많이 배우는 곳이 아니라, 이미 아는 집합의 언어로 문장을 다시 읽는 곳이다. 번역이 익숙해지면 긴 지문의 주장도 훨씬 빨리 판단할 수 있다.</p>
+
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>명제 카드로 확인하기</strong>공통수학2의 ‘집합’, ‘명제’ 카드에서 포함 관계와 증명 전략을 확인 퀴즈로 점검해 보세요.</p>
+      <a class="kr-btn" href="../math/ask/index.html">개념 카드로 보기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./math-ask-circle-equation.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathAsk</span>
+        <h3>원의 방정식은 거리 공식이다 — 중심과 반지름만 남기는 정리</h3>
+        <p>정의를 식으로 옮기는 과정으로 원의 방정식과 접선을 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./literacy-ai-ml.html">
+        <span class="kr-card__badge" style="color:#f1c40f">문해력</span>
+        <h3>인공지능과 머신러닝은 무엇이 다른가 — 3분 독해</h3>
+        <p>포함 관계와 학습 방식의 차이를 비문학 지문 수준으로 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<footer class="kr-footer">
+  <div class="kr-footer__links">
+    <a href="../about.html">소개</a>
+    <a href="../terms.html">이용약관</a>
+    <a href="../privacy.html">개인정보처리방침</a>
+    <a href="../contact.html">문의</a>
+  </div>
+  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
+  <p class="kr-footer__note">지식뿌리는 국어·영어·한자·사회·과학·수학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다. 이 칼럼은 『수학에게 물어봐』 시리즈의 장 구성을 바탕으로 편집부가 다시 쓴 해설입니다.</p>
+</footer>
+</body>
+</html>

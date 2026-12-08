@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>원의 방정식은 거리 공식이다 — 중심과 반지름만 남기는 정리 | 지식뿌리 칼럼</title>
+<meta name="description" content="원은 ‘한 점에서 같은 거리에 있는 점들의 모임’입니다. 그 한 문장을 거리 공식으로 옮기면 (x−a)²+(y−b)²=r²이 나옵니다. 위치 관계와 접선까지 정리합니다.">
+<meta name="keywords" content="원의 방정식, 표준형, 일반형, 원과 직선, 접선, 현의 길이, 공통수학2">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/math-ask-circle-equation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="원의 방정식은 거리 공식이다 — 중심과 반지름만 남기는 정리 | 지식뿌리 칼럼">
+<meta property="og:description" content="원은 ‘한 점에서 같은 거리에 있는 점들의 모임’입니다. 그 한 문장을 거리 공식으로 옮기면 (x−a)²+(y−b)²=r²이 나옵니다. 위치 관계와 접선까지 정리합니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/math-ask-circle-equation.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="원의 방정식은 거리 공식이다 — 중심과 반지름만 남기는 정리 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="원은 ‘한 점에서 같은 거리에 있는 점들의 모임’입니다. 그 한 문장을 거리 공식으로 옮기면 (x−a)²+(y−b)²=r²이 나옵니다. 위치 관계와 접선까지 정리합니다.">
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"원의 방정식은 거리 공식이다 — 중심과 반지름만 남기는 정리","description":"원은 ‘한 점에서 같은 거리에 있는 점들의 모임’입니다. 그 한 문장을 거리 공식으로 옮기면 (x−a)²+(y−b)²=r²이 나옵니다. 위치 관계와 접선까지 정리합니다.",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-ask-circle-equation.html"}}
+</script>
+</head>
+<body class="kr">
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="../index.html">홈</a>
+      <a href="../articles/index.html" aria-current="page">지식 칼럼</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+<main class="kr-wrap">
+  <article class="kr-article" style="--kr-accent:#f1c40f;--kr-accent-soft:#f1c40f24">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="../math/ask/index.html#card-common2-3" style="color:#f1c40f;background:#f1c40f18;border-color:#f1c40f44">수학 개념 · 공통수학2</a>
+      <h1>원의 방정식은 거리 공식이다 — 중심과 반지름만 남기는 정리</h1>
+      <p>원은 ‘한 점에서 같은 거리에 있는 점들의 모임’입니다. 그 한 문장을 거리 공식으로 옮기면 (x−a)²+(y−b)²=r²이 나옵니다. 위치 관계와 접선까지 정리합니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
+      <span>약 4분</span><span>·</span>
+      <span>1,697자</span>
+    </div>
+    <div class="kr-prose">
+
+<p>원은 동그라미다. 그런데 그 동그라미를 식으로 쓰라고 하면 막막해진다. 해결의 실마리는 모양이 아니라 <strong>정의</strong>에 있다. 원은 “한 점에서 같은 거리에 있는 점들의 모임”이다. 이 한 문장을 거리 공식으로 옮기면 원의 방정식이 바로 나온다. 도형을 식으로 바꾸는 일은 언제나 정의를 수식으로 번역하는 일이다.</p>
+
+<h2>1. 정의를 식으로 옮기기</h2>
+<p>중심이 (a, b)이고 반지름이 r인 원 위의 점을 (x, y)라 하자. “중심에서 같은 거리”라는 조건은 두 점 사이의 거리 공식으로 이렇게 쓴다.</p>
+<p style="text-align:center"><strong>√((x − a)² + (y − b)²) = r</strong></p>
+<p>양변을 제곱하면 (x − a)² + (y − b)² = r²이 된다. 이것이 원의 방정식의 표준형이다. 거리 공식은 제1장 평면좌표에서 배운 피타고라스 정리이고, 원의 방정식은 그 공식을 한 번 제곱한 것뿐이다. 그래서 원의 문제는 대부분 “중심과 반지름을 먼저 확정하라”로 시작한다.</p>
+
+<h2>2. 일반형은 표준형을 펼친 것</h2>
+<p>표준형을 전개하면 x² + y² − 2ax − 2by + (a² + b² − r²) = 0이다. 계수를 A, B, C로 묶어 x² + y² + Ax + By + C = 0 꼴로 쓴 것이 일반형이다. 일반형이 주어지면 x와 y 각각에 대해 완전제곱식으로 묶어 표준형으로 되돌린다. 이때 우변의 값이 양수여야 실제 원이 되고, 0이면 한 점, 음수면 원이 아니다. 이 판정은 판별식과 비슷한 감각이다.</p>
+
+<h2>3. 원과 직선의 위치 관계</h2>
+<p>원과 직선이 만나는 점의 개수는 두 가지 방법으로 구할 수 있다. 연립해서 이차방정식의 판별식을 보는 방법과, 중심에서 직선까지의 거리 d를 반지름 r과 비교하는 방법이다. 후자가 훨씬 빠르다.</p>
+<div class="kr-table-wrap">
+<table class="kr-table">
+  <caption>표 1. 중심과 직선 사이의 거리로 본 위치 관계</caption>
+  <thead><tr><th>관계</th><th>d와 r</th><th>교점</th></tr></thead>
+  <tbody>
+    <tr><td>두 점에서 만남</td><td>d &lt; r</td><td>2개</td></tr>
+    <tr><td>접함</td><td>d = r</td><td>1개</td></tr>
+    <tr><td>만나지 않음</td><td>d &gt; r</td><td>0개</td></tr>
+  </tbody>
+</table>
+</div>
+<p>현의 길이를 구할 때도 이 거리가 쓰인다. 중심에서 현에 내린 수선은 현을 이등분하므로, 반지름 r과 거리 d로 직각삼각형을 만들어 피타고라스 정리를 적용하면 현의 절반 길이가 나온다.</p>
+
+<h2>4. 접선은 수직에서 나온다</h2>
+<p>접선의 성질은 하나다. 접점에서 반지름과 접선은 수직이다. 그래서 접점 (a, b)가 주어지면 접선의 기울기는 반지름의 기울기와 곱해서 −1이 되는 값이다. 기울기가 주어진 경우에는 그 기울기를 가진 직선을 놓고 중심까지의 거리가 r이 되는 조건을 세운다. 원 밖의 점에서 그은 접선은 접점을 매개로 두 개가 나오고, 두 접선의 길이는 같다.</p>
+
+<h2>5. 실전 감각</h2>
+<p>원의 방정식 문제는 세 단계로 정리된다. 첫째, 중심과 반지름을 확정한다. 둘째, 조건(세 점을 지난다, 직선에 접한다 등)을 식으로 옮긴다. 셋째, 거리와 반지름을 비교해 판정한다. 이 순서를 지키면 계산이 길어져도 방향을 잃지 않는다.</p>
+
+<div class="kr-callout"><strong>기억 포인트</strong>원은 중심과 반지름으로 결정된다. 방정식은 그 사실을 거리 공식으로 적은 것이고, 접선은 반지름과 수직이라는 한 문장으로 정해진다.</div>
+
+<h2>6. 정리</h2>
+<ul>
+  <li>원의 방정식은 “중심에서의 거리가 r”이라는 정의를 거리 공식으로 옮긴 결과다.</li>
+  <li>일반형은 표준형을 전개한 것이므로 완전제곱으로 되돌려 읽는다.</li>
+  <li>위치 관계는 중심과 직선 사이의 거리 d와 반지름 r의 비교로 판정한다.</li>
+  <li>접선은 접점에서 반지름과 수직이고, 그 기울기의 곱은 −1이다.</li>
+</ul>
+<p>도형 단원이 어렵게 느껴지는 이유는 그림과 식이 따로 놀기 때문이다. 원 하나만큼은 정의 → 식 → 판정 순서로 붙여 놓으면, 다른 도형도 같은 방식으로 다룰 수 있다.</p>
+
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>원의 방정식 카드로 복습하기</strong>공통수학2의 ‘원의 방정식’ 카드에서 표준형·위치 관계·접선의 원리를 확인 퀴즈로 점검해 보세요.</p>
+      <a class="kr-btn" href="../math/ask/index.html">개념 카드로 보기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./math-ask-proposition-set.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathAsk</span>
+        <h3>명제는 집합의 포함 관계다 — 대우·충분조건·반례로 판단하기</h3>
+        <p>‘p이면 q’를 집합의 포함으로 번역하면 역·이·대우가 한 번에 정리됩니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./math-ask-remainder-theorem.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathAsk</span>
+        <h3>나머지정리 — x = a를 넣으면 몫이 사라지는 이유</h3>
+        <p>0이 되는 값을 대입해 나머지를 얻는 구조를 설명합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<footer class="kr-footer">
+  <div class="kr-footer__links">
+    <a href="../about.html">소개</a>
+    <a href="../terms.html">이용약관</a>
+    <a href="../privacy.html">개인정보처리방침</a>
+    <a href="../contact.html">문의</a>
+  </div>
+  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
+  <p class="kr-footer__note">지식뿌리는 국어·영어·한자·사회·과학·수학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다. 이 칼럼은 『수학에게 물어봐』 시리즈의 장 구성을 바탕으로 편집부가 다시 쓴 해설입니다.</p>
+</footer>
+</body>
+</html>
