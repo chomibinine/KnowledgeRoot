@@ -2046,7 +2046,7 @@
     var s = state, q = s.questions[s.idx];
     bar.style.width = (s.idx / s.questions.length) * 100 + "%";
     var html = '<p class="ask-quiz__label" style="margin:0 0 10px">' + s.subject + ' · ' + (s.idx + 1) + ' / ' + s.questions.length + '</p>' +
-      '<h3 class="ask-quiz__q">다음 ' + q.promptKind + '이 말하는 개념은?</h3>' +
+      '<h3 class="ask-quiz__q">다음 ' + q.promptKind + '에 해당하는 개념은?</h3>' +
       '<p class="ask-quiz__prompt">' + escapeHtml(q.prompt) + '</p><div class="ask-quiz__opts" id="quizOpts">';
     q.options.forEach(function (o) {
       html += '<button type="button" class="ask-quiz__opt" data-opt="' + escapeHtml(o) + '">' + escapeHtml(o) + '</button>';
@@ -2107,12 +2107,27 @@
     });
   }
 
+  /* ── 칼럼에서 카드로 바로 오기 (#card-slug-no) ── */
+  function openFromHash() {
+    var m = /^#card-([a-z0-9]+)-([0-9]+)$/.exec(window.location.hash || "");
+    if (!m) return;
+    activate(m[1]);
+    var el = document.getElementById("card-" + m[1] + "-" + m[2]);
+    if (el) {
+      el.open = true;
+      setTimeout(function () { el.scrollIntoView({ block: "center" }); }, 80);
+    }
+  }
+  window.addEventListener("hashchange", openFromHash);
+
   Array.prototype.forEach.call(document.querySelectorAll(".ask-quiz-btn"), function (b) {
     b.addEventListener("click", function () { openQuiz(b.dataset.quiz); });
   });
   document.querySelector("[data-quiz-close]").addEventListener("click", closeQuiz);
   quiz.addEventListener("click", function (e) { if (e.target === quiz) closeQuiz(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && state) closeQuiz(); });
+
+  openFromHash();
 })();
 </script>
 </body>
