@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>인수분해는 왜 ‘해체’인가 — 곱으로 바꾸면 보이는 것 | 지식뿌리 칼럼</title>
+<meta name="description" content="인수분해는 복잡한 다항식을 단순한 곱으로 쪼개는 작업입니다. 공통인수, 곱셈 공식, 근과의 관계를 통해 원리를 정리합니다.">
+<meta name="keywords" content="인수분해 원리, 곱셈공식, 공통인수, 다항식, 수학 개념">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/math-factorization.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="인수분해는 왜 ‘해체’인가 — 곱으로 바꾸면 보이는 것 | 지식뿌리 칼럼">
+<meta property="og:description" content="인수분해는 복잡한 다항식을 단순한 곱으로 쪼개는 작업입니다. 공통인수, 곱셈 공식, 근과의 관계를 통해 원리를 정리합니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/math-factorization.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="인수분해는 왜 ‘해체’인가 — 곱으로 바꾸면 보이는 것 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="인수분해는 복잡한 다항식을 단순한 곱으로 쪼개는 작업입니다. 공통인수, 곱셈 공식, 근과의 관계를 통해 원리를 정리합니다.">
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"인수분해는 왜 ‘해체’인가 — 곱으로 바꾸면 보이는 것","description":"인수분해는 복잡한 다항식을 단순한 곱으로 쪼개는 작업입니다. 공통인수, 곱셈 공식, 근과의 관계를 통해 원리를 정리합니다.",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-factorization.html"}}
+</script>
+</head>
+<body class="kr">
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="../index.html">홈</a>
+      <a href="../articles/index.html" aria-current="page">지식 칼럼</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+<main class="kr-wrap">
+  <article class="kr-article" style="--kr-accent:#f1c40f;--kr-accent-soft:#f1c40f24">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="./index.html" style="color:#f1c40f;background:#f1c40f18;border-color:#f1c40f44">수학 개념 · MathRoot</a>
+      <h1>인수분해는 왜 ‘해체’인가 — 곱으로 바꾸면 보이는 것</h1>
+      <p>인수분해는 복잡한 다항식을 단순한 곱으로 쪼개는 작업입니다. 공통인수, 곱셈 공식, 근과의 관계를 통해 원리를 정리합니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
+      <span>약 4분</span><span>·</span>
+      <span>1,750자</span>
+    </div>
+    <div class="kr-prose">
+<p>인수분해(因數分解)는 因(원인 인) + 數(셀 수) + 分(나눌 분) + 解(풀 해)입니다. “수를 이루는 원인으로 나누어 푼다”는 뜻입니다. 덧셈으로 길게 늘어선 식을 곱셈의 형태로 바꾸는 일, 즉 <strong>식의 해체</strong>입니다.</p>
+
+<h2>1. 왜 곱으로 바꾸는가</h2>
+<p>덧셈 형태에서는 “이 식이 0이 되는 순간”을 찾기 어렵습니다. 그러나 곱셈 형태에서는 다릅니다. <strong>AB = 0이면 A = 0 또는 B = 0</strong>입니다. 이 단순한 사실이 방정식 풀이의 핵심입니다. 그래서 인수분해는 “식을 예쁘게 정리하는 기술”이 아니라 <strong>해를 드러내는 방법</strong>입니다.</p>
+<p>예를 들어 x² - 5x + 6 = 0은 (x - 2)(x - 3) = 0으로 바뀌고, 곧바로 x = 2 또는 3임을 알 수 있습니다. 인수분해 없이 근의 공식을 써도 되지만, 곱 형태는 해의 구조를 눈으로 보여 줍니다.</p>
+
+<h2>2. 세 가지 기본 도구</h2>
+<ul>
+  <li><strong>공통인수 빼기</strong>: 3x² + 6x = 3x(x + 2). 모든 항에 공통으로 들어 있는 조각을 밖으로 꺼냅니다.</li>
+  <li><strong>곱셈 공식의 역이용</strong>: a² - b² = (a + b)(a - b), a² + 2ab + b² = (a + b)².</li>
+  <li><strong>십자 곱셈(인수정리)</strong>: x² + (p + q)x + pq = (x + p)(x + q). 두 수의 합이 1차항 계수, 곱이 상수항이 되도록 찾습니다.</li>
+</ul>
+<p>실전 순서는 항상 같습니다. ① 공통인수가 있는가 ② 곱셈 공식에 맞는가 ③ 십자 곱셈으로 되는가. 이 순서를 지키면 대부분의 이차식이 풀립니다.</p>
+
+<h2>3. 인수분해와 근의 관계</h2>
+<p>이차식 ax² + bx + c가 (x - α)(x - β)로 인수분해되면, α와 β는 방정식의 근입니다. 그래서 인수분해는 “근을 찾는 일”과 같습니다. 반대로 근을 알면 식을 복원할 수 있습니다. 이 관계는 고차식으로 확장됩니다. 삼차식이 (x - α)로 나누어떨어지면 α는 근입니다(<strong>인수정리</strong>).</p>
+
+<div class="kr-table-wrap">
+<table class="kr-table">
+  <caption>표 1. 자주 쓰는 곱셈 공식과 인수분해</caption>
+  <thead><tr><th>전개</th><th>인수분해</th><th>활용</th></tr></thead>
+  <tbody>
+    <tr><td>a² - b²</td><td>(a + b)(a - b)</td><td>제곱의 차</td></tr>
+    <tr><td>a² + 2ab + b²</td><td>(a + b)²</td><td>완전제곱식</td></tr>
+    <tr><td>a³ - b³</td><td>(a - b)(a² + ab + b²)</td><td>세제곱의 차</td></tr>
+    <tr><td>x² + (p+q)x + pq</td><td>(x + p)(x + q)</td><td>이차식 인수분해</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>4. 인수분해가 어려울 때</h2>
+<p>정수 계수로 인수분해가 되지 않는 식도 있습니다. 이때는 근의 공식으로 근을 구한 뒤, 그 근을 이용해 인수분해합니다. 근이 α, β이면 a(x - α)(x - β)가 됩니다. 즉 인수분해와 근의 공식은 경쟁 관계가 아니라 <strong>도구의 순서</strong> 문제입니다.</p>
+<p>또 하나의 요령은 <strong>치환</strong>입니다. x⁴ - 5x² + 4 같은 식은 x² = t로 두면 t² - 5t + 4가 되어 쉽게 풀립니다. 복잡한 식을 단순한 구조로 바꾸는 것이 인수분해의 정신입니다.</p>
+
+<h2>5. 실전 적용</h2>
+<p>수능에서는 인수분해가 계산의 출발점인 경우가 많습니다. 특히 도형 문제에서 넓이를 식으로 세운 뒤 인수분해하면 조건이 보입니다. “넓이가 0이 되는 순간”은 도형이 사라지는 경계이므로, 인수분해가 곧 기하적 의미를 드러냅니다.</p>
+<p>또한 미적분에서도 인수분해는 필수입니다. 극한 계산에서 0/0 꼴을 만나면 분자를 인수분해해 약분하는 것이 기본 절차입니다. 이때 인수분해 속도가 문제 풀이 시간을 좌우합니다.</p>
+
+<div class="kr-callout"><strong>연습 순서</strong>공통인수 → 곱셈 공식 → 십자 곱셈 → 치환 → 근의 공식. 이 순서를 몸에 익히면 낯선 식도 막히지 않습니다.</div>
+
+<h2>6. 정리</h2>
+<ul>
+  <li>인수분해는 다항식을 곱의 형태로 해체해 해를 드러내는 작업이다.</li>
+  <li>공통인수·곱셈 공식·십자 곱셈이 세 가지 기본 도구다.</li>
+  <li>인수분해와 근의 공식은 서로 보완하는 관계다.</li>
+  <li>치환과 근의 활용으로 고차식까지 확장된다.</li>
+</ul>
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>공식의 뿌리 퀴즈로 바로 확인하기</strong>공식이 만들어진 이유를 따라가는 수학 개념 학습 모듈에서 이 글의 개념을 문제로 점검해 보세요.</p>
+      <a class="kr-btn" href="../math/concept/index.html">퀴즈 풀기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./math-quadratic-formula.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathRoot</span>
+        <h3>근의 공식은 어디서 왔나 — 완전제곱식으로 유도하는 4단계</h3>
+        <p>x = (-b ± √(b²-4ac)) / 2a는 외우는 공식이 아니라 완전제곱식의 결과입니다. 유도 과정을 따라가면 왜 그 모양인지 이해됩니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./math-integral.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathRoot</span>
+        <h3>적분은 왜 ‘쌓는다’는 뜻인가 — 구분구적법에서 미적분 기본정리까지</h3>
+        <p>적분의 원리는 곡선 아래를 무한히 얇은 직사각형으로 나누어 더하는 것입니다. 그 아이디어가 미분과 어떻게 연결되는지 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<footer class="kr-footer">
+  <div class="kr-footer__links">
+    <a href="../about.html">소개</a>
+    <a href="../terms.html">이용약관</a>
+    <a href="../privacy.html">개인정보처리방침</a>
+    <a href="../contact.html">문의</a>
+  </div>
+  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
+  <p class="kr-footer__note">지식뿌리는 국어·영어·한자·사회·과학·수학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>적분은 왜 ‘쌓는다’는 뜻인가 — 구분구적법에서 미적분 기본정리까지 | 지식뿌리 칼럼</title>
+<meta name="description" content="적분의 원리는 곡선 아래를 무한히 얇은 직사각형으로 나누어 더하는 것입니다. 그 아이디어가 미분과 어떻게 연결되는지 정리합니다.">
+<meta name="keywords" content="적분 원리, 구분구적법, 미적분 기본정리, 정적분, 수학 개념">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/math-integral.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="적분은 왜 ‘쌓는다’는 뜻인가 — 구분구적법에서 미적분 기본정리까지 | 지식뿌리 칼럼">
+<meta property="og:description" content="적분의 원리는 곡선 아래를 무한히 얇은 직사각형으로 나누어 더하는 것입니다. 그 아이디어가 미분과 어떻게 연결되는지 정리합니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/math-integral.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="적분은 왜 ‘쌓는다’는 뜻인가 — 구분구적법에서 미적분 기본정리까지 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="적분의 원리는 곡선 아래를 무한히 얇은 직사각형으로 나누어 더하는 것입니다. 그 아이디어가 미분과 어떻게 연결되는지 정리합니다.">
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"적분은 왜 ‘쌓는다’는 뜻인가 — 구분구적법에서 미적분 기본정리까지","description":"적분의 원리는 곡선 아래를 무한히 얇은 직사각형으로 나누어 더하는 것입니다. 그 아이디어가 미분과 어떻게 연결되는지 정리합니다.",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-integral.html"}}
+</script>
+</head>
+<body class="kr">
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="../index.html">홈</a>
+      <a href="../articles/index.html" aria-current="page">지식 칼럼</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+<main class="kr-wrap">
+  <article class="kr-article" style="--kr-accent:#f1c40f;--kr-accent-soft:#f1c40f24">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="./index.html" style="color:#f1c40f;background:#f1c40f18;border-color:#f1c40f44">수학 개념 · MathRoot</a>
+      <h1>적분은 왜 ‘쌓는다’는 뜻인가 — 구분구적법에서 미적분 기본정리까지</h1>
+      <p>적분의 원리는 곡선 아래를 무한히 얇은 직사각형으로 나누어 더하는 것입니다. 그 아이디어가 미분과 어떻게 연결되는지 정리합니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
+      <span>약 4분</span><span>·</span>
+      <span>1,630자</span>
+    </div>
+    <div class="kr-prose">
+<p>미분이 “찰나의 변화를 잘게 쪼개 보는 일”이라면, 적분은 “쪼개진 조각을 다시 모아 전체를 구하는 일”입니다. 그런데 왜 ‘적분(積分)’이라는 이름이 붙었을까요. 積(쌓을 적) + 分(나눌 분)은 “나누어 쌓는다”입니다. 이름 자체가 방법을 설명합니다.</p>
+
+<h2>1. 문제: 구불구불한 넓이</h2>
+<p>직사각형의 넓이는 가로 × 세로로 쉽게 구합니다. 그러나 강줄기, 둥근 항아리, 곡선 아래의 넓이는 공식이 없습니다. 고대 학자들은 곡선을 <strong>직선으로 근사</strong>하는 방법을 고안했습니다. 곡선 아래를 얇은 직사각형으로 채우고, 그 넓이를 모두 더하는 것입니다. 직사각형을 무한히 얇게 만들면 오차가 0에 가까워집니다. 이것이 구분구적법입니다.</p>
+
+<h2>2. 정적분의 정의</h2>
+<p>구간 [a, b]를 n등분하고, 각 구간의 폭을 Δx, 높이를 f(xᵢ)라 하면 넓이의 합은 Σ f(xᵢ)Δx입니다. n을 무한대로 보내면 이 합은 정적분 ∫ₐᵇ f(x)dx가 됩니다. 기호 ∫는 라틴어 <em>summa</em>(합)의 S를 길게 늘인 것이고, dx는 “무한히 얇은 폭”을 뜻합니다. 그래서 적분 기호는 <strong>합의 극한</strong>이라는 정체를 그대로 담고 있습니다.</p>
+
+<h2>3. 미분과의 연결: 미적분 기본정리</h2>
+<p>적분은 넓이, 미분은 변화율입니다. 언뜻 무관해 보이지만, 미적분 기본정리가 둘을 잇습니다. F(x) = ∫ₐˣ f(t)dt로 정의하면 <strong>F′(x) = f(x)</strong>입니다. 즉 “넓이 함수를 미분하면 원래 함수가 나온다”는 것입니다.</p>
+<p>이 정리 덕분에 우리는 극한의 합을 매번 계산하지 않아도 됩니다. f의 부정적분 F를 구한 뒤 F(b) - F(a)를 계산하면 정적분이 나옵니다. 뉴턴과 라이프니츠가 독립적으로 도달한 이 발견이 미적분을 계산 도구로 완성했습니다.</p>
+
+<div class="kr-table-wrap">
+<table class="kr-table">
+  <caption>표 1. 주요 함수의 부정적분</caption>
+  <thead><tr><th>함수 f(x)</th><th>부정적분 F(x) + C</th><th>확인 (F′)</th></tr></thead>
+  <tbody>
+    <tr><td>xⁿ (n ≠ -1)</td><td>xⁿ⁺¹/(n+1) + C</td><td>xⁿ</td></tr>
+    <tr><td>1/x</td><td>ln|x| + C</td><td>1/x</td></tr>
+    <tr><td>eˣ</td><td>eˣ + C</td><td>eˣ</td></tr>
+    <tr><td>sin x</td><td>-cos x + C</td><td>sin x</td></tr>
+    <tr><td>cos x</td><td>sin x + C</td><td>cos x</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>4. 적분 상수 C는 왜 붙는가</h2>
+<p>미분은 상수를 0으로 만듭니다. 그래서 미분 결과만 보고는 원래 함수에 어떤 상수가 있었는지 알 수 없습니다. x² + 3과 x² - 7은 모두 미분하면 2x입니다. 그래서 부정적분에는 <strong>적분 상수 C</strong>를 붙입니다. 정적분에서는 C가 상쇄되어 사라지므로 결과가 하나로 정해집니다.</p>
+<p>이 사실은 물리에서 위치와 속도의 관계로 이어집니다. 속도를 적분하면 위치가 되지만, 초기 위치를 알아야 정확한 위치를 구할 수 있습니다. C는 “초기 조건”의 수학적 표현입니다.</p>
+
+<h2>5. 실전 적용</h2>
+<p>수능 미적분에서 적분은 넓이·부피·평균값·속도 문제로 변형됩니다. 핵심은 <strong>구간과 함수의 관계</strong>를 읽는 것입니다. “속도 그래프 아래 넓이 = 이동 거리”라는 사실은 적분의 정의에서 바로 나옵니다. 마찬가지로 “소비 전력의 적분 = 사용 전력량”입니다.</p>
+<p>계산에서는 ① 부정적분을 구하고 ② 구간의 끝값을 대입해 빼는 순서를 지키면 됩니다. 정적분의 성질(구간 분할, 부호 반전)을 함께 익히면 복잡한 문제도 단순해집니다.</p>
+
+<h2>6. 정리</h2>
+<ul>
+  <li>적분은 곡선 아래를 잘게 나누어 더하는 구분구적법에서 출발한다.</li>
+  <li>∫ 기호는 합(summa)의 S에서 왔고, dx는 무한히 얇은 폭이다.</li>
+  <li>미적분 기본정리에 의해 적분과 미분은 역관계다.</li>
+  <li>부정적분에는 적분 상수 C가 붙고, 정적분에서는 상쇄된다.</li>
+</ul>
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>공식의 뿌리 퀴즈로 바로 확인하기</strong>공식이 만들어진 이유를 따라가는 수학 개념 학습 모듈에서 이 글의 개념을 문제로 점검해 보세요.</p>
+      <a class="kr-btn" href="../math/concept/index.html">퀴즈 풀기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./math-quadratic-formula.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathRoot</span>
+        <h3>근의 공식은 어디서 왔나 — 완전제곱식으로 유도하는 4단계</h3>
+        <p>x = (-b ± √(b²-4ac)) / 2a는 외우는 공식이 아니라 완전제곱식의 결과입니다. 유도 과정을 따라가면 왜 그 모양인지 이해됩니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./math-factorization.html">
+        <span class="kr-card__badge" style="color:#f1c40f">MathRoot</span>
+        <h3>인수분해는 왜 ‘해체’인가 — 곱으로 바꾸면 보이는 것</h3>
+        <p>인수분해는 복잡한 다항식을 단순한 곱으로 쪼개는 작업입니다. 공통인수, 곱셈 공식, 근과의 관계를 통해 원리를 정리합니다.</p>
+        <span class="kr-card__more">4분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<footer class="kr-footer">
+  <div class="kr-footer__links">
+    <a href="../about.html">소개</a>
+    <a href="../terms.html">이용약관</a>
+    <a href="../privacy.html">개인정보처리방침</a>
+    <a href="../contact.html">문의</a>
+  </div>
+  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
+  <p class="kr-footer__note">지식뿌리는 국어·영어·한자·사회·과학·수학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+</footer>
+</body>
+</html>

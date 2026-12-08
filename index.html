@@ -9,8 +9,13 @@
     <meta property="og:title" content="지식 뿌리 | Knowledge Root">
     <meta property="og:description" content="암기하지 마세요, 뿌리부터 이해하세요. 원리로 파헤치는 통합 지식 포털.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://knowledge-root.vercel.app/">
+    <meta property="og:locale" content="ko_KR">
+    <meta name="keywords" content="지식뿌리, Knowledge Root, 영단어 어원, 한자 부수, 사자성어, 속담, 맞춤법, 수능 비문학, 과학 용어, 수학 개념, 문해력">
+    <link rel="canonical" href="https://knowledge-root.vercel.app/">
+    <link rel="stylesheet" href="assets/site.css">
 
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
 
     <style>
         @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
@@ -113,6 +118,18 @@
 
 <body>
 
+<nav class="kr-nav" aria-label="주요 메뉴">
+  <div class="kr-nav__inner">
+    <a class="kr-logo" href="index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
+    <div class="kr-nav__links">
+      <a href="index.html" aria-current="page">홈</a>
+      <a href="articles/index.html">지식 칼럼</a>
+      <a href="about.html">소개</a>
+      <a href="contact.html">문의</a>
+    </div>
+  </div>
+</nav>
+
 <header class="header">
     <h1>지식뿌리</h1>
     <p>암기하지 마세요, 뿌리부터 이해하세요.</p>
@@ -142,6 +159,12 @@
                 <h3>사자성어 뿌리</h3>
                 <p>수능 국어 단골 1순위. 역사적 스토리로 각인되는 성어 사전</p>
                 <div class="tag">사자성어</div>
+            </a>
+            <a href="./lang/sokdam/index.html" class="card">
+                <span class="dot"></span>
+                <h3>속담 뿌리</h3>
+                <p>꼭 알아야 할 속담 500개. 장면·예문·대화로 익히는 하루 20개, 25일 완성</p>
+                <div class="tag">속담</div>
             </a>
             <a href="./lang/grammar/index.html" class="card">
                 <span class="dot"></span>
@@ -212,6 +235,35 @@
         </div>
     </section>
 
+    <section class="theme-lang" aria-labelledby="title-column">
+        <h2 id="title-column" class="section-title">
+            <span>📚 지식 칼럼</span> <small>(어원·원리 해설)</small>
+        </h2>
+        <div class="grid">
+            <a href="./articles/voca-spect-root.html" class="card">
+                <span class="dot"></span>
+                <h3>spec·spect 하나로 영단어 열 개</h3>
+                <p>“보다” 어근이 respect, inspect, expect로 갈라지는 원리</p>
+                <div class="tag">어원</div>
+            </a>
+            <a href="./articles/sokdam-words-weight.html" class="card">
+                <span class="dot"></span>
+                <h3>말의 무게 — 말조심 속담 20</h3>
+                <p>낮말은 새가 듣고 밤말은 쥐가 듣는다에서 배우는 대화의 기술</p>
+                <div class="tag">속담</div>
+            </a>
+            <a href="./articles/society-opportunity-cost.html" class="card full">
+                <span class="dot"></span>
+                <h3>기회비용·매몰비용·한계효용 — 선택의 세 렌즈</h3>
+                <p>비문학 경제 지문이 쉬워지는 기본 개념 세 가지를 한자 어원과 함께 정리</p>
+                <div class="tag">경제</div>
+            </a>
+        </div>
+        <p style="text-align:center; margin-top: 18px;">
+            <a href="./articles/index.html" style="color:#00d2d3; font-weight:800; text-decoration:none;">전체 칼럼 보기 →</a>
+        </p>
+    </section>
+
 </main>
 
 <footer class="footer">
@@ -221,9 +273,12 @@
         </a>
     </div>
     <div style="margin-bottom: 15px;">
-        <a href="privacy.html">개인정보처리방침</a> | 
-        <a href="mailto:chomibinine@gmail.com">문의: chomibinine@gmail.com</a>
+        <a href="about.html">소개</a> |
+        <a href="terms.html">이용약관</a> |
+        <a href="privacy.html">개인정보처리방침</a> |
+        <a href="contact.html">문의</a>
     </div>
+    <p style="max-width:640px;margin:8px auto 0;font-size:0.78rem;line-height:1.7;color:#5d6673;">지식뿌리는 어원과 원리로 개념을 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다. 문의: chomibinine@gmail.com</p>
     © <span id="footer-year"></span> 지식뿌리 (Knowledge Root)
 </footer>
 
