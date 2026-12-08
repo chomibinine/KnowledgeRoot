@@ -311,7 +311,7 @@
 
             renderStudy() {
                 const w = this.sessionWords[this.sessionIdx];
-                document.getElementById('flashcard').classList.remove('flipped');
+                /*resetFlipInline*/ (function(c){var i=c.querySelector('.flip-card-inner');if(!i){c.classList.remove('flipped');return;}i.style.transition='none';c.classList.remove('flipped');void i.offsetHeight;i.style.transition='';})(document.getElementById('flashcard'));
                 document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
                 document.getElementById('lTheme').textContent = `DAY ${String(w.day).padStart(2, '0')} · ${w.theme}`;
                 document.getElementById('lProverb').textContent = w.proverb;

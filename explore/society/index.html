@@ -298,7 +298,7 @@
             renderStudy() {
                 const w = this.sessionWords[this.sessionIdx];
                 const card = document.getElementById('flashcard');
-                card.classList.remove('flipped');
+                /*resetFlipInline*/ (function(c){var i=c.querySelector('.flip-card-inner');if(!i){c.classList.remove('flipped');return;}i.style.transition='none';c.classList.remove('flipped');void i.offsetHeight;i.style.transition='';})(card);
                 document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
                 
                 const catName = w.category === 'economy' ? '경제/금융' : (w.category === 'law' ? '법/정치' : '사회통합');

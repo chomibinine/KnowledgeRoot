@@ -276,7 +276,7 @@
             renderStudy() {
                 const w = this.sessionWords[this.sessionIdx];
                 const card = document.getElementById('flashcard');
-                card.classList.remove('flipped');
+                /*resetFlipInline*/ (function(c){var i=c.querySelector('.flip-card-inner');if(!i){c.classList.remove('flipped');return;}i.style.transition='none';c.classList.remove('flipped');void i.offsetHeight;i.style.transition='';})(card);
                 document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
                 
                 document.getElementById('lCategory').textContent = w.category;
