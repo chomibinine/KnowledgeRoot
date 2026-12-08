@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>국어 문법 노트 — 수능 문법 용어 200 (하루 20개, 10일) | 지식뿌리</title>
-<meta name="description" content="수능·모평 기출로 고른 국어 문법 용어 200개를 한자 풀이·예문·초미 비니 대화로 익히는 학습 모듈. 음운, 음운 변동, 단어의 짜임, 품사, 문장 성분, 중세 국어까지 하루 20개 10일 완성.">
-<meta name="keywords" content="국어 문법, 문법 용어, 음운 변동, 형태소, 품사, 문장 성분, 중세 국어, 수능 국어">
+<title>국어 문법 &amp; 맞춤법의 뿌리 — 문법 용어 200 + 맞춤법 20 (하루 20개) | 지식뿌리</title>
+<meta name="description" content="수능·모평 기출로 고른 국어 문법 용어 200개와 헷갈리는 맞춤법 20개를 한자 풀이·예문·대화로 익히는 학습 모듈. 음운, 음운 변동, 단어의 짜임, 품사, 문장 성분, 중세 국어부터 왠지/웬지, 되/돼까지 하루 20개씩.">
+<meta name="keywords" content="국어 문법, 문법 용어, 맞춤법, 띄어쓰기, 음운 변동, 형태소, 품사, 문장 성분, 중세 국어, 수능 국어, 왠지 웬지, 되 돼">
 <meta name="author" content="지식뿌리 (Knowledge Root)">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://knowledge-root.vercel.app/lang/korean-grammar/index.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
-<meta property="og:title" content="국어 문법 노트 — 수능 문법 용어 200 (하루 20개, 10일) | 지식뿌리">
-<meta property="og:description" content="수능·모평 기출로 고른 국어 문법 용어 200개를 한자 풀이·예문·초미 비니 대화로 익히는 학습 모듈. 음운, 음운 변동, 단어의 짜임, 품사, 문장 성분, 중세 국어까지 하루 20개 10일 완성.">
+<meta property="og:title" content="국어 문법 &amp; 맞춤법의 뿌리 — 문법 용어 200 + 맞춤법 20 | 지식뿌리">
+<meta property="og:description" content="수능·모평 기출로 고른 국어 문법 용어 200개와 헷갈리는 맞춤법 20개를 한자 풀이·예문·대화로 익히는 학습 모듈. 하루 20개씩.">
 <meta property="og:url" content="https://knowledge-root.vercel.app/lang/korean-grammar/index.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -26,13 +26,14 @@
   .custom-scroll::-webkit-scrollbar { width: 4px; }
   .custom-scroll::-webkit-scrollbar-thumb { background: var(--accent-soft); border-radius: 10px; }
   #cardWrapper { position: relative; width: 100%; transition: transform 0.3s cubic-bezier(0.4,0,0.2,1), opacity 0.3s; }
-  .flip-card { perspective: 1000px; width: 100%; height: calc(100vh - 300px); min-height: 500px; max-height: 660px; }
+  /* 카드 높이: 화면이 작아도 잘리지 않도록 clamp + dvh */
+  .flip-card { perspective: 1000px; width: 100%; height: calc(100vh - 300px); height: clamp(320px, calc(100dvh - 300px), 660px); min-height: 0; max-height: 660px; }
   .flip-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s cubic-bezier(0.4,0,0.2,1); transform-style: preserve-3d; }
   .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
   .flip-card-front, .flip-card-back { position: absolute; width: 100%; height: 100%; -webkit-backface-visibility: hidden; backface-visibility: hidden;
     border-radius: 2.5rem; display: flex; flex-direction: column; box-shadow: 0 20px 40px -15px rgba(15,23,42,0.12);
     border: 1px solid var(--accent-soft); background: #fff; overflow: hidden; }
-  .flip-card-front { align-items: center; justify-content: center; padding: 1.75rem; }
+  .flip-card-front { align-items: center; justify-content: center; padding: 1.75rem; overflow-y: auto; }
   .flip-card-back { transform: rotateY(180deg); padding: 1.25rem; overflow-y: auto; }
   .slide-out-left { transform: translateX(-130%) rotate(-10deg) !important; opacity: 0; transition: transform .3s ease-in, opacity .3s ease-in; }
   .slide-out-right { transform: translateX(130%) rotate(10deg) !important; opacity: 0; transition: transform .3s ease-in, opacity .3s ease-in; }
@@ -48,6 +49,15 @@
   .prose-note { font-size: 13px; line-height: 1.75; color: #475569; word-break: keep-all; }
   .bubble-l { background: #f1f5f9; color:#0f172a; border-radius: 16px 16px 16px 4px; }
   .bubble-r { background: var(--accent); color:#fff; border-radius: 16px 16px 4px 16px; }
+  .grammar-blank { display: inline-block; padding: 0 .6rem; border-bottom: 3px dashed var(--accent); color: var(--accent); font-weight: 900; }
+  /* 보기 버튼: 고정 높이·말줄임 없이 긴 보기도 전부 보이게 */
+  #qOptions button { height: auto; min-height: 56px; white-space: normal; word-break: keep-all; overflow-wrap: break-word; line-height: 1.45; padding: 12px 16px; max-height: none; -webkit-line-clamp: none; }
+  #qOptions button span, #qOptions button div { white-space: normal; overflow: visible; text-overflow: clip; }
+  #studyUI, #quizUI, #resultUI { min-height: 0; }
+  #studyUI { overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  #quizUI { -webkit-overflow-scrolling: touch; }
+  .tab-btn.is-active { background: #fff; color: var(--accent); box-shadow: 0 1px 2px rgba(15,23,42,.08); }
+  .tab-btn { color: #94a3b8; }
 </style>
 </head>
 <body class="text-slate-800 h-screen flex flex-col overflow-hidden select-none">
@@ -56,10 +66,10 @@
   <div class="max-w-4xl mx-auto flex justify-between items-center">
     <div class="flex items-center gap-2">
       <div class="accent-bg p-2 rounded-xl shadow-lg"><i data-lucide="pen-tool" class="text-white w-5 h-5"></i></div>
-      <h1 class="text-xl font-black text-slate-900 tracking-tight">국어 문법 <span class="accent">뿌리</span></h1>
+      <h1 class="text-[17px] sm:text-xl font-black text-slate-900 tracking-tight whitespace-nowrap">국어 문법 &amp; 맞춤법 <span class="accent">뿌리</span></h1>
     </div>
-    <div class="flex items-center gap-2">
-      <a href="../../articles/index.html" class="px-3 py-2 rounded-xl accent-soft accent text-[11px] font-black btn-active">칼럼</a>
+    <div class="flex items-center gap-2 shrink-0">
+      <a href="../../articles/index.html" class="hidden sm:inline-flex px-3 py-2 rounded-xl accent-soft accent text-[11px] font-black btn-active whitespace-nowrap">칼럼</a>
       <button onclick="window.location.href='../../index.html'" class="p-2.5 rounded-xl bg-slate-50 text-slate-400 btn-active" aria-label="홈으로"><i data-lucide="home" class="w-5 h-5"></i></button>
     </div>
   </div>
@@ -71,7 +81,7 @@
     <a href="../../articles/index.html" class="hover:text-slate-600">지식 칼럼</a><span class="text-slate-200">·</span>
     <a href="../../articles/book-grammar-eumun.html" class="accent hover:underline">관련 해설</a>
     <span class="text-slate-300">|</span>
-    <span class="font-medium">수능 국어 문법 용어 200 — 하루 20개, 10일 완성</span>
+    <span class="font-medium">수능 국어 문법 용어 200 + 맞춤법 20 — 하루 20개씩</span>
   </div>
 </div>
 
@@ -84,237 +94,273 @@
       </div>
       <button onclick="app.resetHistory()" class="p-2 text-slate-200 active:text-rose-500 transition-colors" aria-label="기록 초기화"><i data-lucide="refresh-cw" class="w-5 h-5"></i></button>
     </div>
-    <section class="bg-white p-5 rounded-[1.8rem] border border-slate-100 shadow-sm mb-6">
-      <h2 class="text-[13px] font-black accent mb-2">문법은 왜 용어부터 외워야 할까</h2>
-      <p class="prose-note">국어 문법 문제가 어려운 이유는 규칙이 많아서가 아니라 <strong>용어의 뜻이 흐릿해서</strong>입니다. ‘음운’이 소리의 가장 작은 단위라는 걸 알면 최소 대립쌍 문제가 바로 풀리고, ‘형태소’가 뜻을 가진 최소 단위라는 걸 알면 단어 개수 세기가 쉬워집니다. 이 모듈은 기출에 나온 용어 200개를 <strong>한자 풀이 → 예문 → 초미·비니 대화 → 함께 알아 둬요</strong> 순서로 정리했습니다. 하루 20개씩 10일이면 한 바퀴, 학습 기록은 브라우저에만 저장됩니다.</p>
+    <section class="bg-white p-5 rounded-[1.8rem] border border-slate-100 shadow-sm mb-5">
+      <h2 class="text-[13px] font-black accent mb-2">문법은 왜 용어부터, 맞춤법은 왜 원리부터일까</h2>
+      <p class="prose-note">국어 문법 문제가 어려운 이유는 규칙이 많아서가 아니라 <strong>용어의 뜻이 흐릿해서</strong>입니다. ‘음운’이 소리의 가장 작은 단위라는 걸 알면 최소 대립쌍 문제가 바로 풀리고, ‘형태소’가 뜻을 가진 최소 단위라는 걸 알면 단어 개수 세기가 쉬워집니다. 맞춤법도 마찬가지로 ‘왠지’가 ‘왜인지’의 준말이라는 원리를 알면 ‘웬지’라는 표기가 왜 없는지 저절로 설명됩니다. 이 모듈은 <strong>기출 문법 용어 200개</strong>와 <strong>헷갈리는 맞춤법 20개</strong>를 <strong>한자 풀이 → 예문 → 대화 → 함께 알아 둬요</strong> 순서로 정리했습니다. 학습 기록은 브라우저에만 저장됩니다.</p>
     </section>
+
+    <div id="tabBar" class="flex bg-white p-1 rounded-2xl border border-slate-100 shadow-sm mb-5 gap-1">
+      <button id="tab-grammar" class="tab-btn flex-1 py-3 rounded-xl text-[12px] font-black transition-all is-active" onclick="app.switchTab('grammar')">국어 문법 용어 200</button>
+      <button id="tab-spelling" class="tab-btn flex-1 py-3 rounded-xl text-[12px] font-black transition-all" onclick="app.switchTab('spelling')">맞춤법 20</button>
+    </div>
+
     <div id="daysGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
-    <!-- STATIC_LIST_START -->
+
+    <div id="staticGrammar">
+        <section class="mt-8 mb-10">
+    <h2 class="text-lg font-black text-slate-900 mb-1">국어 문법 용어 200 전체 목록</h2>
+    <p class="text-[12px] font-medium text-slate-500 leading-relaxed mb-4">아래 목록은 학습 카드와 같은 데이터입니다. 항목을 눌러 펼쳐 보세요. 더 깊은 해설은 <a href="../../articles/index.html" class="font-bold underline" style="color:#0d9488">지식 칼럼</a>에서 읽을 수 있습니다.</p>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 01 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.001</span><strong class="text-[13px] text-slate-800">음운 音韻</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말의 뜻을 구별해 주는 소리의 가장 작은 단위</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.002</span><strong class="text-[13px] text-slate-800">음절 音節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 번에 소리 낼 수 있는 소리의 덩어리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.003</span><strong class="text-[13px] text-slate-800">자음 子音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목, 입, 혀 등에서 공기가 막히거나 좁혀져 나는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.004</span><strong class="text-[13px] text-slate-800">모음 母音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">공기가 막힘 없이 나오며 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.005</span><strong class="text-[13px] text-slate-800">단모음 單母音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">소리 내는 동안 입 모양이나 혀의 위치가 바뀌지 않는 모음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.006</span><strong class="text-[13px] text-slate-800">이중모음 二重母音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">소리 내는 동안 입 모양이나 혀의 위치가 바뀌는 모음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.007</span><strong class="text-[13px] text-slate-800">반모음 半母音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">모음처럼 소리 나지만 혼자 음절을 이루지 못하고 짧게 스치는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.008</span><strong class="text-[13px] text-slate-800">비음 鼻音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">코로 공기를 내보내며 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.009</span><strong class="text-[13px] text-slate-800">유음 流音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">혀끝을 윗잇몸 부근에 대어 내는 소리로, 받침에서는 공기를 혀 옆으로 흘리고 모음 사이에서는 혀끝을 한 번 튀기듯 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.010</span><strong class="text-[13px] text-slate-800">파열음 破裂音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">공기를 막았다가 터뜨리며 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.011</span><strong class="text-[13px] text-slate-800">마찰음 摩擦音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">입안의 좁은 틈으로 공기를 비벼 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.012</span><strong class="text-[13px] text-slate-800">파찰음 破擦音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">막았다가 터뜨리면서 동시에 비벼 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.013</span><strong class="text-[13px] text-slate-800">평음 平音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">숨을 약하게 내쉬며 긴장 없이 내는 소리, 예사소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.014</span><strong class="text-[13px] text-slate-800">경음 硬音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목청 둘레의 근육을 긴장시켜 단단하게 내는 소리, 된소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.015</span><strong class="text-[13px] text-slate-800">격음 激音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">숨을 거세게 내뿜으며 내는 소리, 거센소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.016</span><strong class="text-[13px] text-slate-800">양순음 兩脣音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두 입술에서 나는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.017</span><strong class="text-[13px] text-slate-800">치조음 齒槽音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">혀끝을 윗잇몸에 대거나 가까이하여 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.018</span><strong class="text-[13px] text-slate-800">경구개음 硬口蓋音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">혓바닥을 센입천장에 대거나 가까이하여 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.019</span><strong class="text-[13px] text-slate-800">연구개음 軟口蓋音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">혀뿌리를 여린입천장에 대거나 가까이하여 내는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.020</span><strong class="text-[13px] text-slate-800">후음 喉音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목청 사이에서 나는 소리</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 02 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.021</span><strong class="text-[13px] text-slate-800">변동 變動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음운이 놓인 환경에 따라 다른 음운으로 바뀌거나, 없어지거나, 새로 생기거 나, 둘이 하나로 합쳐지는 일</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.022</span><strong class="text-[13px] text-slate-800">교체 交替</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 음운이 다른 음운으로 바뀜</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.023</span><strong class="text-[13px] text-slate-800">탈락 脫落</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두 음운 가운데 하나가 없어짐</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.024</span><strong class="text-[13px] text-slate-800">첨가 添加</strong><span class="block text-[11px] text-slate-500 leading-relaxed">없던 음운이 새로 덧붙음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.025</span><strong class="text-[13px] text-slate-800">축약 縮約</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두 음운이 합쳐져 새로운 하나의 음운이 됨</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.026</span><strong class="text-[13px] text-slate-800">동화 同化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">이웃한 소리를 닮아 같거나 비슷한 소리로 바뀜</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.027</span><strong class="text-[13px] text-slate-800">연음 連音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞 음절의 받침이 뒤 음절의 첫소리로 이어져 소리 남</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.028</span><strong class="text-[13px] text-slate-800">종성 終聲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음절의 끝에 오는 자음, 받침소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.029</span><strong class="text-[13px] text-slate-800">음가 音價</strong><span class="block text-[11px] text-slate-500 leading-relaxed">낱자가 나타내는 소리, 소리값</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.030</span><strong class="text-[13px] text-slate-800">비음화 鼻音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">비음이 아닌 소리가 비음 앞에서 비음으로 바뀜</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.031</span><strong class="text-[13px] text-slate-800">유음화 流音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;ㄴ&#x27;이 &#x27;ㄹ&#x27;의 앞이나 뒤에서 &#x27;ㄹ&#x27;로 바뀜</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.032</span><strong class="text-[13px] text-slate-800">구개음화 口蓋音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">받침 &#x27;ㄷ, ㅌ&#x27;이 모음 &#x27;ㅣ&#x27;로 시작하는 형식 형태소 앞에서 &#x27;ㅈ, ㅊ&#x27;으로 바뀜</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.033</span><strong class="text-[13px] text-slate-800">경음화 硬音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">평음이 일정한 환경에서 경음으로 바뀜, 된소리되기</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.034</span><strong class="text-[13px] text-slate-800">유기음화 有氣音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;ㅎ&#x27;과 평음이 만나 격음으로 합쳐짐, 거센소리되기</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.035</span><strong class="text-[13px] text-slate-800">반모음화 半母音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">단모음이 반모음으로 바뀜</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.036</span><strong class="text-[13px] text-slate-800">두음법칙 頭音法則</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한자어의 단어 첫머리에서 &#x27;ㄹ&#x27;이 &#x27;ㄴ&#x27;이나 &#x27;ㅇ&#x27;으로, &#x27;ㄴ&#x27;이 &#x27;ㅇ&#x27;으로 바뀌는 규칙</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.037</span><strong class="text-[13px] text-slate-800">모음조화 母音調和</strong><span class="block text-[11px] text-slate-500 leading-relaxed">양성 모음은 양성 모음끼리, 음성 모음은 음성 모음끼리 어울리는 현상</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.038</span><strong class="text-[13px] text-slate-800">자음군 子音群</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 음절의 받침 자리에 놓인 두 개의 자음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.039</span><strong class="text-[13px] text-slate-800">이화 異化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">비슷하거나 같은 소리가 이어질 때 한쪽이 다른 소리로 바뀜</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.040</span><strong class="text-[13px] text-slate-800">표준발음 標準發音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">표준어를 소리 내는 기준이 되는 발음</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 03 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.041</span><strong class="text-[13px] text-slate-800">형태소 形態素</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뜻을 가진 가장 작은 말의 단위</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.042</span><strong class="text-[13px] text-slate-800">자립 自立</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 말에 기대지 않고 혼자 쓰일 수 있음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.043</span><strong class="text-[13px] text-slate-800">의존 依存</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 말에 기대어서만 쓰일 수 있음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.044</span><strong class="text-[13px] text-slate-800">실질 實質</strong><span class="block text-[11px] text-slate-500 leading-relaxed">구체적인 대상이나 동작, 상태를 나타내는 뜻</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.045</span><strong class="text-[13px] text-slate-800">형식 形式</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말과 말의 관계나 문법적 뜻만 나타냄</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.046</span><strong class="text-[13px] text-slate-800">어근 語根</strong><span class="block text-[11px] text-slate-500 leading-relaxed">단어에서 실질적인 뜻을 나타내는 중심 부분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.047</span><strong class="text-[13px] text-slate-800">접사 接辭</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어근에 붙어 뜻을 더하거나 품사를 바꾸는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.048</span><strong class="text-[13px] text-slate-800">접두사 接頭辭</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어근 앞에 붙는 접사</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.049</span><strong class="text-[13px] text-slate-800">접미사 接尾辭</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어근 뒤에 붙는 접사</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.050</span><strong class="text-[13px] text-slate-800">단일어 單一語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하나의 어근으로 이루어진 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.051</span><strong class="text-[13px] text-slate-800">복합어 複合語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">둘 이상의 형태소가 결합한 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.052</span><strong class="text-[13px] text-slate-800">파생어 派生語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어근에 접사가 붙어 만들어진 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.053</span><strong class="text-[13px] text-slate-800">합성어 合成語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">둘 이상의 어근이 결합하여 만들어진 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.054</span><strong class="text-[13px] text-slate-800">어간 語幹</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이 활용할 때 어미가 붙는 중심 부분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.055</span><strong class="text-[13px] text-slate-800">어절 語節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장을 이루는 도막도막의 마디, 띄어쓰기 단위</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.056</span><strong class="text-[13px] text-slate-800">단어 單語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자립할 수 있는 말, 또는 자립할 수 있는 말에 붙어 쉽게 분리되는 조사</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.057</span><strong class="text-[13px] text-slate-800">이형태 異形態</strong><span class="block text-[11px] text-slate-500 leading-relaxed">같은 형태소가 환경에 따라 모양을 달리하는 것</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.058</span><strong class="text-[13px] text-slate-800">통사적 統辭的</strong><span class="block text-[11px] text-slate-500 leading-relaxed">국어의 일반적인 문장 배열 방식과 같은</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.059</span><strong class="text-[13px] text-slate-800">대등 對等</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어느 쪽이 더 높거나 낮지 않고 서로 비슷함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.060</span><strong class="text-[13px] text-slate-800">융합 融合</strong><span class="block text-[11px] text-slate-500 leading-relaxed">녹아서 하나로 합쳐짐</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 04 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.061</span><strong class="text-[13px] text-slate-800">품사 品詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">단어를 문법적 성질에 따라 나눈 갈래</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.062</span><strong class="text-[13px] text-slate-800">체언 體言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장에서 주어, 목적어 등의 몸이 되는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.063</span><strong class="text-[13px] text-slate-800">용언 用言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장에서 주체를 서술하며 활용하는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.064</span><strong class="text-[13px] text-slate-800">수식언 修飾言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 말을 꾸며 주는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.065</span><strong class="text-[13px] text-slate-800">관계언 關係言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언 뒤에 붙어 문법적 관계를 나타내는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.066</span><strong class="text-[13px] text-slate-800">독립언 獨立言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 말과 관계없이 독립적으로 쓰이는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.067</span><strong class="text-[13px] text-slate-800">명사 名詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사람이나 사물의 이름을 나타내는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.068</span><strong class="text-[13px] text-slate-800">대명사 代名詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사람이나 사물의 이름을 대신 가리키는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.069</span><strong class="text-[13px] text-slate-800">수사 數詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사물의 수량이나 순서를 나타내는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.070</span><strong class="text-[13px] text-slate-800">동사 動詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사물의 움직임이나 작용을 나타내는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.071</span><strong class="text-[13px] text-slate-800">형용사 形容詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사물의 성질이나 상태를 나타내는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.072</span><strong class="text-[13px] text-slate-800">관형사 冠形詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언 앞에서 그 체언을 꾸며 주는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.073</span><strong class="text-[13px] text-slate-800">부사 副詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주로 용언 앞에서 그 뜻을 꾸며 주는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.074</span><strong class="text-[13px] text-slate-800">조사 助詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언 등에 붙어 문법적 관계나 뜻을 더해 주는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.075</span><strong class="text-[13px] text-slate-800">감탄사 感歎詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말하는 이의 느낌, 부름, 대답을 나타내는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.076</span><strong class="text-[13px] text-slate-800">보조사 補助詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞말에 특별한 뜻을 더해 주는 조사</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.077</span><strong class="text-[13px] text-slate-800">격조사 格助詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞말이 문장에서 어떤 자격을 갖는지 나타내는 조사</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.078</span><strong class="text-[13px] text-slate-800">의존명사 依存名詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">홀로 쓰이지 못하고 꾸미는 말 뒤에서만 쓰이는 명사</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.079</span><strong class="text-[13px] text-slate-800">본용언 本用言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장의 주된 뜻을 나타내는 용언</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.080</span><strong class="text-[13px] text-slate-800">보조용언 補助用言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">본용언 뒤에서 뜻을 보충해 주는 용언</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 05 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.081</span><strong class="text-[13px] text-slate-800">활용 活用</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언의 어간에 여러 어미가 붙어 모양이 바뀌는 일</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.082</span><strong class="text-[13px] text-slate-800">어미 語尾</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이나 &#x27;이다&#x27;의 어간 뒤에 붙어 바뀌는 부분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.083</span><strong class="text-[13px] text-slate-800">선어말 先語末</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어말 어미 앞에 오는 어미의 자리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.084</span><strong class="text-[13px] text-slate-800">어말 語末</strong><span class="block text-[11px] text-slate-500 leading-relaxed">단어의 맨 끝에 오는 어미의 자리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.085</span><strong class="text-[13px] text-slate-800">종결 終結</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장을 끝맺음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.086</span><strong class="text-[13px] text-slate-800">연결 連結</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞뒤 말을 이어 줌</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.087</span><strong class="text-[13px] text-slate-800">전성 轉成</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 품사처럼 기능이 바뀌어 쓰임</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.088</span><strong class="text-[13px] text-slate-800">명사형 名詞形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이 명사처럼 쓰이도록 하는 어미의 모양</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.089</span><strong class="text-[13px] text-slate-800">관형사형 冠形詞形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이 관형사처럼 체언을 꾸미도록 하는 어미의 모양</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.090</span><strong class="text-[13px] text-slate-800">부사형 副詞形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이 부사처럼 뒷말을 꾸미도록 하는 어미의 모양</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.091</span><strong class="text-[13px] text-slate-800">규칙 規則</strong><span class="block text-[11px] text-slate-500 leading-relaxed">활용할 때 모양 변화를 일반 규칙으로 설명할 수 있음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.092</span><strong class="text-[13px] text-slate-800">불규칙 不規則</strong><span class="block text-[11px] text-slate-500 leading-relaxed">활용할 때 어간이나 어미가 일반 규칙으로 설명되지 않게 바뀜</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.093</span><strong class="text-[13px] text-slate-800">기본형 基本形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">활용하는 말의 기본이 되는 형태, 어간에 &#x27;-다&#x27;를 붙인 꼴</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.094</span><strong class="text-[13px] text-slate-800">자동사 自動詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목적어 없이 주어의 움직임만 나타내는 동사</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.095</span><strong class="text-[13px] text-slate-800">타동사 他動詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">움직임이 미치는 대상인 목적어가 필요한 동사</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.096</span><strong class="text-[13px] text-slate-800">대등적 對等的</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞뒤 절이 같은 자격으로 나란히 이어지는</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.097</span><strong class="text-[13px] text-slate-800">종속적 從屬的</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞 절이 뒤 절에 딸려 원인, 조건 등의 뜻으로 이어지는</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.098</span><strong class="text-[13px] text-slate-800">서술격 敍述格</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언이 서술어가 되게 하는 격</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.099</span><strong class="text-[13px] text-slate-800">주격 主格</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언이 주어가 되게 하는 격</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.100</span><strong class="text-[13px] text-slate-800">목적격 目的格</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언이 목적어가 되게 하는 격</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 06 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.101</span><strong class="text-[13px] text-slate-800">성분 成分</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장을 이루면서 일정한 문법적 기능을 하는 부분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.102</span><strong class="text-[13px] text-slate-800">주어 主語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장에서 동작이나 상태의 주체가 되는 성분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.103</span><strong class="text-[13px] text-slate-800">서술어 敍述語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어의 동작, 상태, 성질을 풀이하는 성분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.104</span><strong class="text-[13px] text-slate-800">목적어 目的語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서술어의 동작이 미치는 대상이 되는 성분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.105</span><strong class="text-[13px] text-slate-800">보어 補語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;되다, 아니다&#x27; 앞에서 뜻을 보충하는 성분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.106</span><strong class="text-[13px] text-slate-800">관형어 冠形語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언 앞에서 체언을 꾸며 주는 성분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.107</span><strong class="text-[13px] text-slate-800">부사어 副詞語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주로 서술어를 꾸미는 성분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.108</span><strong class="text-[13px] text-slate-800">독립어 獨立語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 성분과 직접 관계없이 독립적으로 쓰이는 성분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.109</span><strong class="text-[13px] text-slate-800">주성분 主成分</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장의 뼈대를 이루는 필수적인 성분</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.110</span><strong class="text-[13px] text-slate-800">부속 附屬</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주된 것에 딸려 붙음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.111</span><strong class="text-[13px] text-slate-800">필수적 必須的</strong><span class="block text-[11px] text-slate-500 leading-relaxed">꼭 있어야 하는</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.112</span><strong class="text-[13px] text-slate-800">단문 單文</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어와 서술어의 관계가 한 번만 나타나는 문장</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.113</span><strong class="text-[13px] text-slate-800">복문 複文</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어와 서술어의 관계가 두 번 이상 나타나는 문장</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.114</span><strong class="text-[13px] text-slate-800">내포 內包</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떤 문장이 다른 문장 안에 들어가 있음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.115</span><strong class="text-[13px] text-slate-800">접속 接續</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두 문장이 연결 어미로 이어짐</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.116</span><strong class="text-[13px] text-slate-800">명사절 名詞節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장 안에서 명사처럼 쓰이는 절</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.117</span><strong class="text-[13px] text-slate-800">관형절 冠形節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장 안에서 관형어 구실을 하는 절</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.118</span><strong class="text-[13px] text-slate-800">부사절 副詞節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장 안에서 부사어 구실을 하는 절</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.119</span><strong class="text-[13px] text-slate-800">서술절 敍述節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장 안에서 서술어 구실을 하는 절</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.120</span><strong class="text-[13px] text-slate-800">인용절 引用節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">남의 말이나 생각을 옮겨 온 절</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 07 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.121</span><strong class="text-[13px] text-slate-800">주체 主體</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장의 주어가 가리키는 대상</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.122</span><strong class="text-[13px] text-slate-800">객체 客體</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서술어의 동작이 미치는 대상, 곧 목적어나 부사어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.123</span><strong class="text-[13px] text-slate-800">상대 相對</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말을 듣는 사람</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.124</span><strong class="text-[13px] text-slate-800">경어 敬語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">상대를 높이는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.125</span><strong class="text-[13px] text-slate-800">압존 壓尊</strong><span class="block text-[11px] text-slate-500 leading-relaxed">높여야 할 대상이라도 듣는 이가 더 높으면 높임을 줄임</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.126</span><strong class="text-[13px] text-slate-800">시제 時制</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떤 일이 일어난 때를 문법적으로 나타내는 것</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.127</span><strong class="text-[13px] text-slate-800">과거 過去</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사건시가 발화시보다 앞섬</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.128</span><strong class="text-[13px] text-slate-800">현재 現在</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사건시와 발화시가 같음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.129</span><strong class="text-[13px] text-slate-800">미래 未來</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사건시가 발화시보다 뒤</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.130</span><strong class="text-[13px] text-slate-800">발화시 發話時</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말하는 이가 말을 하는 시점</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.131</span><strong class="text-[13px] text-slate-800">사건시 事件時</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떤 동작이나 상태가 일어나는 시점</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.132</span><strong class="text-[13px] text-slate-800">동작상 動作相</strong><span class="block text-[11px] text-slate-500 leading-relaxed">동작이 진행되는지 끝났는지를 나타내는 문법 범주</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.133</span><strong class="text-[13px] text-slate-800">진행 進行</strong><span class="block text-[11px] text-slate-500 leading-relaxed">동작이 계속 이어지고 있음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.134</span><strong class="text-[13px] text-slate-800">완료 完了</strong><span class="block text-[11px] text-slate-500 leading-relaxed">동작이 끝났음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.135</span><strong class="text-[13px] text-slate-800">피동 被動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어가 남의 행동을 입음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.136</span><strong class="text-[13px] text-slate-800">사동 使動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어가 남에게 어떤 행동을 하게 함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.137</span><strong class="text-[13px] text-slate-800">능동 能動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어가 스스로 행동함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.138</span><strong class="text-[13px] text-slate-800">주동 主動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사동문의 짝으로, 주어가 남을 시키지 않고 직접 행동함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.139</span><strong class="text-[13px] text-slate-800">부정 否定</strong><span class="block text-[11px] text-slate-500 leading-relaxed">그렇지 않다고 함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.140</span><strong class="text-[13px] text-slate-800">절대 絶對</strong><span class="block text-[11px] text-slate-500 leading-relaxed">절대 시제에서, 다른 사건이 아닌 발화시를 기준으로 시제를 정함</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 08 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.141</span><strong class="text-[13px] text-slate-800">평서 平敍</strong><span class="block text-[11px] text-slate-500 leading-relaxed">있는 사실을 평이하게 서술함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.142</span><strong class="text-[13px] text-slate-800">의문 疑問</strong><span class="block text-[11px] text-slate-500 leading-relaxed">의심하여 물음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.143</span><strong class="text-[13px] text-slate-800">명령 命令</strong><span class="block text-[11px] text-slate-500 leading-relaxed">듣는 이에게 어떤 행동을 하도록 요구함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.144</span><strong class="text-[13px] text-slate-800">청유 請誘</strong><span class="block text-[11px] text-slate-500 leading-relaxed">함께 행동하자고 권함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.145</span><strong class="text-[13px] text-slate-800">감탄 感歎</strong><span class="block text-[11px] text-slate-500 leading-relaxed">느낌을 나타냄</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.146</span><strong class="text-[13px] text-slate-800">담화 談話</strong><span class="block text-[11px] text-slate-500 leading-relaxed">둘 이상의 발화가 모여 이루는 말의 단위</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.147</span><strong class="text-[13px] text-slate-800">발화 發話</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말하는 이가 특정 상황에서 실제로 한 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.148</span><strong class="text-[13px] text-slate-800">지시 指示</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떤 대상을 가리켜 보임</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.149</span><strong class="text-[13px] text-slate-800">대용 代用</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞에서 말한 내용을 다른 말로 대신 씀</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.150</span><strong class="text-[13px] text-slate-800">생략 省略</strong><span class="block text-[11px] text-slate-500 leading-relaxed">맥락으로 알 수 있는 말을 빼고 말함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.151</span><strong class="text-[13px] text-slate-800">맥락 脈絡</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말이나 글의 앞뒤 관계와 상황</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.152</span><strong class="text-[13px] text-slate-800">유의 類義</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뜻이 서로 비슷함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.153</span><strong class="text-[13px] text-slate-800">반의 反義</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뜻이 서로 반대됨</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.154</span><strong class="text-[13px] text-slate-800">상하 上下</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 단어의 뜻이 다른 단어의 뜻을 포함하거나 포함되는 관계</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.155</span><strong class="text-[13px] text-slate-800">상위어 上位語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 단어의 뜻을 포함하는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.156</span><strong class="text-[13px] text-slate-800">하위어 下位語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 단어의 뜻에 포함되는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.157</span><strong class="text-[13px] text-slate-800">다의어 多義語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뜻이 여러 개인데 서로 관련이 있는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.158</span><strong class="text-[13px] text-slate-800">동음어 同音語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">소리는 같지만 뜻이 서로 관련 없는 단어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.159</span><strong class="text-[13px] text-slate-800">중의성 重義性</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하나의 표현이 두 가지 이상의 뜻으로 해석되는 성질</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.160</span><strong class="text-[13px] text-slate-800">함의 含意</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 문장이 참이면 다른 문장도 반드시 참이 되는 관계</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 09 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.161</span><strong class="text-[13px] text-slate-800">중세 中世</strong><span class="block text-[11px] text-slate-500 leading-relaxed">국어사에서 고려 건국(10세기)부터 16세기 말까지의 시기</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.162</span><strong class="text-[13px] text-slate-800">훈민정음 訓民正音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">백성을 가르치는 바른 소리, 세종이 만든 우리 글자와 그 해설서</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.163</span><strong class="text-[13px] text-slate-800">제자 制字</strong><span class="block text-[11px] text-slate-500 leading-relaxed">글자를 만듦</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.164</span><strong class="text-[13px] text-slate-800">상형 象形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사물의 모양을 본뜸</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.165</span><strong class="text-[13px] text-slate-800">가획 加畫</strong><span class="block text-[11px] text-slate-500 leading-relaxed">기본자에 획을 더함</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.166</span><strong class="text-[13px] text-slate-800">이체 異體</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가획의 원리와 달리 모양을 다르게 만듦</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.167</span><strong class="text-[13px] text-slate-800">병서 竝書</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자음 글자를 나란히 씀</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.168</span><strong class="text-[13px] text-slate-800">연서 連書</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자음 글자를 위아래로 이어 씀</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.169</span><strong class="text-[13px] text-slate-800">합용 合用</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서로 다른 글자를 합하여 씀</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.170</span><strong class="text-[13px] text-slate-800">방점 傍點</strong><span class="block text-[11px] text-slate-500 leading-relaxed">글자 왼쪽에 찍어 성조를 나타낸 점</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.171</span><strong class="text-[13px] text-slate-800">성조 聲調</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음절의 높낮이로 뜻을 구별하는 것</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.172</span><strong class="text-[13px] text-slate-800">연철 連綴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">받침을 다음 음절 첫소리로 옮겨 적는 표기</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.173</span><strong class="text-[13px] text-slate-800">분철 分綴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언과 조사, 어간과 어미를 구별하여 끊어 적는 표기</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.174</span><strong class="text-[13px] text-slate-800">중철 重綴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">받침을 앞 음절에도 적고 뒤 음절 첫소리에도 거듭 적는 표기</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.175</span><strong class="text-[13px] text-slate-800">팔종성 八終聲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">받침에 여덟 글자만 쓰는 표기 원칙</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.176</span><strong class="text-[13px] text-slate-800">반치음 半齒音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;ㅿ&#x27;으로 적던, &#x27;ㅅ&#x27;과 비슷하나 울림이 있는 소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.177</span><strong class="text-[13px] text-slate-800">순경음 脣輕音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">입술을 가볍게 하여 내는 소리, ㅇ을 입술소리 아래 이어 씀</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.178</span><strong class="text-[13px] text-slate-800">초성 初聲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음절의 첫소리</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.179</span><strong class="text-[13px] text-slate-800">중성 中聲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음절의 가운데 소리, 곧 모음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.180</span><strong class="text-[13px] text-slate-800">언해 諺解</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한문을 한글로 풀어 옮김, 또는 그런 책</span></li>
+    </ul></details>
+    <details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 10 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.181</span><strong class="text-[13px] text-slate-800">규범 規範</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사회 구성원이 지키도록 정한 판단과 행동의 기준</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.182</span><strong class="text-[13px] text-slate-800">표준어 標準語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">교양 있는 사람들이 두루 쓰는 현대 서울말을 원칙으로 정한 규범으로서의 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.183</span><strong class="text-[13px] text-slate-800">어문 語文</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말과 글</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.184</span><strong class="text-[13px] text-slate-800">표기 表記</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문자나 부호로 말을 적어 나타냄</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.185</span><strong class="text-[13px] text-slate-800">외래어 外來語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">외국에서 들어와 국어처럼 쓰이는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.186</span><strong class="text-[13px] text-slate-800">고유어 固有語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">본디부터 우리말에 있던 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.187</span><strong class="text-[13px] text-slate-800">한자어 漢字語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한자를 바탕으로 만들어진 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.188</span><strong class="text-[13px] text-slate-800">신어 新語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">새로 생긴 말이나 새로 들어온 외래어</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.189</span><strong class="text-[13px] text-slate-800">은어 隱語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">특정 집단 안에서 자기들끼리만 알도록 쓰는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.190</span><strong class="text-[13px] text-slate-800">유행어 流行語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어느 한 시기에 널리 쓰이다가, 유행이 지나면 잘 쓰이지 않거나 사라지는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.191</span><strong class="text-[13px] text-slate-800">전문어 專門語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">특정 분야에서 전문적으로 쓰는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.192</span><strong class="text-[13px] text-slate-800">금기어 禁忌語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">불쾌감이나 두려움 때문에 입에 올리기를 꺼리는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.193</span><strong class="text-[13px] text-slate-800">완곡어 婉曲語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">듣기 거북한 말을 부드럽게 돌려 이르는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.194</span><strong class="text-[13px] text-slate-800">방언 方言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">지역이나 사회 집단에 따라 다르게 쓰는 말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.195</span><strong class="text-[13px] text-slate-800">매체 媒體</strong><span class="block text-[11px] text-slate-500 leading-relaxed">정보를 전달하는 수단</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.196</span><strong class="text-[13px] text-slate-800">복합양식 複合樣式</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문자, 소리, 이미지, 영상 등 여러 표현 양식이 함께 쓰인 것</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.197</span><strong class="text-[13px] text-slate-800">상호작용 相互作用</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서로 영향을 주고받음</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.198</span><strong class="text-[13px] text-slate-800">사전 辭典</strong><span class="block text-[11px] text-slate-500 leading-relaxed">낱말을 모아 일정한 차례로 늘어놓고 뜻, 발음, 용법 등을 풀이한 책</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.199</span><strong class="text-[13px] text-slate-800">표제어 標題語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사전에서 풀이의 대상이 되는 낱말</span></li>
+    <li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.200</span><strong class="text-[13px] text-slate-800">용례 用例</strong><span class="block text-[11px] text-slate-500 leading-relaxed">낱말이 실제로 쓰이는 보기</span></li>
+    </ul></details>
+    </section>
+    
+    </div>
+    <div id="staticSpelling" class="hidden">
     <section class="mt-8 mb-10">
-<h2 class="text-lg font-black text-slate-900 mb-1">국어 문법 용어 200 전체 목록</h2>
-<p class="text-[12px] font-medium text-slate-500 leading-relaxed mb-4">아래 목록은 학습 카드와 같은 데이터입니다. 항목을 눌러 펼쳐 보세요. 더 깊은 해설은 <a href="../../articles/index.html" class="font-bold underline" style="color:#0d9488">지식 칼럼</a>에서 읽을 수 있습니다.</p>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 01 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.001</span><strong class="text-[13px] text-slate-800">음운 音韻</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말의 뜻을 구별해 주는 소리의 가장 작은 단위</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.002</span><strong class="text-[13px] text-slate-800">음절 音節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 번에 소리 낼 수 있는 소리의 덩어리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.003</span><strong class="text-[13px] text-slate-800">자음 子音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목, 입, 혀 등에서 공기가 막히거나 좁혀져 나는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.004</span><strong class="text-[13px] text-slate-800">모음 母音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">공기가 막힘 없이 나오며 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.005</span><strong class="text-[13px] text-slate-800">단모음 單母音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">소리 내는 동안 입 모양이나 혀의 위치가 바뀌지 않는 모음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.006</span><strong class="text-[13px] text-slate-800">이중모음 二重母音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">소리 내는 동안 입 모양이나 혀의 위치가 바뀌는 모음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.007</span><strong class="text-[13px] text-slate-800">반모음 半母音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">모음처럼 소리 나지만 혼자 음절을 이루지 못하고 짧게 스치는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.008</span><strong class="text-[13px] text-slate-800">비음 鼻音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">코로 공기를 내보내며 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.009</span><strong class="text-[13px] text-slate-800">유음 流音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">혀끝을 윗잇몸 부근에 대어 내는 소리로, 받침에서는 공기를 혀 옆으로 흘리고 모음 사이에서는 혀끝을 한 번 튀기듯 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.010</span><strong class="text-[13px] text-slate-800">파열음 破裂音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">공기를 막았다가 터뜨리며 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.011</span><strong class="text-[13px] text-slate-800">마찰음 摩擦音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">입안의 좁은 틈으로 공기를 비벼 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.012</span><strong class="text-[13px] text-slate-800">파찰음 破擦音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">막았다가 터뜨리면서 동시에 비벼 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.013</span><strong class="text-[13px] text-slate-800">평음 平音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">숨을 약하게 내쉬며 긴장 없이 내는 소리, 예사소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.014</span><strong class="text-[13px] text-slate-800">경음 硬音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목청 둘레의 근육을 긴장시켜 단단하게 내는 소리, 된소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.015</span><strong class="text-[13px] text-slate-800">격음 激音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">숨을 거세게 내뿜으며 내는 소리, 거센소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.016</span><strong class="text-[13px] text-slate-800">양순음 兩脣音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두 입술에서 나는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.017</span><strong class="text-[13px] text-slate-800">치조음 齒槽音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">혀끝을 윗잇몸에 대거나 가까이하여 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.018</span><strong class="text-[13px] text-slate-800">경구개음 硬口蓋音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">혓바닥을 센입천장에 대거나 가까이하여 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.019</span><strong class="text-[13px] text-slate-800">연구개음 軟口蓋音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">혀뿌리를 여린입천장에 대거나 가까이하여 내는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.020</span><strong class="text-[13px] text-slate-800">후음 喉音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목청 사이에서 나는 소리</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 02 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.021</span><strong class="text-[13px] text-slate-800">변동 變動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음운이 놓인 환경에 따라 다른 음운으로 바뀌거나, 없어지거나, 새로 생기거 나, 둘이 하나로 합쳐지는 일</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.022</span><strong class="text-[13px] text-slate-800">교체 交替</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 음운이 다른 음운으로 바뀜</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.023</span><strong class="text-[13px] text-slate-800">탈락 脫落</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두 음운 가운데 하나가 없어짐</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.024</span><strong class="text-[13px] text-slate-800">첨가 添加</strong><span class="block text-[11px] text-slate-500 leading-relaxed">없던 음운이 새로 덧붙음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.025</span><strong class="text-[13px] text-slate-800">축약 縮約</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두 음운이 합쳐져 새로운 하나의 음운이 됨</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.026</span><strong class="text-[13px] text-slate-800">동화 同化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">이웃한 소리를 닮아 같거나 비슷한 소리로 바뀜</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.027</span><strong class="text-[13px] text-slate-800">연음 連音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞 음절의 받침이 뒤 음절의 첫소리로 이어져 소리 남</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.028</span><strong class="text-[13px] text-slate-800">종성 終聲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음절의 끝에 오는 자음, 받침소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.029</span><strong class="text-[13px] text-slate-800">음가 音價</strong><span class="block text-[11px] text-slate-500 leading-relaxed">낱자가 나타내는 소리, 소리값</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.030</span><strong class="text-[13px] text-slate-800">비음화 鼻音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">비음이 아닌 소리가 비음 앞에서 비음으로 바뀜</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.031</span><strong class="text-[13px] text-slate-800">유음화 流音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;ㄴ&#x27;이 &#x27;ㄹ&#x27;의 앞이나 뒤에서 &#x27;ㄹ&#x27;로 바뀜</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.032</span><strong class="text-[13px] text-slate-800">구개음화 口蓋音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">받침 &#x27;ㄷ, ㅌ&#x27;이 모음 &#x27;ㅣ&#x27;로 시작하는 형식 형태소 앞에서 &#x27;ㅈ, ㅊ&#x27;으로 바뀜</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.033</span><strong class="text-[13px] text-slate-800">경음화 硬音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">평음이 일정한 환경에서 경음으로 바뀜, 된소리되기</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.034</span><strong class="text-[13px] text-slate-800">유기음화 有氣音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;ㅎ&#x27;과 평음이 만나 격음으로 합쳐짐, 거센소리되기</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.035</span><strong class="text-[13px] text-slate-800">반모음화 半母音化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">단모음이 반모음으로 바뀜</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.036</span><strong class="text-[13px] text-slate-800">두음법칙 頭音法則</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한자어의 단어 첫머리에서 &#x27;ㄹ&#x27;이 &#x27;ㄴ&#x27;이나 &#x27;ㅇ&#x27;으로, &#x27;ㄴ&#x27;이 &#x27;ㅇ&#x27;으로 바뀌는 규칙</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.037</span><strong class="text-[13px] text-slate-800">모음조화 母音調和</strong><span class="block text-[11px] text-slate-500 leading-relaxed">양성 모음은 양성 모음끼리, 음성 모음은 음성 모음끼리 어울리는 현상</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.038</span><strong class="text-[13px] text-slate-800">자음군 子音群</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 음절의 받침 자리에 놓인 두 개의 자음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.039</span><strong class="text-[13px] text-slate-800">이화 異化</strong><span class="block text-[11px] text-slate-500 leading-relaxed">비슷하거나 같은 소리가 이어질 때 한쪽이 다른 소리로 바뀜</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.040</span><strong class="text-[13px] text-slate-800">표준발음 標準發音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">표준어를 소리 내는 기준이 되는 발음</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 03 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.041</span><strong class="text-[13px] text-slate-800">형태소 形態素</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뜻을 가진 가장 작은 말의 단위</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.042</span><strong class="text-[13px] text-slate-800">자립 自立</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 말에 기대지 않고 혼자 쓰일 수 있음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.043</span><strong class="text-[13px] text-slate-800">의존 依存</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 말에 기대어서만 쓰일 수 있음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.044</span><strong class="text-[13px] text-slate-800">실질 實質</strong><span class="block text-[11px] text-slate-500 leading-relaxed">구체적인 대상이나 동작, 상태를 나타내는 뜻</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.045</span><strong class="text-[13px] text-slate-800">형식 形式</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말과 말의 관계나 문법적 뜻만 나타냄</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.046</span><strong class="text-[13px] text-slate-800">어근 語根</strong><span class="block text-[11px] text-slate-500 leading-relaxed">단어에서 실질적인 뜻을 나타내는 중심 부분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.047</span><strong class="text-[13px] text-slate-800">접사 接辭</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어근에 붙어 뜻을 더하거나 품사를 바꾸는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.048</span><strong class="text-[13px] text-slate-800">접두사 接頭辭</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어근 앞에 붙는 접사</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.049</span><strong class="text-[13px] text-slate-800">접미사 接尾辭</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어근 뒤에 붙는 접사</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.050</span><strong class="text-[13px] text-slate-800">단일어 單一語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하나의 어근으로 이루어진 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.051</span><strong class="text-[13px] text-slate-800">복합어 複合語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">둘 이상의 형태소가 결합한 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.052</span><strong class="text-[13px] text-slate-800">파생어 派生語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어근에 접사가 붙어 만들어진 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.053</span><strong class="text-[13px] text-slate-800">합성어 合成語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">둘 이상의 어근이 결합하여 만들어진 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.054</span><strong class="text-[13px] text-slate-800">어간 語幹</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이 활용할 때 어미가 붙는 중심 부분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.055</span><strong class="text-[13px] text-slate-800">어절 語節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장을 이루는 도막도막의 마디, 띄어쓰기 단위</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.056</span><strong class="text-[13px] text-slate-800">단어 單語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자립할 수 있는 말, 또는 자립할 수 있는 말에 붙어 쉽게 분리되는 조사</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.057</span><strong class="text-[13px] text-slate-800">이형태 異形態</strong><span class="block text-[11px] text-slate-500 leading-relaxed">같은 형태소가 환경에 따라 모양을 달리하는 것</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.058</span><strong class="text-[13px] text-slate-800">통사적 統辭的</strong><span class="block text-[11px] text-slate-500 leading-relaxed">국어의 일반적인 문장 배열 방식과 같은</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.059</span><strong class="text-[13px] text-slate-800">대등 對等</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어느 쪽이 더 높거나 낮지 않고 서로 비슷함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.060</span><strong class="text-[13px] text-slate-800">융합 融合</strong><span class="block text-[11px] text-slate-500 leading-relaxed">녹아서 하나로 합쳐짐</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 04 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.061</span><strong class="text-[13px] text-slate-800">품사 品詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">단어를 문법적 성질에 따라 나눈 갈래</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.062</span><strong class="text-[13px] text-slate-800">체언 體言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장에서 주어, 목적어 등의 몸이 되는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.063</span><strong class="text-[13px] text-slate-800">용언 用言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장에서 주체를 서술하며 활용하는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.064</span><strong class="text-[13px] text-slate-800">수식언 修飾言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 말을 꾸며 주는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.065</span><strong class="text-[13px] text-slate-800">관계언 關係言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언 뒤에 붙어 문법적 관계를 나타내는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.066</span><strong class="text-[13px] text-slate-800">독립언 獨立言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 말과 관계없이 독립적으로 쓰이는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.067</span><strong class="text-[13px] text-slate-800">명사 名詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사람이나 사물의 이름을 나타내는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.068</span><strong class="text-[13px] text-slate-800">대명사 代名詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사람이나 사물의 이름을 대신 가리키는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.069</span><strong class="text-[13px] text-slate-800">수사 數詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사물의 수량이나 순서를 나타내는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.070</span><strong class="text-[13px] text-slate-800">동사 動詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사물의 움직임이나 작용을 나타내는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.071</span><strong class="text-[13px] text-slate-800">형용사 形容詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사물의 성질이나 상태를 나타내는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.072</span><strong class="text-[13px] text-slate-800">관형사 冠形詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언 앞에서 그 체언을 꾸며 주는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.073</span><strong class="text-[13px] text-slate-800">부사 副詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주로 용언 앞에서 그 뜻을 꾸며 주는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.074</span><strong class="text-[13px] text-slate-800">조사 助詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언 등에 붙어 문법적 관계나 뜻을 더해 주는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.075</span><strong class="text-[13px] text-slate-800">감탄사 感歎詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말하는 이의 느낌, 부름, 대답을 나타내는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.076</span><strong class="text-[13px] text-slate-800">보조사 補助詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞말에 특별한 뜻을 더해 주는 조사</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.077</span><strong class="text-[13px] text-slate-800">격조사 格助詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞말이 문장에서 어떤 자격을 갖는지 나타내는 조사</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.078</span><strong class="text-[13px] text-slate-800">의존명사 依存名詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">홀로 쓰이지 못하고 꾸미는 말 뒤에서만 쓰이는 명사</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.079</span><strong class="text-[13px] text-slate-800">본용언 本用言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장의 주된 뜻을 나타내는 용언</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.080</span><strong class="text-[13px] text-slate-800">보조용언 補助用言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">본용언 뒤에서 뜻을 보충해 주는 용언</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 05 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.081</span><strong class="text-[13px] text-slate-800">활용 活用</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언의 어간에 여러 어미가 붙어 모양이 바뀌는 일</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.082</span><strong class="text-[13px] text-slate-800">어미 語尾</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이나 &#x27;이다&#x27;의 어간 뒤에 붙어 바뀌는 부분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.083</span><strong class="text-[13px] text-slate-800">선어말 先語末</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어말 어미 앞에 오는 어미의 자리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.084</span><strong class="text-[13px] text-slate-800">어말 語末</strong><span class="block text-[11px] text-slate-500 leading-relaxed">단어의 맨 끝에 오는 어미의 자리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.085</span><strong class="text-[13px] text-slate-800">종결 終結</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장을 끝맺음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.086</span><strong class="text-[13px] text-slate-800">연결 連結</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞뒤 말을 이어 줌</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.087</span><strong class="text-[13px] text-slate-800">전성 轉成</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 품사처럼 기능이 바뀌어 쓰임</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.088</span><strong class="text-[13px] text-slate-800">명사형 名詞形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이 명사처럼 쓰이도록 하는 어미의 모양</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.089</span><strong class="text-[13px] text-slate-800">관형사형 冠形詞形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이 관형사처럼 체언을 꾸미도록 하는 어미의 모양</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.090</span><strong class="text-[13px] text-slate-800">부사형 副詞形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">용언이 부사처럼 뒷말을 꾸미도록 하는 어미의 모양</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.091</span><strong class="text-[13px] text-slate-800">규칙 規則</strong><span class="block text-[11px] text-slate-500 leading-relaxed">활용할 때 모양 변화를 일반 규칙으로 설명할 수 있음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.092</span><strong class="text-[13px] text-slate-800">불규칙 不規則</strong><span class="block text-[11px] text-slate-500 leading-relaxed">활용할 때 어간이나 어미가 일반 규칙으로 설명되지 않게 바뀜</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.093</span><strong class="text-[13px] text-slate-800">기본형 基本形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">활용하는 말의 기본이 되는 형태, 어간에 &#x27;-다&#x27;를 붙인 꼴</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.094</span><strong class="text-[13px] text-slate-800">자동사 自動詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">목적어 없이 주어의 움직임만 나타내는 동사</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.095</span><strong class="text-[13px] text-slate-800">타동사 他動詞</strong><span class="block text-[11px] text-slate-500 leading-relaxed">움직임이 미치는 대상인 목적어가 필요한 동사</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.096</span><strong class="text-[13px] text-slate-800">대등적 對等的</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞뒤 절이 같은 자격으로 나란히 이어지는</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.097</span><strong class="text-[13px] text-slate-800">종속적 從屬的</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞 절이 뒤 절에 딸려 원인, 조건 등의 뜻으로 이어지는</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.098</span><strong class="text-[13px] text-slate-800">서술격 敍述格</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언이 서술어가 되게 하는 격</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.099</span><strong class="text-[13px] text-slate-800">주격 主格</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언이 주어가 되게 하는 격</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.100</span><strong class="text-[13px] text-slate-800">목적격 目的格</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언이 목적어가 되게 하는 격</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 06 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.101</span><strong class="text-[13px] text-slate-800">성분 成分</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장을 이루면서 일정한 문법적 기능을 하는 부분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.102</span><strong class="text-[13px] text-slate-800">주어 主語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장에서 동작이나 상태의 주체가 되는 성분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.103</span><strong class="text-[13px] text-slate-800">서술어 敍述語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어의 동작, 상태, 성질을 풀이하는 성분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.104</span><strong class="text-[13px] text-slate-800">목적어 目的語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서술어의 동작이 미치는 대상이 되는 성분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.105</span><strong class="text-[13px] text-slate-800">보어 補語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;되다, 아니다&#x27; 앞에서 뜻을 보충하는 성분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.106</span><strong class="text-[13px] text-slate-800">관형어 冠形語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언 앞에서 체언을 꾸며 주는 성분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.107</span><strong class="text-[13px] text-slate-800">부사어 副詞語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주로 서술어를 꾸미는 성분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.108</span><strong class="text-[13px] text-slate-800">독립어 獨立語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 성분과 직접 관계없이 독립적으로 쓰이는 성분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.109</span><strong class="text-[13px] text-slate-800">주성분 主成分</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장의 뼈대를 이루는 필수적인 성분</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.110</span><strong class="text-[13px] text-slate-800">부속 附屬</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주된 것에 딸려 붙음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.111</span><strong class="text-[13px] text-slate-800">필수적 必須的</strong><span class="block text-[11px] text-slate-500 leading-relaxed">꼭 있어야 하는</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.112</span><strong class="text-[13px] text-slate-800">단문 單文</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어와 서술어의 관계가 한 번만 나타나는 문장</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.113</span><strong class="text-[13px] text-slate-800">복문 複文</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어와 서술어의 관계가 두 번 이상 나타나는 문장</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.114</span><strong class="text-[13px] text-slate-800">내포 內包</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떤 문장이 다른 문장 안에 들어가 있음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.115</span><strong class="text-[13px] text-slate-800">접속 接續</strong><span class="block text-[11px] text-slate-500 leading-relaxed">두 문장이 연결 어미로 이어짐</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.116</span><strong class="text-[13px] text-slate-800">명사절 名詞節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장 안에서 명사처럼 쓰이는 절</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.117</span><strong class="text-[13px] text-slate-800">관형절 冠形節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장 안에서 관형어 구실을 하는 절</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.118</span><strong class="text-[13px] text-slate-800">부사절 副詞節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장 안에서 부사어 구실을 하는 절</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.119</span><strong class="text-[13px] text-slate-800">서술절 敍述節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장 안에서 서술어 구실을 하는 절</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.120</span><strong class="text-[13px] text-slate-800">인용절 引用節</strong><span class="block text-[11px] text-slate-500 leading-relaxed">남의 말이나 생각을 옮겨 온 절</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 07 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.121</span><strong class="text-[13px] text-slate-800">주체 主體</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문장의 주어가 가리키는 대상</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.122</span><strong class="text-[13px] text-slate-800">객체 客體</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서술어의 동작이 미치는 대상, 곧 목적어나 부사어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.123</span><strong class="text-[13px] text-slate-800">상대 相對</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말을 듣는 사람</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.124</span><strong class="text-[13px] text-slate-800">경어 敬語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">상대를 높이는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.125</span><strong class="text-[13px] text-slate-800">압존 壓尊</strong><span class="block text-[11px] text-slate-500 leading-relaxed">높여야 할 대상이라도 듣는 이가 더 높으면 높임을 줄임</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.126</span><strong class="text-[13px] text-slate-800">시제 時制</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떤 일이 일어난 때를 문법적으로 나타내는 것</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.127</span><strong class="text-[13px] text-slate-800">과거 過去</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사건시가 발화시보다 앞섬</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.128</span><strong class="text-[13px] text-slate-800">현재 現在</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사건시와 발화시가 같음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.129</span><strong class="text-[13px] text-slate-800">미래 未來</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사건시가 발화시보다 뒤</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.130</span><strong class="text-[13px] text-slate-800">발화시 發話時</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말하는 이가 말을 하는 시점</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.131</span><strong class="text-[13px] text-slate-800">사건시 事件時</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떤 동작이나 상태가 일어나는 시점</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.132</span><strong class="text-[13px] text-slate-800">동작상 動作相</strong><span class="block text-[11px] text-slate-500 leading-relaxed">동작이 진행되는지 끝났는지를 나타내는 문법 범주</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.133</span><strong class="text-[13px] text-slate-800">진행 進行</strong><span class="block text-[11px] text-slate-500 leading-relaxed">동작이 계속 이어지고 있음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.134</span><strong class="text-[13px] text-slate-800">완료 完了</strong><span class="block text-[11px] text-slate-500 leading-relaxed">동작이 끝났음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.135</span><strong class="text-[13px] text-slate-800">피동 被動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어가 남의 행동을 입음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.136</span><strong class="text-[13px] text-slate-800">사동 使動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어가 남에게 어떤 행동을 하게 함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.137</span><strong class="text-[13px] text-slate-800">능동 能動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">주어가 스스로 행동함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.138</span><strong class="text-[13px] text-slate-800">주동 主動</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사동문의 짝으로, 주어가 남을 시키지 않고 직접 행동함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.139</span><strong class="text-[13px] text-slate-800">부정 否定</strong><span class="block text-[11px] text-slate-500 leading-relaxed">그렇지 않다고 함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.140</span><strong class="text-[13px] text-slate-800">절대 絶對</strong><span class="block text-[11px] text-slate-500 leading-relaxed">절대 시제에서, 다른 사건이 아닌 발화시를 기준으로 시제를 정함</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 08 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.141</span><strong class="text-[13px] text-slate-800">평서 平敍</strong><span class="block text-[11px] text-slate-500 leading-relaxed">있는 사실을 평이하게 서술함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.142</span><strong class="text-[13px] text-slate-800">의문 疑問</strong><span class="block text-[11px] text-slate-500 leading-relaxed">의심하여 물음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.143</span><strong class="text-[13px] text-slate-800">명령 命令</strong><span class="block text-[11px] text-slate-500 leading-relaxed">듣는 이에게 어떤 행동을 하도록 요구함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.144</span><strong class="text-[13px] text-slate-800">청유 請誘</strong><span class="block text-[11px] text-slate-500 leading-relaxed">함께 행동하자고 권함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.145</span><strong class="text-[13px] text-slate-800">감탄 感歎</strong><span class="block text-[11px] text-slate-500 leading-relaxed">느낌을 나타냄</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.146</span><strong class="text-[13px] text-slate-800">담화 談話</strong><span class="block text-[11px] text-slate-500 leading-relaxed">둘 이상의 발화가 모여 이루는 말의 단위</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.147</span><strong class="text-[13px] text-slate-800">발화 發話</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말하는 이가 특정 상황에서 실제로 한 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.148</span><strong class="text-[13px] text-slate-800">지시 指示</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어떤 대상을 가리켜 보임</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.149</span><strong class="text-[13px] text-slate-800">대용 代用</strong><span class="block text-[11px] text-slate-500 leading-relaxed">앞에서 말한 내용을 다른 말로 대신 씀</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.150</span><strong class="text-[13px] text-slate-800">생략 省略</strong><span class="block text-[11px] text-slate-500 leading-relaxed">맥락으로 알 수 있는 말을 빼고 말함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.151</span><strong class="text-[13px] text-slate-800">맥락 脈絡</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말이나 글의 앞뒤 관계와 상황</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.152</span><strong class="text-[13px] text-slate-800">유의 類義</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뜻이 서로 비슷함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.153</span><strong class="text-[13px] text-slate-800">반의 反義</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뜻이 서로 반대됨</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.154</span><strong class="text-[13px] text-slate-800">상하 上下</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 단어의 뜻이 다른 단어의 뜻을 포함하거나 포함되는 관계</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.155</span><strong class="text-[13px] text-slate-800">상위어 上位語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 단어의 뜻을 포함하는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.156</span><strong class="text-[13px] text-slate-800">하위어 下位語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">다른 단어의 뜻에 포함되는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.157</span><strong class="text-[13px] text-slate-800">다의어 多義語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">뜻이 여러 개인데 서로 관련이 있는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.158</span><strong class="text-[13px] text-slate-800">동음어 同音語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">소리는 같지만 뜻이 서로 관련 없는 단어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.159</span><strong class="text-[13px] text-slate-800">중의성 重義性</strong><span class="block text-[11px] text-slate-500 leading-relaxed">하나의 표현이 두 가지 이상의 뜻으로 해석되는 성질</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.160</span><strong class="text-[13px] text-slate-800">함의 含意</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한 문장이 참이면 다른 문장도 반드시 참이 되는 관계</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 09 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.161</span><strong class="text-[13px] text-slate-800">중세 中世</strong><span class="block text-[11px] text-slate-500 leading-relaxed">국어사에서 고려 건국(10세기)부터 16세기 말까지의 시기</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.162</span><strong class="text-[13px] text-slate-800">훈민정음 訓民正音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">백성을 가르치는 바른 소리, 세종이 만든 우리 글자와 그 해설서</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.163</span><strong class="text-[13px] text-slate-800">제자 制字</strong><span class="block text-[11px] text-slate-500 leading-relaxed">글자를 만듦</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.164</span><strong class="text-[13px] text-slate-800">상형 象形</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사물의 모양을 본뜸</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.165</span><strong class="text-[13px] text-slate-800">가획 加畫</strong><span class="block text-[11px] text-slate-500 leading-relaxed">기본자에 획을 더함</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.166</span><strong class="text-[13px] text-slate-800">이체 異體</strong><span class="block text-[11px] text-slate-500 leading-relaxed">가획의 원리와 달리 모양을 다르게 만듦</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.167</span><strong class="text-[13px] text-slate-800">병서 竝書</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자음 글자를 나란히 씀</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.168</span><strong class="text-[13px] text-slate-800">연서 連書</strong><span class="block text-[11px] text-slate-500 leading-relaxed">자음 글자를 위아래로 이어 씀</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.169</span><strong class="text-[13px] text-slate-800">합용 合用</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서로 다른 글자를 합하여 씀</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.170</span><strong class="text-[13px] text-slate-800">방점 傍點</strong><span class="block text-[11px] text-slate-500 leading-relaxed">글자 왼쪽에 찍어 성조를 나타낸 점</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.171</span><strong class="text-[13px] text-slate-800">성조 聲調</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음절의 높낮이로 뜻을 구별하는 것</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.172</span><strong class="text-[13px] text-slate-800">연철 連綴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">받침을 다음 음절 첫소리로 옮겨 적는 표기</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.173</span><strong class="text-[13px] text-slate-800">분철 分綴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">체언과 조사, 어간과 어미를 구별하여 끊어 적는 표기</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.174</span><strong class="text-[13px] text-slate-800">중철 重綴</strong><span class="block text-[11px] text-slate-500 leading-relaxed">받침을 앞 음절에도 적고 뒤 음절 첫소리에도 거듭 적는 표기</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.175</span><strong class="text-[13px] text-slate-800">팔종성 八終聲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">받침에 여덟 글자만 쓰는 표기 원칙</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.176</span><strong class="text-[13px] text-slate-800">반치음 半齒音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">&#x27;ㅿ&#x27;으로 적던, &#x27;ㅅ&#x27;과 비슷하나 울림이 있는 소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.177</span><strong class="text-[13px] text-slate-800">순경음 脣輕音</strong><span class="block text-[11px] text-slate-500 leading-relaxed">입술을 가볍게 하여 내는 소리, ㅇ을 입술소리 아래 이어 씀</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.178</span><strong class="text-[13px] text-slate-800">초성 初聲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음절의 첫소리</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.179</span><strong class="text-[13px] text-slate-800">중성 中聲</strong><span class="block text-[11px] text-slate-500 leading-relaxed">음절의 가운데 소리, 곧 모음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.180</span><strong class="text-[13px] text-slate-800">언해 諺解</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한문을 한글로 풀어 옮김, 또는 그런 책</span></li>
-</ul></details>
-<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">Day 10 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.181</span><strong class="text-[13px] text-slate-800">규범 規範</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사회 구성원이 지키도록 정한 판단과 행동의 기준</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.182</span><strong class="text-[13px] text-slate-800">표준어 標準語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">교양 있는 사람들이 두루 쓰는 현대 서울말을 원칙으로 정한 규범으로서의 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.183</span><strong class="text-[13px] text-slate-800">어문 語文</strong><span class="block text-[11px] text-slate-500 leading-relaxed">말과 글</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.184</span><strong class="text-[13px] text-slate-800">표기 表記</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문자나 부호로 말을 적어 나타냄</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.185</span><strong class="text-[13px] text-slate-800">외래어 外來語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">외국에서 들어와 국어처럼 쓰이는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.186</span><strong class="text-[13px] text-slate-800">고유어 固有語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">본디부터 우리말에 있던 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.187</span><strong class="text-[13px] text-slate-800">한자어 漢字語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">한자를 바탕으로 만들어진 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.188</span><strong class="text-[13px] text-slate-800">신어 新語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">새로 생긴 말이나 새로 들어온 외래어</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.189</span><strong class="text-[13px] text-slate-800">은어 隱語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">특정 집단 안에서 자기들끼리만 알도록 쓰는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.190</span><strong class="text-[13px] text-slate-800">유행어 流行語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">어느 한 시기에 널리 쓰이다가, 유행이 지나면 잘 쓰이지 않거나 사라지는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.191</span><strong class="text-[13px] text-slate-800">전문어 專門語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">특정 분야에서 전문적으로 쓰는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.192</span><strong class="text-[13px] text-slate-800">금기어 禁忌語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">불쾌감이나 두려움 때문에 입에 올리기를 꺼리는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.193</span><strong class="text-[13px] text-slate-800">완곡어 婉曲語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">듣기 거북한 말을 부드럽게 돌려 이르는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.194</span><strong class="text-[13px] text-slate-800">방언 方言</strong><span class="block text-[11px] text-slate-500 leading-relaxed">지역이나 사회 집단에 따라 다르게 쓰는 말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.195</span><strong class="text-[13px] text-slate-800">매체 媒體</strong><span class="block text-[11px] text-slate-500 leading-relaxed">정보를 전달하는 수단</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.196</span><strong class="text-[13px] text-slate-800">복합양식 複合樣式</strong><span class="block text-[11px] text-slate-500 leading-relaxed">문자, 소리, 이미지, 영상 등 여러 표현 양식이 함께 쓰인 것</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.197</span><strong class="text-[13px] text-slate-800">상호작용 相互作用</strong><span class="block text-[11px] text-slate-500 leading-relaxed">서로 영향을 주고받음</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.198</span><strong class="text-[13px] text-slate-800">사전 辭典</strong><span class="block text-[11px] text-slate-500 leading-relaxed">낱말을 모아 일정한 차례로 늘어놓고 뜻, 발음, 용법 등을 풀이한 책</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.199</span><strong class="text-[13px] text-slate-800">표제어 標題語</strong><span class="block text-[11px] text-slate-500 leading-relaxed">사전에서 풀이의 대상이 되는 낱말</span></li>
-<li class="py-1.5 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.200</span><strong class="text-[13px] text-slate-800">용례 用例</strong><span class="block text-[11px] text-slate-500 leading-relaxed">낱말이 실제로 쓰이는 보기</span></li>
+<h2 class="text-lg font-black text-slate-900 mb-1">맞춤법 20 전체 목록</h2>
+<p class="text-[12px] font-medium text-slate-500 leading-relaxed mb-4">아래 목록은 학습 카드와 같은 데이터입니다. 헷갈리는 표기 20쌍을 원리와 함께 확인하세요. 더 깊은 해설은 <a href="../../articles/index.html" class="font-bold underline" style="color:#0d9488">지식 칼럼</a>에서 읽을 수 있습니다.</p>
+<details class="bg-white rounded-2xl border border-slate-100 mb-2 overflow-hidden"><summary class="cursor-pointer px-4 py-3 text-[13px] font-black text-slate-800">맞춤법 Day 01 <span class="text-[11px] font-bold text-slate-400">(20개)</span></summary><ul class="px-4 pb-3">
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.001</span><strong class="text-[13px] text-slate-800">어미의 쓰임</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">오늘은 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">왠지</strong> 기분이 좋다.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;왠지&#x27;는 &#x27;왜인지&#x27;의 준말로 &#x27;이유를 모르게&#x27;라는 뜻입니다. 반면 &#x27;웬&#x27;은 &#x27;어떠한&#x27;이라는 뜻의 관형사이므로 &#x27;웬지&#x27;라는 단어는 애초에 존재하지 않습니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.002</span><strong class="text-[13px] text-slate-800">된소리 표기</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">내가 먼저 청소를 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">할게</strong>.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;-ㄹ게&#x27;는 발음이 된소리[할께]로 나더라도, 의문을 나타내는 종결어미가 아니기 때문에 한글 맞춤법 규정에 따라 예사소리인 &#x27;-ㄹ게&#x27;로 적습니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.003</span><strong class="text-[13px] text-slate-800">어간과 어미</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">내일은 비가 오면 안 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">돼</strong>.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;돼&#x27;는 &#x27;되어&#x27;의 준말입니다. 헷갈릴 때는 &#x27;하/해&#x27;를 넣어보세요. &#x27;안 하(되)&#x27;는 어색하고 &#x27;안 해(돼)&#x27;가 자연스러우므로 &#x27;돼&#x27;가 맞습니다. 단독으로 &#x27;되&#x27;로 끝나는 문장은 없습니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.004</span><strong class="text-[13px] text-slate-800">어휘의 유래</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">정말 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">어이없는</strong> 일이 다 있네.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;어이&#x27;는 &#x27;어처구니&#x27;와 같은 뜻으로 쓰여 기가 막힌 상황에 사용합니다. &#x27;어의(御醫)&#x27;는 조선시대 임금을 치료하던 의사를 뜻하므로 문맥상 맞지 않습니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.005</span><strong class="text-[13px] text-slate-800">동사의 활용</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">병이 씻은 듯이 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">나았다</strong>.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">병이나 상처가 고쳐지다는 뜻의 동사는 &#x27;낫다&#x27;이며, 과거형은 &#x27;나았다&#x27;입니다. &#x27;낳다&#x27;는 아이나 알을 몸 밖으로 내놓는다는 뜻입니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.006</span><strong class="text-[13px] text-slate-800">합성어 표기</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">정말 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">오랜만에</strong> 뵙습니다.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;오랜만&#x27;은 &#x27;오래간만&#x27;의 준말이므로 원형을 살려 &#x27;오랜만&#x27;으로 적는 것이 올바릅니다. &#x27;오랫동안&#x27;과 자주 헷갈리는 표기입니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.007</span><strong class="text-[13px] text-slate-800">한자어 표기</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">각자의 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">역할</strong>에 충실합시다.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;부릴 역(役)&#x27;에 &#x27;나눌 할(割)&#x27;을 씁니다. &#x27;역활&#x27;은 &#x27;역할&#x27;을 잘못 발음한 것으로, 국어사전에 아예 없는 단어입니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.008</span><strong class="text-[13px] text-slate-800">소리대로 적기</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">오늘이 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">며칠</strong>이지?</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">어원이 분명하지 않은 것은 소리 나는 대로 적는다는 맞춤법 규정에 따라 항상 &#x27;며칠&#x27;로 적습니다. &#x27;몇 일&#x27;이라는 표기는 아예 쓰지 않습니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.009</span><strong class="text-[13px] text-slate-800">구개음화 표기</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">그는 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">굳이</strong> 혼자 가겠다고 우겼다.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;굳이&#x27;는 발음할 때 구개음화 현상으로 인해 [구지]로 소리 나지만, 표기할 때는 뜻을 명확히 하기 위해 원형을 밝혀 &#x27;굳이&#x27;로 적습니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.010</span><strong class="text-[13px] text-slate-800">어간과 어미</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">지갑을 잃어버렸는데 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">어떡해</strong>?</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;어떡해&#x27;는 &#x27;어떻게 해&#x27;의 준말이므로 문장의 끝(서술어 자리)에 올 수 있습니다. &#x27;어떻게&#x27;는 부사이므로 반드시 뒤에 다른 서술어가 와야 합니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.011</span><strong class="text-[13px] text-slate-800">한자어 표기</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">이 옷은 디자인이 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">무난하다</strong>.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;무난(無難)하다&#x27;는 없을 무(無)에 어려울 난(難)을 써서 &#x27;어려움이나 결점이 없다&#x27;는 뜻입니다. &#x27;문안(問安)하다&#x27;는 웃어른께 안부를 여쭙는다는 뜻입니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.012</span><strong class="text-[13px] text-slate-800">어간과 어미</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">내일 오후에 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">봬요</strong>.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;봬요&#x27;는 &#x27;보아요&#x27;의 높임말인 &#x27;뵈어요&#x27;의 준말입니다. 어간 &#x27;뵈-&#x27; 뒤에 바로 보조사 &#x27;요&#x27;가 붙을 수 없으므로 &#x27;봬요(뵈어요)&#x27;가 맞습니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.013</span><strong class="text-[13px] text-slate-800">기본형의 활용</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">소풍 가기 전날이라 가슴이 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">설렘</strong>.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">감정이 가라앉지 않는다는 뜻의 기본형 동사는 &#x27;설레다&#x27;입니다. 명사형으로 만들 때는 어간 &#x27;설레-&#x27;에 &#x27;-ㅁ&#x27;이 붙어 &#x27;설렘&#x27;이 됩니다. &#x27;설레이다&#x27; 자체가 잘못된 표현입니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.014</span><strong class="text-[13px] text-slate-800">기본형의 활용</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">우리의 작은 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">바람</strong>이 이루어지길.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;어떤 일이 이루어지기를 기다리다&#x27;는 뜻의 기본형은 &#x27;바라다&#x27;입니다. 따라서 명사형은 &#x27;바라-&#x27;에 &#x27;-ㅁ&#x27;이 붙은 &#x27;바람&#x27;이 맞습니다. &#x27;바램&#x27;은 색이 변하다는 뜻의 &#x27;바래다&#x27;의 명사형입니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.015</span><strong class="text-[13px] text-slate-800">동음이의어</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">부장님께 기안 서류 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">결재</strong>를 올렸다.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;결재(決裁)&#x27;는 안건을 허가하거나 승인한다는 뜻으로 서류에 씁니다. &#x27;결제(決濟)&#x27;는 대금을 주고받아 거래를 끝낸다는 뜻으로 돈이나 카드에 씁니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.016</span><strong class="text-[13px] text-slate-800">명사 표기</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">올해의 설립 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">연도</strong>를 확인해라.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">숫자 뒤에는 의존명사 &#x27;년도(2024년도)&#x27;를 쓰고, &#x27;설립&#x27;, &#x27;회계&#x27; 같은 한자어 명사 뒤에는 자립명사 &#x27;연도(설립 연도)&#x27;를 씁니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.017</span><strong class="text-[13px] text-slate-800">조사의 쓰임</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">학생<strong style="color:#0d9488;border-bottom:2px solid #99f6e4">으로서</strong> 본분을 다해야 한다.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">지위나 신분, 자격을 나타낼 때는 &#x27;-로서&#x27;를 쓰고, 물건의 재료나 수단, 도구를 나타낼 때는 &#x27;-으로써&#x27;를 씁니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.018</span><strong class="text-[13px] text-slate-800">관형사형 어미</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">빈칸에 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">알맞은</strong> 말을 고르시오.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;알맞다&#x27;는 동사가 아닌 형용사입니다. 형용사의 관형사형 어미는 &#x27;-은(ㄴ)&#x27;이므로 &#x27;알맞은&#x27;이 맞습니다. 동사(예: 먹다-&gt;먹는)일 때만 &#x27;-는&#x27;을 씁니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.019</span><strong class="text-[13px] text-slate-800">동사의 활용</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">집에 오는 길에 마트에 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">들러</strong>.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">지나가는 길에 잠깐 머무르다의 기본형은 &#x27;들르다&#x27;입니다. 모음 어미 &#x27;-어&#x27;를 만나면 &#x27;ㅡ&#x27;가 탈락하여 &#x27;들러&#x27;가 됩니다. &#x27;들리다&#x27;는 소리를 듣는다는 뜻입니다.</span></li>
+<li class="py-2 border-b border-slate-50 last:border-0"><span class="text-[11px] font-black mr-1.5" style="color:#0d9488">No.020</span><strong class="text-[13px] text-slate-800">어미의 축약</strong><span class="block text-[12px] text-slate-600 leading-relaxed mt-0.5">내가 <strong style="color:#0d9488;border-bottom:2px solid #99f6e4">단언컨대</strong> 그 일은 성공할 것이다.</span><span class="block text-[11px] text-slate-400 leading-relaxed mt-0.5">&#x27;-하건대&#x27;가 줄어들 때 앞 음절 받침이 울림소리(ㄴ,ㄹ,ㅁ,ㅇ)이면 &#x27;ㅎ&#x27;이 남아 뒤의 &#x27;ㄱ&#x27;과 결합해 &#x27;ㅋ&#x27;이 되어 &#x27;-컨대&#x27;가 됩니다. 연결어미 &#x27;-데&#x27;가 아니라 &#x27;-대&#x27;입니다.</span></li>
 </ul></details>
 </section>
-    <!-- STATIC_LIST_END -->
+    </div>
   </div>
 </main>
 
@@ -348,15 +394,16 @@
         <div class="flip-card cursor-pointer" id="flashcard" role="button" tabindex="0" onclick="if(!app.isSwiping) this.classList.toggle('flipped')">
           <div class="flip-card-inner">
             <div class="flip-card-front text-center">
-              <div class="accent-soft accent text-[10px] font-black px-3 py-1 rounded-lg uppercase tracking-widest mb-6 inline-block" id="lCategory"></div>
+              <div class="accent-soft accent text-[10px] font-black px-3 py-1 rounded-lg uppercase tracking-widest mb-5 inline-block" id="lCategory"></div>
               <h3 id="lQuestion" class="text-4xl font-black text-slate-900 leading-tight mb-3 break-keep"></h3>
+              <div id="lChoices" class="hidden flex-wrap items-center justify-center gap-2 my-3"></div>
               <p id="lHanja" class="text-lg font-bold text-slate-400 mb-2"></p>
               <p id="lPron" class="text-sm font-bold text-slate-400 mb-2"></p>
               <p class="text-slate-300 text-[10px] font-black uppercase tracking-[0.3em] absolute bottom-8 w-full left-0 text-center">터치하여 뜻·해설 보기</p>
             </div>
             <div class="flip-card-back custom-scroll space-y-3">
               <div class="text-center shrink-0">
-                <span class="text-[11px] font-black text-slate-400 block mb-1">뜻</span>
+                <span id="lBackLabel" class="text-[11px] font-black text-slate-400 block mb-1">뜻</span>
                 <span class="accent-bg text-white px-6 py-3 rounded-[1.6rem] text-xl font-black inline-block shadow-lg leading-snug" id="lAnswer"></span>
               </div>
               <div id="lSections" class="space-y-2"></div>
@@ -371,10 +418,10 @@
       </div>
     </div>
 
-    <div id="quizUI" class="hidden flex-1 flex flex-col items-center justify-start w-full max-w-md mx-auto overflow-y-auto pb-10">
+    <div id="quizUI" class="hidden flex-1 flex-col items-center justify-start w-full max-w-md mx-auto overflow-y-auto pb-10">
       <div class="w-full bg-white rounded-[2.5rem] shadow-xl p-7 mb-5 mt-3 border border-slate-100 text-center relative overflow-hidden shrink-0">
         <div class="absolute top-0 left-0 w-full h-1 bg-slate-50"><div id="qBar" class="h-full accent-bg transition-all duration-300"></div></div>
-        <p class="text-slate-400 font-black text-[11px] uppercase tracking-widest mt-2 mb-3">뜻에 맞는 항목을 고르세요</p>
+        <p id="qPromptLabel" class="text-slate-400 font-black text-[11px] uppercase tracking-widest mt-2 mb-3">뜻에 맞는 항목을 고르세요</p>
         <h3 id="qSentence" class="text-2xl font-black text-slate-800 leading-relaxed break-keep"></h3>
         <button onclick="document.getElementById('qHint').classList.remove('hidden'); this.classList.add('hidden');" class="mx-auto flex items-center gap-1.5 text-[12px] font-black accent accent-soft px-6 py-3 rounded-full mt-4"><i data-lucide="lightbulb" class="w-4 h-4"></i> 힌트 보기</button>
         <div id="qHint" class="hidden mt-4 text-left border-t border-slate-100 pt-4"><p id="qHintPrinciple" class="text-[14px] font-bold text-slate-700 accent-soft p-4 rounded-2xl leading-relaxed"></p></div>
@@ -404,54 +451,123 @@
 </div>
 
 <script>
-const DAY_COUNT = 10;
+const TERM_DAY_COUNT = 10;
 const STORE_KEY = "krgrammar_history";
 const app = {
-  db: [], history: {}, sessionWords: [], sessionIdx: 0, score: 0, wrongs: [], isAns: false,
-  mode: 'study', tx: 0, ty: 0, isSwiping: false, currentKey: '', currentDay: '',
+  termDays: [], spellItems: [], tab: 'grammar',
+  history: {}, sessionItems: [], sessionIdx: 0, score: 0, wrongs: [], isAns: false, quizStarted: false,
+  mode: 'dash', tx: 0, ty: 0, isSwiping: false, currentKey: '', currentLabel: '', optionCache: {},
+
   async init() {
     this.loadHistory();
-    document.getElementById('wordCountLabel').textContent = '데이터 불러오는 중...';
+    const tabParam = new URLSearchParams(location.search).get('tab');
+    const hash = location.hash.replace('#', '');
+    if (tabParam === 'spelling' || hash === 'spelling') this.tab = 'spelling';
+    this.applyTabUI();
+    const [terms, spelling] = await Promise.all([this.loadTerms(), this.loadSpelling()]);
+    this.termDays = terms;
+    this.spellItems = spelling;
+    const termTotal = terms.reduce((a, d) => a + d.items.length, 0);
+    document.getElementById('wordCountLabel').textContent = '총 ' + (termTotal + spelling.length) + '개 항목 · 문법 ' + terms.length + '일 + 맞춤법 ' + spelling.length + '개';
+    document.getElementById('tab-grammar').textContent = '국어 문법 용어 ' + termTotal;
+    document.getElementById('tab-spelling').textContent = '맞춤법 ' + spelling.length;
+    this.renderGrid();
+  },
+
+  async loadTerms() {
     const list = [];
-    for (let i = 1; i <= DAY_COUNT; i++) {
+    for (let i = 1; i <= TERM_DAY_COUNT; i++) {
       const name = './data/day' + String(i).padStart(2, '0') + '.json';
       try {
         const r = await fetch(name);
-        if (r.ok) list.push(await r.json());
+        if (r.ok) {
+          const d = await r.json();
+          list.push({ label: d.label, kind: 'term', items: d.items });
+        }
       } catch (e) { console.warn(name, e); }
     }
-    this.db = list;
-    document.getElementById('wordCountLabel').textContent = '총 ' + list.reduce((a,d)=>a+d.items.length,0) + '개 항목 · ' + list.length + '일 구성';
+    return list;
+  },
+
+  async loadSpelling() {
+    try {
+      const r = await fetch('./data/spelling_01.json');
+      if (!r.ok) throw new Error('no spelling data');
+      const arr = await r.json();
+      return arr.map((x, i) => ({
+        kind: 'spelling', no: x.id || (i + 1), category: x.category || '맞춤법',
+        sentence: x.sentence, options: x.options || [], answer: x.answer,
+        principle: x.principle || '', example: x.example || ''
+      }));
+    } catch (e) { console.warn('spelling', e); return []; }
+  },
+
+  loadHistory() {
+    try { const h = localStorage.getItem(STORE_KEY); if (h) this.history = JSON.parse(h) || {}; } catch (e) { this.history = {}; }
+    // 예전 'Day 01' 키를 통합 모듈의 'term-Day01' 키로 이어받는다
+    for (let i = 1; i <= TERM_DAY_COUNT; i++) {
+      const oldKey = 'Day' + String(i).padStart(2, '0');
+      const newKey = 'term-Day' + String(i).padStart(2, '0');
+      if (this.history[oldKey] && !this.history[newKey]) this.history[newKey] = this.history[oldKey];
+    }
+  },
+
+  keyOf(day) { return day.key || ((day.kind === 'spelling' ? 'spell' : 'term') + '-' + day.label.replace(/\s/g, '')); },
+
+  days() {
+    if (this.tab === 'spelling') {
+      return this.spellItems.length ? [{ label: '맞춤법 Day 01', kind: 'spelling', key: 'spell-Day01', items: this.spellItems }] : [];
+    }
+    return this.termDays;
+  },
+
+  applyTabUI() {
+    const g = document.getElementById('tab-grammar'), s = document.getElementById('tab-spelling');
+    g.classList.toggle('is-active', this.tab === 'grammar');
+    s.classList.toggle('is-active', this.tab === 'spelling');
+    document.getElementById('staticGrammar').classList.toggle('hidden', this.tab !== 'grammar');
+    document.getElementById('staticSpelling').classList.toggle('hidden', this.tab !== 'spelling');
+  },
+
+  switchTab(t) {
+    if (t === this.tab) return;
+    this.tab = t;
+    this.applyTabUI();
+    try { history.replaceState(null, '', t === 'spelling' ? '?tab=spelling' : location.pathname); } catch (e) {}
     this.renderGrid();
   },
-  loadHistory() { const h = localStorage.getItem(STORE_KEY); if (h) this.history = JSON.parse(h); },
-  keyOf(d) { return d.label.replace(/\s/g, ''); },
+
   renderGrid() {
-    const grid = document.getElementById('daysGrid'); grid.innerHTML = '';
+    const grid = document.getElementById('daysGrid');
+    grid.innerHTML = '';
+    const days = this.days();
     let done = 0;
     const frag = document.createDocumentFragment();
-    this.db.forEach((day, i) => {
+    days.forEach((day, i) => {
       const key = this.keyOf(day);
       const score = this.history[key];
       if (score) done++;
       const card = document.createElement('div');
       card.className = 'bg-white p-5 rounded-[2rem] border border-slate-100 shadow-sm active:scale-95 transition-all text-center cursor-pointer relative overflow-hidden';
-      card.onclick = () => this.startSession(day, key);
+      card.onclick = () => this.startSession(day);
+      const badge = day.kind === 'spelling' ? '맞' : String(i + 1);
       card.innerHTML = (score ? '<div class="absolute top-3 right-3 bg-emerald-500 text-white p-1 rounded-full"><i data-lucide="check" class="w-3 h-3"></i></div>' : '') +
-        '<div class="w-10 h-10 mx-auto accent-soft rounded-xl flex items-center justify-center accent font-black text-xs mb-2">' + day.label.replace('Day ', '') + '</div>' +
+        '<div class="w-10 h-10 mx-auto accent-soft rounded-xl flex items-center justify-center accent font-black text-xs mb-2">' + badge + '</div>' +
         '<h3 class="font-black text-slate-800 text-base">' + day.label + '</h3>' +
         '<p class="text-[10px] font-black accent mt-1 uppercase">' + (score || day.items.length + '개') + '</p>';
       frag.appendChild(card);
     });
     grid.appendChild(frag);
-    document.getElementById('totalProgressText').textContent = (this.db.length ? Math.round(done / this.db.length * 100) : 0) + '% 완료';
+    document.getElementById('totalProgressText').textContent = (days.length ? Math.round(done / days.length * 100) : 0) + '% 완료';
     this.ri();
   },
+
   ts(e) { this.tx = e.changedTouches[0].screenX; this.ty = e.changedTouches[0].screenY; this.isSwiping = false; },
   te(e) {
     const dx = e.changedTouches[0].screenX - this.tx, dy = e.changedTouches[0].screenY - this.ty;
     if (Math.abs(dx) > 60 && Math.abs(dy) < 100 && this.mode === 'study') { this.isSwiping = true; if (dx > 0) this.navCard(-1); else this.navCard(1); }
   },
+
   navCard(dir) {
     const wrap = document.getElementById('cardWrapper');
     if (dir === -1 && this.sessionIdx === 0) return;
@@ -459,18 +575,42 @@ const app = {
     wrap.classList.remove('slide-in'); wrap.classList.add(out);
     setTimeout(() => {
       if (dir === -1) { this.sessionIdx--; this.renderStudy(); }
-      else if (this.sessionIdx < this.sessionWords.length - 1) { this.sessionIdx++; this.renderStudy(); }
+      else if (this.sessionIdx < this.sessionItems.length - 1) { this.sessionIdx++; this.renderStudy(); }
       else { wrap.classList.remove(out); this.switchMode('quiz'); return; }
       wrap.classList.remove(out); void wrap.offsetWidth; wrap.classList.add('slide-in');
     }, 300);
   },
-  startSession(day, key) {
-    this.sessionWords = day.items; this.sessionIdx = 0; this.mode = 'study'; this.currentKey = key; this.currentDay = day.label;
-    document.getElementById('sessionLayer').classList.remove('hidden');
+
+  startSession(day) {
+    this.sessionItems = day.items;
+    this.sessionIdx = 0; this.score = 0; this.wrongs = []; this.isAns = false;
+    this.quizStarted = false; this.optionCache = {}; this.mode = 'study';
+    this.currentKey = this.keyOf(day); this.currentLabel = day.label;
+    const layer = document.getElementById('sessionLayer');
+    layer.classList.remove('hidden'); layer.classList.add('flex');
     document.getElementById('sessionDayLabel').textContent = day.label;
     document.getElementById('sessionTotal').textContent = day.items.length;
+    this.setModeButtons('study');
+    this.showOnly('studyUI');
     this.renderStudy();
   },
+
+  setModeButtons(m) {
+    const on = 'px-5 py-1.5 text-[11px] font-black rounded-md bg-white shadow-sm accent transition-all';
+    const off = 'px-5 py-1.5 text-[11px] font-black rounded-md text-slate-400 transition-all';
+    document.getElementById('mode-study').className = m === 'study' ? on : off;
+    document.getElementById('mode-quiz').className = m === 'quiz' ? on : off;
+  },
+
+  showOnly(id) {
+    ['studyUI', 'quizUI', 'resultUI'].forEach(x => {
+      const el = document.getElementById(x);
+      el.classList.add('hidden'); el.classList.remove('flex');
+    });
+    const el = document.getElementById(id);
+    el.classList.remove('hidden'); el.classList.add('flex');
+  },
+
   resetFlip() {
     const c = document.getElementById('flashcard');
     const i = c.querySelector('.flip-card-inner');
@@ -478,103 +618,215 @@ const app = {
     c.classList.remove('flipped');
     if (i) { void i.offsetHeight; i.style.transition = ''; }
   },
+
+  esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); },
+
+  blanked(sentence, inner) {
+    const s = String(sentence || '');
+    const span = new RegExp("<span class=['\"]grammar-blank['\"]>\\s*\\[\\s*\\?\\s*\\]\\s*<\\/span>");
+    if (span.test(s)) return s.replace(span, inner);
+    return s.replace(/\[\s*\?\s*\]/, inner);
+  },
+
   renderStudy() {
+    const w = this.sessionItems[this.sessionIdx];
+    if (!w) return;
     this.resetFlip();
-    const w = this.sessionWords[this.sessionIdx];
+    const isSpell = w.kind === 'spelling';
     document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
-    document.getElementById('lCategory').textContent = 'No.' + String(w.no).padStart(3, '0');
-    document.getElementById('lQuestion').textContent = w.front;
-    document.getElementById('lHanja').textContent = w.hanja || '';
-    document.getElementById('lPron').textContent = w.pron || '';
-    document.getElementById('lAnswer').textContent = w.answer;
-    const box = document.getElementById('lSections'); box.innerHTML = '';
-    (w.sections || []).forEach(s => {
-      const d = document.createElement('div');
-      d.className = 'bg-slate-50 p-4 rounded-2xl border border-slate-100';
-      d.innerHTML = '<p class="text-[10px] font-black text-slate-400 uppercase mb-1">' + s.k + '</p><p class="text-[13px] font-bold text-slate-700 leading-relaxed break-keep whitespace-pre-line">' + s.v + '</p>';
-      box.appendChild(d);
-    });
-    const tb = document.getElementById('lTalk'); tb.innerHTML = '';
-    (w.talk || []).forEach(t => {
-      const b = document.createElement('div');
-      b.className = 'max-w-[85%] px-4 py-2.5 text-[12.5px] font-medium leading-relaxed break-keep ' + (t.side === 'r' ? 'bubble-r ml-auto' : 'bubble-l');
-      b.textContent = t.t; tb.appendChild(b);
-    });
-    document.getElementById('nextBtn').textContent = this.sessionIdx === this.sessionWords.length - 1 ? '테스트 시작' : '다음';
+    document.getElementById('lCategory').textContent = 'No.' + String(w.no).padStart(3, '0') + (w.category ? ' · ' + w.category : '');
+
+    const choices = document.getElementById('lChoices');
+    const hanja = document.getElementById('lHanja');
+    const pron = document.getElementById('lPron');
+
+    if (isSpell) {
+      document.getElementById('lQuestion').innerHTML = this.blanked(w.sentence, '<span class="grammar-blank">?</span>');
+      choices.innerHTML = (w.options || []).map(o => '<span class="px-4 py-2 rounded-xl border border-slate-200 bg-slate-50 text-slate-500 font-black text-lg">' + this.esc(o) + '</span>').join('');
+      choices.classList.remove('hidden'); choices.classList.add('flex');
+      hanja.textContent = ''; hanja.classList.add('hidden');
+      pron.textContent = ''; pron.classList.add('hidden');
+      document.getElementById('lBackLabel').textContent = '정답';
+      document.getElementById('lAnswer').textContent = w.answer;
+      this.renderSections([
+        { k: '맞춤법의 뿌리 (원리)', v: w.principle },
+        { k: '올바른 예문', v: w.example }
+      ]);
+      document.getElementById('lTalk').innerHTML = '';
+    } else {
+      document.getElementById('lQuestion').textContent = w.front;
+      choices.innerHTML = ''; choices.classList.add('hidden'); choices.classList.remove('flex');
+      hanja.textContent = w.hanja || ''; hanja.classList.toggle('hidden', !w.hanja);
+      pron.textContent = w.pron || ''; pron.classList.toggle('hidden', !w.pron);
+      document.getElementById('lBackLabel').textContent = '뜻';
+      document.getElementById('lAnswer').textContent = w.answer;
+      this.renderSections(w.sections || []);
+      this.renderTalk(w.talk || []);
+    }
+    document.getElementById('nextBtn').textContent = this.sessionIdx === this.sessionItems.length - 1 ? '테스트 시작' : '다음';
     this.ri();
   },
+
+  renderSections(sections) {
+    const box = document.getElementById('lSections');
+    box.innerHTML = '';
+    sections.forEach(s => {
+      const d = document.createElement('div');
+      d.className = 'bg-slate-50 p-4 rounded-2xl border border-slate-100';
+      d.innerHTML = '<p class="text-[10px] font-black text-slate-400 uppercase mb-1">' + this.esc(s.k) + '</p><p class="text-[13px] font-bold text-slate-700 leading-relaxed break-keep whitespace-pre-line">' + this.esc(s.v) + '</p>';
+      box.appendChild(d);
+    });
+  },
+
+  renderTalk(talk) {
+    const tb = document.getElementById('lTalk');
+    tb.innerHTML = '';
+    talk.forEach(t => {
+      const b = document.createElement('div');
+      b.className = 'max-w-[85%] px-4 py-2.5 text-[12.5px] font-medium leading-relaxed break-keep ' + (t.side === 'r' ? 'bubble-r ml-auto' : 'bubble-l');
+      b.textContent = t.t;
+      tb.appendChild(b);
+    });
+  },
+
+  // 같은 모드의 버튼을 다시 눌러도 아무 일도 하지 않는다 (문제·보기 재생성/재셔플 방지)
   switchMode(m) {
+    if (m === 'result') { this.mode = 'result'; this.showOnly('resultUI'); this.renderResult(); return; }
+    if (m === this.mode) return;
     this.mode = m;
-    ['studyUI', 'quizUI', 'resultUI'].forEach(id => document.getElementById(id).classList.add('hidden'));
-    if (m === 'result') { document.getElementById('resultUI').classList.remove('hidden'); document.getElementById('resultUI').classList.add('flex'); return; }
-    document.getElementById(m + 'UI').classList.remove('hidden');
-    document.getElementById(m + 'UI').classList.add('flex');
-    if (m === 'quiz') { this.sessionIdx = 0; this.score = 0; this.wrongs = []; this.loadQuiz(); }
-    else { this.sessionIdx = 0; this.renderStudy(); }
+    this.setModeButtons(m);
+    this.showOnly(m === 'quiz' ? 'quizUI' : 'studyUI');
+    if (m === 'quiz') {
+      if (!this.quizStarted || this.sessionIdx >= this.sessionItems.length) {
+        this.quizStarted = true;
+        this.sessionIdx = 0; this.score = 0; this.wrongs = []; this.optionCache = {};
+      }
+      this.loadQuiz();
+    } else if (m === 'study') {
+      if (this.sessionIdx >= this.sessionItems.length) this.sessionIdx = 0;
+      this.renderStudy();
+    }
   },
-  pool() {
-    const others = [];
-    this.db.forEach(d => d.items.forEach(it => { if (!this.sessionWords.some(s => s.answer === it.answer)) others.push(it); }));
-    return others;
+
+  shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
   },
+
+  // 한 세션 안에서는 같은 문항의 보기 순서를 고정한다
+  optionsFor(w) {
+    const key = this.sessionIdx;
+    if (this.optionCache[key]) return this.optionCache[key];
+    let opts;
+    if (w.kind === 'spelling') {
+      opts = (w.options || []).slice();
+    } else {
+      opts = [w.answer];
+      const others = [];
+      this.termDays.forEach(d => d.items.forEach(it => { if (it.answer !== w.answer) others.push(it.answer); }));
+      let guard = 0;
+      while (opts.length < 4 && others.length && guard < 200) {
+        guard++;
+        const pick = others[Math.floor(Math.random() * others.length)];
+        if (!opts.includes(pick)) opts.push(pick);
+      }
+    }
+    const out = this.shuffle(opts);
+    this.optionCache[key] = out;
+    return out;
+  },
+
   loadQuiz() {
-    if (this.sessionIdx >= this.sessionWords.length) return this.showResult();
+    if (this.sessionIdx >= this.sessionItems.length) return this.showResult();
     this.isAns = false;
-    const w = this.sessionWords[this.sessionIdx];
+    const w = this.sessionItems[this.sessionIdx];
+    const isSpell = w.kind === 'spelling';
     document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
-    document.getElementById('qBar').style.width = (this.sessionIdx / this.sessionWords.length * 100) + '%';
-    document.getElementById('qHint').classList.add('hidden');
+    document.getElementById('qBar').style.width = (this.sessionIdx / this.sessionItems.length * 100) + '%';
+    document.getElementById('qPromptLabel').textContent = isSpell ? '빈칸에 알맞은 표기를 고르세요' : '뜻에 맞는 항목을 고르세요';
+    if (isSpell) {
+      document.getElementById('qSentence').innerHTML = this.blanked(w.sentence, '<span class="grammar-blank">?</span>');
+    } else {
+      document.getElementById('qSentence').textContent = '“' + w.front + '” 의 뜻으로 알맞은 것은?';
+    }
     const hintBtn = document.getElementById('qHint').previousElementSibling;
     if (hintBtn && hintBtn.tagName === 'BUTTON') hintBtn.classList.remove('hidden');
-    const firstSec = (w.sections || [])[0];
+    document.getElementById('qHint').classList.add('hidden');
+    const firstSec = isSpell ? { v: w.principle } : (w.sections || [])[0];
     document.getElementById('qHintPrinciple').textContent = firstSec ? firstSec.v : w.answer;
-    const cont = document.getElementById('qOptions'); cont.innerHTML = '';
-    const opts = [w.answer];
-    const others = this.db.flatMap(d => d.items).filter(it => it.answer !== w.answer);
-    while (opts.length < 4 && others.length) {
-      const pick = others[Math.floor(Math.random() * others.length)];
-      if (!opts.includes(pick.answer)) opts.push(pick.answer);
-    }
-    opts.sort(() => Math.random() - 0.5);
-    const prompt = '“' + w.front + '” 의 뜻으로 알맞은 것은?';
-    document.getElementById('qSentence').textContent = prompt;
+
+    const cont = document.getElementById('qOptions');
+    cont.innerHTML = '';
+    const opts = this.optionsFor(w);
     opts.forEach(opt => {
+      const correct = opt === w.answer;
       const b = document.createElement('button');
-      b.className = 'w-full text-left p-4 rounded-2xl border-2 border-slate-200 bg-white font-bold text-slate-700 text-[15px] transition-all leading-snug';
+      b.type = 'button';
+      b.className = 'w-full text-left rounded-2xl border-2 border-slate-200 bg-white font-bold text-slate-700 text-[15px] transition-all leading-snug break-keep';
       b.textContent = opt;
       b.onclick = () => {
         if (this.isAns) return;
         this.isAns = true;
-        if (opt === w.answer) {
-          b.className = 'w-full text-left p-4 rounded-2xl border-2 accent-border accent-soft font-black accent text-[15px]';
+        if (isSpell) {
+          const mark = correct
+            ? '<span class="accent font-black border-b-4 accent-border pb-0.5">' + this.esc(opt) + '</span>'
+            : '<span class="text-rose-500 font-black border-b-4 border-rose-400 pb-0.5">' + this.esc(opt) + '</span>';
+          document.getElementById('qSentence').innerHTML = this.blanked(w.sentence, mark);
+        }
+        if (correct) {
+          b.className = 'w-full text-left rounded-2xl border-2 accent-border accent-soft font-black accent text-[15px] break-keep';
           this.score++;
           setTimeout(() => { this.sessionIdx++; this.loadQuiz(); }, 900);
         } else {
-          b.className = 'w-full text-left p-4 rounded-2xl border-2 border-rose-400 bg-rose-50 font-black text-rose-600 text-[15px] animate-shake';
+          b.className = 'w-full text-left rounded-2xl border-2 border-rose-400 bg-rose-50 font-black text-rose-600 text-[15px] animate-shake break-keep';
+          // 틀렸을 때는 정답 보기를 함께 표시해 준다
+          Array.from(cont.children).forEach(el => {
+            if (el.textContent === w.answer) el.className = 'w-full text-left rounded-2xl border-2 accent-border accent-soft font-black accent text-[15px] break-keep';
+          });
           this.wrongs.push(w);
-          setTimeout(() => { this.sessionIdx++; this.loadQuiz(); }, 1400);
+          setTimeout(() => { this.sessionIdx++; this.loadQuiz(); }, 1600);
         }
       };
       cont.appendChild(b);
     });
+    const quizUI = document.getElementById('quizUI');
+    if (quizUI) quizUI.scrollTop = 0;
     this.ri();
   },
+
   showResult() {
-    this.mode = 'result';
+    this.score = Math.min(this.score, this.sessionItems.length);
+    this.history[this.currentKey] = this.score + '/' + this.sessionItems.length;
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(this.history)); } catch (e) {}
     this.switchMode('result');
+  },
+
+  renderResult() {
     document.getElementById('fCorrect').textContent = this.score;
-    document.getElementById('fTotal').textContent = this.sessionWords.length;
-    this.history[this.currentKey] = this.score + '/' + this.sessionWords.length;
-    localStorage.setItem(STORE_KEY, JSON.stringify(this.history));
-    const list = document.getElementById('wrongList'); list.innerHTML = '';
+    document.getElementById('fTotal').textContent = this.sessionItems.length;
+    const list = document.getElementById('wrongList');
+    list.innerHTML = '';
     if (this.wrongs.length) {
       document.getElementById('wrongReview').classList.remove('hidden');
-      list.innerHTML = this.wrongs.map(w => '<li class="bg-white p-3 rounded-xl border border-rose-100"><span class="font-black text-slate-800 text-[13px]">' + w.front + '</span><p class="text-rose-500 text-[12px] font-bold mt-1 break-keep">' + w.answer + '</p></li>').join('');
-    } else { document.getElementById('wrongReview').classList.add('hidden'); }
+      list.innerHTML = this.wrongs.map(w => {
+        const front = w.kind === 'spelling' ? this.blanked(w.sentence, '<span class="accent font-black">' + this.esc(w.answer) + '</span>') : this.esc(w.front);
+        return '<li class="bg-white p-3 rounded-xl border border-rose-100"><span class="font-black text-slate-800 text-[13px] break-keep">' + front + '</span><p class="text-rose-500 text-[12px] font-bold mt-1 break-keep">' + this.esc(w.answer) + '</p></li>';
+      }).join('');
+    } else {
+      document.getElementById('wrongReview').classList.add('hidden');
+    }
     this.ri();
   },
+
   confirmExit() { document.getElementById('exitModal').classList.remove('hidden'); },
-  exitNow() { document.getElementById('exitModal').classList.add('hidden'); document.getElementById('sessionLayer').classList.add('hidden'); this.renderGrid(); },
+  exitNow() {
+    document.getElementById('exitModal').classList.add('hidden');
+    const layer = document.getElementById('sessionLayer');
+    layer.classList.add('hidden'); layer.classList.remove('flex');
+    this.mode = 'dash'; this.quizStarted = false; this.sessionItems = []; this.optionCache = {};
+    this.renderGrid();
+  },
   resetHistory() { if (confirm('학습 기록을 삭제할까요?')) { localStorage.removeItem(STORE_KEY); location.reload(); } },
   ri() { if (window.lucide) window.lucide.createIcons(); }
 };

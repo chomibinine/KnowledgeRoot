@@ -19,7 +19,7 @@
         .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
         
         #cardWrapper { position: relative; width: 100%; transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s; }
-        .flip-card { perspective: 1000px; width: 100%; height: calc(100vh - 280px); min-height: 520px; max-height: 680px; }
+        .flip-card { perspective: 1000px; width: 100%; height: calc(100vh - 280px); height: clamp(320px, calc(100dvh - 280px), 680px); min-height: 0; max-height: 680px; }
         .flip-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); transform-style: preserve-3d; }
         .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
         
@@ -49,6 +49,16 @@
 
         .btn-active:active { transform: scale(0.92); }
         .etymology-text { font-size: 1.35rem; line-height: 1.6; word-break: keep-all; color: #1e40af; font-weight: 700; }
+    
+        /* 보기 버튼: 고정 높이·말줄임 없이 긴 보기도 끝까지 보이게 */
+        #qOptions button, #qOptions .option-btn, #qOptions .quiz-option, .quiz-option, .choice-btn, .qopt {
+            height: auto; min-height: 52px; max-height: none; white-space: normal;
+            word-break: keep-all; overflow-wrap: break-word; line-height: 1.45; padding: 12px 16px;
+        }
+        #qOptions button span, #qOptions button div { white-space: normal; overflow: visible; text-overflow: clip; }
+        #quizUI { -webkit-overflow-scrolling: touch; }
+        #studyUI { min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+        .flip-card-front { overflow-y: auto; }
     </style>
 </head>
 <body class="text-slate-800 h-screen flex flex-col overflow-hidden select-none">
@@ -184,6 +194,7 @@
 
     <script>
         const app = {
+  quizStarted: false, optionCache: {},
             db: [], history: {}, sessionWords: [], sessionIdx: 0,
             score: 0, wrongs: [], mode: 'study', tx: 0, ty: 0, isSwiping: false, currentKey: '', isAns: false,
 
@@ -282,6 +293,10 @@
             handleCardClick() { if (!this.isSwiping) document.getElementById('flashcard').classList.toggle('flipped'); },
             
             startSession(words, dayNum, key) {
+            
+                this.setModeButtons('study');
+            
+                this.quizStarted = false; this.optionCache = {};
                 this.sessionWords = words; this.sessionIdx = 0; this.mode = 'study'; this.currentKey = key;
                 document.getElementById('sessionLayer').classList.remove('hidden');
                 document.getElementById('sessionDayLabel').textContent = `Day ${dayNum}`;
@@ -324,22 +339,35 @@
             },
             
             switchMode(m) {
+                if (m === this.mode) return; // 같은 버튼을 다시 눌러도 문제·보기를 새로 만들지 않는다
                 this.mode = m;
+            
+                this.setModeButtons(m);
                 ['studyUI', 'quizUI', 'resultUI'].forEach(ui => document.getElementById(ui).classList.add('hidden'));
                 document.getElementById(`${m}UI`).classList.remove('hidden');
-                if(m === 'quiz') { this.sessionIdx = 0; this.score = 0; this.wrongs = []; this.loadQuiz(); }
-                else if(m === 'study') { this.sessionIdx = 0; this.renderStudy(); }
+                if (m === 'quiz') {
+                    if (!this.quizStarted || this.sessionIdx >= this.sessionWords.length) {
+                        this.quizStarted = true; this.sessionIdx = 0; this.score = 0; this.wrongs = []; this.optionCache = {};
+                    }
+                    this.loadQuiz();
+                }
+                else if (m === 'study') { if (this.sessionIdx >= this.sessionWords.length) this.sessionIdx = 0; this.renderStudy(); }
             },
             
             loadQuiz() {
                 if(this.sessionIdx >= this.sessionWords.length) { this.showResult(); return; }
                 this.isAns = false;
+                var _quiz = document.getElementById('quizUI'); if (_quiz) _quiz.scrollTop = 0;
                 const w = this.sessionWords[this.sessionIdx];
                 document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
                 document.getElementById('qBar').style.width = `${(this.sessionIdx/this.sessionWords.length)*100}%`;
                 document.getElementById('qHanja').textContent = w.hanja;
                 
-                const opts = [{t: w.meaning, c: true}, ...this.db.filter(x=>x.meaning!==w.meaning).sort(()=>Math.random()-0.5).slice(0,3).map(x=>({t: x.meaning, c: false}))].sort(()=>Math.random()-0.5);
+                const _optKey = this.sessionIdx;
+                
+                if (!this.optionCache[_optKey]) { this.optionCache[_optKey] = [{t: w.meaning, c: true}, ...this.db.filter(x=>x.meaning!==w.meaning).sort(()=>Math.random()-0.5).slice(0,3).map(x=>({t: x.meaning, c: false}))].sort(()=>Math.random()-0.5); }
+                
+                const opts = this.optionCache[_optKey];
                 const cont = document.getElementById('qOptions'); 
                 cont.innerHTML = '';
                 
@@ -384,6 +412,30 @@
                 }
                 this.ri();
             },
+            
+              /* 모드 버튼 표시: 지금이 학습인지 테스트인지 분명히 보이게 */
+            
+              setModeButtons(m) {
+            
+                const s = document.getElementById('mode-study'), q = document.getElementById('mode-quiz');
+            
+                if (s && !this._accentColor) this._accentColor = getComputedStyle(s).color;
+            
+                [[s, 'study'], [q, 'quiz']].forEach(([el, k]) => {
+            
+                  if (!el) return;
+            
+                  const on = k === m;
+            
+                  el.style.background = on ? '#fff' : 'transparent';
+            
+                  el.style.boxShadow = on ? '0 1px 2px rgba(15,23,42,.08)' : 'none';
+            
+                  el.style.color = on ? (this._accentColor || '') : '#94a3b8';
+            
+                });
+            
+              },
             
             confirmExit() { document.getElementById('exitModal').classList.remove('hidden'); },
             exitNow() { document.getElementById('exitModal').classList.add('hidden'); document.getElementById('sessionLayer').classList.add('hidden'); this.renderGrid(); },

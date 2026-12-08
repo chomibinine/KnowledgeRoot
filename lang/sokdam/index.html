@@ -20,7 +20,7 @@
         .custom-scroll::-webkit-scrollbar-thumb { background: #99f6e4; border-radius: 10px; }
 
         #cardWrapper { position: relative; width: 100%; transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s; }
-        .flip-card { perspective: 1000px; width: 100%; height: calc(100vh - 300px); min-height: 480px; max-height: 660px; }
+        .flip-card { perspective: 1000px; width: 100%; height: calc(100vh - 300px); height: clamp(320px, calc(100dvh - 300px), 660px); min-height: 0; max-height: 660px; }
         .flip-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); transform-style: preserve-3d; }
         .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
 
@@ -46,6 +46,16 @@
         .bubble-left { background: #f1f5f9; color: #334155; border-top-left-radius: 0.35rem; }
         .bubble-right { background: #ccfbf1; color: #0f766e; border-top-right-radius: 0.35rem; margin-left: auto; }
         .prose-note { font-size: 0.82rem; line-height: 1.7; color: #64748b; }
+    
+        /* 보기 버튼: 고정 높이·말줄임 없이 긴 보기도 끝까지 보이게 */
+        #qOptions button, #qOptions .option-btn, #qOptions .quiz-option, .quiz-option, .choice-btn, .qopt {
+            height: auto; min-height: 52px; max-height: none; white-space: normal;
+            word-break: keep-all; overflow-wrap: break-word; line-height: 1.45; padding: 12px 16px;
+        }
+        #qOptions button span, #qOptions button div { white-space: normal; overflow: visible; text-overflow: clip; }
+        #quizUI { -webkit-overflow-scrolling: touch; }
+        #studyUI { min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+        .flip-card-front { overflow-y: auto; }
     </style>
 </head>
 <body class="text-slate-800 h-screen flex flex-col overflow-hidden select-none">
@@ -207,6 +217,7 @@
 
     <script>
         const app = {
+  quizStarted: false, optionCache: {},
             db: [], history: {}, themes: {}, sessionWords: [], sessionIdx: 0,
             score: 0, wrongs: [], isAns: false, mode: 'study', tx: 0, ty: 0, isSwiping: false, currentKey: '',
 
@@ -302,6 +313,8 @@
             },
 
             startSession(words, dayNum, key) {
+
+                this.quizStarted = false; this.optionCache = {};
                 this.sessionWords = words; this.sessionIdx = 0; this.mode = 'study'; this.currentKey = key;
                 document.getElementById('sessionLayer').classList.remove('hidden');
                 document.getElementById('sessionDayLabel').textContent = `DAY ${String(dayNum).padStart(2, '0')} · ${(this.themes[dayNum] || '')}`;
@@ -333,18 +346,25 @@
             },
 
             switchMode(m) {
+                if (m === this.mode) return; // 같은 버튼을 다시 눌러도 문제·보기를 새로 만들지 않는다
                 this.mode = m;
                 ['studyUI', 'quizUI', 'resultUI'].forEach(ui => document.getElementById(ui).classList.add('hidden'));
                 document.getElementById(`${m}UI`).classList.remove('hidden');
                 document.getElementById('mode-study').className = m === 'study' ? 'px-5 py-1.5 text-[11px] font-black rounded-md bg-white shadow-sm text-teal-700 transition-all' : 'px-5 py-1.5 text-[11px] font-black rounded-md text-slate-400 transition-all';
                 document.getElementById('mode-quiz').className = m === 'quiz' ? 'px-5 py-1.5 text-[11px] font-black rounded-md bg-white shadow-sm text-teal-700 transition-all' : 'px-5 py-1.5 text-[11px] font-black rounded-md text-slate-400 transition-all';
-                if (m === 'quiz') { this.sessionIdx = 0; this.score = 0; this.wrongs = []; this.loadQuiz(); }
-                else if (m === 'study') { this.sessionIdx = 0; this.renderStudy(); }
+                if (m === 'quiz') {
+                    if (!this.quizStarted || this.sessionIdx >= this.sessionWords.length) {
+                        this.quizStarted = true; this.sessionIdx = 0; this.score = 0; this.wrongs = []; this.optionCache = {};
+                    }
+                    this.loadQuiz();
+                }
+                else if (m === 'study') { if (this.sessionIdx >= this.sessionWords.length) this.sessionIdx = 0; this.renderStudy(); }
             },
 
             loadQuiz() {
                 if (this.sessionIdx >= this.sessionWords.length) return this.showResult();
                 this.isAns = false;
+                var _quiz = document.getElementById('quizUI'); if (_quiz) _quiz.scrollTop = 0;
                 const w = this.sessionWords[this.sessionIdx];
                 document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
                 document.getElementById('qBar').style.width = `${(this.sessionIdx / this.sessionWords.length) * 100}%`;
@@ -354,7 +374,11 @@
                 document.getElementById('qHint').classList.add('hidden');
                 document.getElementById('qHintLiteral').textContent = w.literal;
 
-                const opts = [{ t: w.meaning, c: true }, ...this.db.filter(x => x.meaning !== w.meaning).sort(() => Math.random() - 0.5).slice(0, 3).map(x => ({ t: x.meaning, c: false }))].sort(() => Math.random() - 0.5);
+                const _optKey = this.sessionIdx;
+
+                if (!this.optionCache[_optKey]) { this.optionCache[_optKey] = [{ t: w.meaning, c: true }, ...this.db.filter(x => x.meaning !== w.meaning).sort(() => Math.random() - 0.5).slice(0, 3).map(x => ({ t: x.meaning, c: false }))].sort(() => Math.random() - 0.5); }
+
+                const opts = this.optionCache[_optKey];
                 const cont = document.getElementById('qOptions');
                 cont.innerHTML = '';
                 const frag = document.createDocumentFragment();
