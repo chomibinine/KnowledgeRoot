@@ -51,6 +51,18 @@
         .slide-out-left { transform: translateX(-120%) rotate(-5deg); opacity: 0; }
         .slide-out-right { transform: translateX(120%) rotate(5deg); opacity: 0; }
         .btn-active:active { transform: scale(0.92); }
+
+        /* 분야 필터 칩 */
+        .topic-chip { display: inline-flex; align-items: center; gap: 6px; padding: 9px 13px; border-radius: 12px;
+            border: 1px solid var(--kr-line, #e7e1d6); background: var(--kr-surface, #fff); color: var(--kr-muted, #6c6e72);
+            font-size: 12px; font-weight: 800; line-height: 1;
+            transition: background .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease; }
+        .topic-chip:hover { border-color: var(--kr-line-2, #d9d2c4); color: var(--kr-ink, #14161a); }
+        .topic-chip:active { transform: scale(0.95); }
+        .topic-chip__n { font-size: 10px; font-weight: 900; color: var(--kr-faint, #9b968c); }
+        .topic-chip.is-on, .topic-chip.is-on:hover { background: var(--accent, #3e6253); border-color: var(--accent, #3e6253);
+            color: #fff; box-shadow: 0 6px 14px -6px rgba(62, 98, 83, 0.45); }
+        .topic-chip.is-on .topic-chip__n { color: rgba(255, 255, 255, 0.7); }
         .animate-shake { animation: shake 0.3s ease-in-out; }
         @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
     </style>
@@ -115,21 +127,12 @@
                 <p id="wordCountLabel" class="text-[11px] font-bold text-pink-500 uppercase tracking-widest animate-pulse">01번 파일 스캔 시작!</p>
             </div>
 
-            <div class="grid grid-cols-2 gap-3 mb-6">
-                <div class="bg-white p-3 rounded-2xl border border-slate-200 shadow-sm">
-                    <p class="text-[9px] font-black text-slate-400 uppercase mb-1.5 text-center tracking-widest">난이도</p>
-                    <select id="filterLevel" onchange="app.applyFilters()" class="w-full bg-transparent font-black text-[13px] outline-none text-center text-slate-700">
-                        <option value="all">전체 난이도</option>
-                        <option value="middle">중학 수준</option>
-                        <option value="high">고등 수준</option>
-                    </select>
+            <div class="bg-white p-4 rounded-3xl border border-slate-200 shadow-sm mb-6">
+                <div class="flex items-center justify-between mb-3">
+                    <p class="text-[9px] font-black text-slate-400 uppercase tracking-widest">분야</p>
+                    <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-pink-50 text-pink-500 text-[9px] font-black"><i data-lucide="graduation-cap" class="w-3 h-3"></i>고등 수준</span>
                 </div>
-                <div class="bg-white p-3 rounded-2xl border border-slate-200 shadow-sm">
-                    <p class="text-[9px] font-black text-slate-400 uppercase mb-1.5 text-center tracking-widest">분야</p>
-                    <select id="filterTopic" onchange="app.applyFilters()" class="w-full bg-transparent font-black text-[13px] outline-none text-center text-slate-700">
-                        <option value="all">모든 분야</option>
-                    </select>
-                </div>
+                <div id="topicChips" class="flex flex-wrap gap-2" role="group" aria-label="분야 필터"></div>
             </div>
 
             <div id="daysGrid" class="grid grid-cols-2 gap-3 pb-10"></div>
@@ -197,7 +200,7 @@
         const TOTAL_FILES = 20; // special/180s-literacy/literacy_NN.json 개수
 
         const app = {
-            fullDb: [], filteredDb: [], history: {}, sessionIdx: 0, mode: 'study',
+            fullDb: [], filteredDb: [], history: {}, sessionIdx: 0, mode: 'study', topic: 'all',
             async init() { this.loadHistory(); await this.loadData(); if(window.lucide) lucide.createIcons(); },
             
             async loadData() {
@@ -237,20 +240,38 @@
                 }
 
                 this.fullDb = allData;
-                const topics = [...new Set(allData.map(d => d.topic))].filter(Boolean);
-                const select = document.getElementById('filterTopic');
-                topics.forEach(t => { const o = document.createElement('option'); o.value = t; o.textContent = t; select.appendChild(o); });
+                this.renderTopicChips();
                 
                 label.classList.remove('text-pink-500');
                 label.classList.add('text-slate-400');
                 this.applyFilters();
             },
 
+            // 지문에 실제로 있는 분야만 칩으로 그립니다 (모든 지문은 고등 수준이라 난이도 필터는 두지 않습니다)
+            renderTopicChips() {
+                const wrap = document.getElementById('topicChips'); wrap.innerHTML = '';
+                const counts = {};
+                this.fullDb.forEach(d => { if(d.topic) counts[d.topic] = (counts[d.topic] || 0) + 1; });
+                const list = [{ key: 'all', label: '전체', n: this.fullDb.length }]
+                    .concat(Object.keys(counts).map(t => ({ key: t, label: t, n: counts[t] })));
+                list.forEach(c => {
+                    const b = document.createElement('button');
+                    b.type = 'button'; b.className = 'topic-chip'; b.dataset.topic = c.key;
+                    b.innerHTML = `${c.label}<span class="topic-chip__n">${c.n}</span>`;
+                    b.onclick = () => { this.topic = c.key; this.applyFilters(); };
+                    wrap.appendChild(b);
+                });
+            },
+
             applyFilters() {
-                const lvl = document.getElementById('filterLevel').value;
-                const top = document.getElementById('filterTopic').value;
-                this.filteredDb = this.fullDb.filter(d => (lvl==='all'||d.level===lvl) && (top==='all'||d.topic===top));
-                document.getElementById('wordCountLabel').textContent = `로드 완료: 총 ${this.filteredDb.length}개`;
+                this.filteredDb = this.fullDb.filter(d => this.topic === 'all' || d.topic === this.topic);
+                document.querySelectorAll('#topicChips .topic-chip').forEach(el => {
+                    const on = el.dataset.topic === this.topic;
+                    el.classList.toggle('is-on', on);
+                    el.setAttribute('aria-pressed', on ? 'true' : 'false');
+                });
+                const scopeLabel = this.topic === 'all' ? `총 ${this.filteredDb.length}개 지문` : `${this.topic} ${this.filteredDb.length}개`;
+                document.getElementById('wordCountLabel').textContent = `고등 수준 · ${scopeLabel}`;
                 this.renderGrid();
             },
 
@@ -260,7 +281,7 @@
                 const grid = document.getElementById('daysGrid'); grid.innerHTML = '';
                 let cleared = 0;
                 if(this.filteredDb.length === 0) {
-                    grid.innerHTML = '<div class="col-span-2 bg-white p-6 rounded-3xl border border-pink-100 text-center"><p class="text-[13px] font-bold text-slate-500">조건에 맞는 지문이 없습니다.<br>난이도나 분야를 바꿔 보세요.</p></div>';
+                    grid.innerHTML = '<div class="col-span-2 bg-white p-6 rounded-3xl border border-pink-100 text-center"><p class="text-[13px] font-bold text-slate-500">조건에 맞는 지문이 없습니다.<br>다른 분야를 골라 보세요.</p></div>';
                     document.getElementById('totalProgressText').textContent = '분석률 0%';
                     if(window.lucide) lucide.createIcons();
                     return;
