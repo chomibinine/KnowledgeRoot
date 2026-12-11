@@ -53,7 +53,7 @@
         .btn-active:active { transform: scale(0.92); }
 
         /* 분야 필터 칩 */
-        .topic-chip { display: inline-flex; align-items: center; gap: 6px; padding: 9px 13px; border-radius: 12px;
+        .topic-chip { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 12px;
             border: 1px solid var(--kr-line, #e7e1d6); background: var(--kr-surface, #fff); color: var(--kr-muted, #6c6e72);
             font-size: 12px; font-weight: 800; line-height: 1;
             transition: background .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease; }
@@ -63,6 +63,12 @@
         .topic-chip.is-on, .topic-chip.is-on:hover { background: var(--accent, #3e6253); border-color: var(--accent, #3e6253);
             color: #fff; box-shadow: 0 6px 14px -6px rgba(62, 98, 83, 0.45); }
         .topic-chip.is-on .topic-chip__n { color: rgba(255, 255, 255, 0.7); }
+        /* 넓은 화면에서는 칩을 조금 조밀하게 해서 한 줄에 모두 들어가게 합니다 */
+        @media (min-width: 768px) {
+            #topicChips { gap: 6px; }
+            .topic-chip { padding: 8px 10px; font-size: 11px; }
+            .topic-chip__n { font-size: 9.5px; }
+        }
         .animate-shake { animation: shake 0.3s ease-in-out; }
         @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
     </style>
