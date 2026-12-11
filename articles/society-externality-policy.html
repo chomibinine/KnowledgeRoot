@@ -18,7 +18,6 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="외부효과·구축효과·낙수효과 — 정책 효과를 읽는 세 가지 이름 | 지식뿌리 칼럼">
 <meta name="twitter:description" content="정부 정책을 평가하는 비문학 개념 세 가지를 정리합니다. 외부효과, 구축효과, 낙수효과의 뜻과 실제 사례를 비교합니다.">
-<link rel="stylesheet" href="../assets/site.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
 
 <script type="application/ld+json">
@@ -29,23 +28,55 @@
 "publisher":{"@type":"Organization","name":"지식뿌리"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/society-externality-policy.html"}}
 </script>
+<link rel="stylesheet" href="/assets/css/theme.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/js/nav.js" defer></script>
 </head>
-<body class="kr">
-<nav class="kr-nav" aria-label="주요 메뉴">
-  <div class="kr-nav__inner">
-    <a class="kr-logo" href="../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
-    <div class="kr-nav__links">
-      <a href="../index.html">홈</a>
-      <a href="../articles/index.html" aria-current="page">지식 칼럼</a>
-      <a href="../about.html">소개</a>
-      <a href="../contact.html">문의</a>
-    </div>
-  </div>
-</nav>
-<main class="kr-wrap">
-  <article class="kr-article" style="--kr-accent:#ff9f43;--kr-accent-soft:#ff9f4324">
+<body class="kr" data-kr="articles">
+<!--KR:SHELL:START-->
+<a class="kr-skip" href="#kr-main">본문으로 건너뛰기</a>
+<header class="kr-head" id="krHead">
+<div class="kr-head__in">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<nav class="kr-menu" aria-label="주요 메뉴"><ul>
+<li class="kr-mi"><a class="kr-mi__a" href="/">홈</a></li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-kor">국어·어휘<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-kor" role="group" aria-label="국어·어휘"><p class="kr-mega__eyebrow">국어·어휘</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/hanja/"><span class="kr-mega__t">한자 뿌리</span><span class="kr-mega__d">부수와 결합 원리 · 8급~1급</span></a><a class="kr-mega__link" href="/lang/saja/"><span class="kr-mega__t">사자성어 뿌리</span><span class="kr-mega__d">고사 유래로 익히는 수능 성어</span></a><a class="kr-mega__link" href="/lang/sokdam/"><span class="kr-mega__t">속담 뿌리</span><span class="kr-mega__d">속담 500 · 장면·예문·대화</span></a><a class="kr-mega__link" href="/lang/korean-grammar/"><span class="kr-mega__t">국어 문법 & 맞춤법</span><span class="kr-mega__d">문법 용어 200 · 맞춤법 20</span></a><a class="kr-mega__link" href="/lang/literature/"><span class="kr-mega__t">문학 개념어</span><span class="kr-mega__d">수능 문학 개념어 200</span></a><a class="kr-mega__link" href="/lang/classic-vocab/"><span class="kr-mega__t">고전 어휘</span><span class="kr-mega__d">옛말 100 · 고전 한자어 200</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-eng">영어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-eng" role="group" aria-label="영어"><p class="kr-mega__eyebrow">영어</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/voca/"><span class="kr-mega__t">VocaRoot</span><span class="kr-mega__d">접두사·어근·접미사 · 영단어 1,200</span></a><a class="kr-mega__link" href="/lang/inevitable-800/"><span class="kr-mega__t">이네비터블 800</span><span class="kr-mega__d">수능 필수 영단어 800 · 20일</span></a><a class="kr-mega__link" href="/lang/ask-english/"><span class="kr-mega__t">영문에게 물어봐</span><span class="kr-mega__d">수능 어법 29번 · 6장 · 18문항</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-math">수학<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-math" role="group" aria-label="수학"><p class="kr-mega__eyebrow">수학</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/math/ask/"><span class="kr-mega__t">수학에게 물어봐</span><span class="kr-mega__d">고교 5과목 · 핵심 개념 61개</span></a><a class="kr-mega__link" href="/math/concept/"><span class="kr-mega__t">공식의 뿌리</span><span class="kr-mega__d">미적분·함수가 태어난 이야기</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-exp">탐구·특화<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-exp" role="group" aria-label="탐구·특화"><div class="kr-mega__group"><p class="kr-mega__gtitle">사회·과학</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/explore/society/"><span class="kr-mega__t">비문학 스캐너</span><span class="kr-mega__d">경제·법 개념어로 읽는 지문</span></a><a class="kr-mega__link" href="/explore/science/"><span class="kr-mega__t">과학 용어의 뿌리</span><span class="kr-mega__d">어원으로 푸는 물리·화학·생명</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">문해력</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/special/180s-literacy/"><span class="kr-mega__t">180초 숏폼 문해력</span><span class="kr-mega__d">3분 타임어택 독해 훈련</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">학습 도구</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/special/mbti/"><span class="kr-mega__t">학습 성향 진단</span><span class="kr-mega__d">12문항으로 맞춤 코스 진단</span></a><a class="kr-mega__link" href="/special/audio/"><span class="kr-mega__t">ASMR 오디오 단어장</span><span class="kr-mega__d">백색소음과 듣는 단어 스크립트</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-col">지식 칼럼<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-col" role="group" aria-label="지식 칼럼"><p class="kr-mega__eyebrow">지식 칼럼 · 주제</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/" aria-current="page"><span class="kr-mega__t">칼럼 전체</span><span class="kr-mega__d">어원·원리 해설 48편</span></a><a class="kr-mega__link" href="/articles/#voca"><span class="kr-mega__t">영어 어원</span><span class="kr-mega__d">VocaRoot 심화 해설</span></a><a class="kr-mega__link" href="/articles/#hanja"><span class="kr-mega__t">한자 부수</span><span class="kr-mega__d">부수로 읽는 한자</span></a><a class="kr-mega__link" href="/articles/#saja"><span class="kr-mega__t">사자성어</span><span class="kr-mega__d">고사와 구조</span></a><a class="kr-mega__link" href="/articles/#sokdam"><span class="kr-mega__t">속담</span><span class="kr-mega__d">말의 무게</span></a><a class="kr-mega__link" href="/articles/#grammar"><span class="kr-mega__t">맞춤법·문법</span><span class="kr-mega__d">헷갈리는 표기 정리</span></a><a class="kr-mega__link" href="/articles/#society"><span class="kr-mega__t">경제·법</span><span class="kr-mega__d">비문학 개념어</span></a><a class="kr-mega__link" href="/articles/#science"><span class="kr-mega__t">과학 어원</span><span class="kr-mega__d">용어의 뿌리</span></a><a class="kr-mega__link" href="/articles/#math"><span class="kr-mega__t">수학 개념</span><span class="kr-mega__d">공식의 탄생</span></a><a class="kr-mega__link" href="/articles/#literacy"><span class="kr-mega__t">문해력</span><span class="kr-mega__d">180초 지문 해설</span></a><a class="kr-mega__link" href="/articles/#books"><span class="kr-mega__t">책으로 읽는 심화</span><span class="kr-mega__d">초미비니 노트</span></a></div><div class="kr-mega__foot"><span>어원과 원리로 읽는 해설 48편</span><a href="/articles/">전체 칼럼 보기 →</a></div></div>
+</li>
+</ul></nav>
+<div class="kr-head__end">
+<a class="kr-head__cta" href="/special/mbti/">학습 성향 진단 <span>→</span></a>
+<button class="kr-burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="kr-drawer"><span></span><span></span></button>
+</div>
+</div></header>
+<div class="kr-drawer" id="kr-drawer" data-open="false" hidden aria-label="모바일 메뉴"><div class="kr-drawer__head"><a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a><button class="kr-drawer__close" type="button" aria-label="메뉴 닫기">✕</button></div><nav class="kr-drawer__body" aria-label="전체 메뉴"><a class="kr-dr__plain" href="/">홈</a><details class="kr-dr__grp"><summary>국어·어휘</summary><div class="kr-dr__list"><a href="/lang/hanja/"><b>한자 뿌리</b><small>부수와 결합 원리 · 8급~1급</small></a><a href="/lang/saja/"><b>사자성어 뿌리</b><small>고사 유래로 익히는 수능 성어</small></a><a href="/lang/sokdam/"><b>속담 뿌리</b><small>속담 500 · 장면·예문·대화</small></a><a href="/lang/korean-grammar/"><b>국어 문법 & 맞춤법</b><small>문법 용어 200 · 맞춤법 20</small></a><a href="/lang/literature/"><b>문학 개념어</b><small>수능 문학 개념어 200</small></a><a href="/lang/classic-vocab/"><b>고전 어휘</b><small>옛말 100 · 고전 한자어 200</small></a></div></details><details class="kr-dr__grp"><summary>영어</summary><div class="kr-dr__list"><a href="/lang/voca/"><b>VocaRoot</b><small>접두사·어근·접미사 · 영단어 1,200</small></a><a href="/lang/inevitable-800/"><b>이네비터블 800</b><small>수능 필수 영단어 800 · 20일</small></a><a href="/lang/ask-english/"><b>영문에게 물어봐</b><small>수능 어법 29번 · 6장 · 18문항</small></a></div></details><details class="kr-dr__grp"><summary>수학</summary><div class="kr-dr__list"><a href="/math/ask/"><b>수학에게 물어봐</b><small>고교 5과목 · 핵심 개념 61개</small></a><a href="/math/concept/"><b>공식의 뿌리</b><small>미적분·함수가 태어난 이야기</small></a></div></details><details class="kr-dr__grp"><summary>탐구·특화</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">사회·과학</p><a href="/explore/society/"><b>비문학 스캐너</b><small>경제·법 개념어로 읽는 지문</small></a><a href="/explore/science/"><b>과학 용어의 뿌리</b><small>어원으로 푸는 물리·화학·생명</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">문해력</p><a href="/special/180s-literacy/"><b>180초 숏폼 문해력</b><small>3분 타임어택 독해 훈련</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">학습 도구</p><a href="/special/mbti/"><b>학습 성향 진단</b><small>12문항으로 맞춤 코스 진단</small></a><a href="/special/audio/"><b>ASMR 오디오 단어장</b><small>백색소음과 듣는 단어 스크립트</small></a></div></details><details class="kr-dr__grp"><summary>지식 칼럼</summary><div class="kr-dr__list"><a href="/articles/" aria-current="page"><b>칼럼 전체</b><small>어원·원리 해설 48편</small></a><a href="/articles/#voca"><b>영어 어원</b><small>VocaRoot 심화 해설</small></a><a href="/articles/#hanja"><b>한자 부수</b><small>부수로 읽는 한자</small></a><a href="/articles/#saja"><b>사자성어</b><small>고사와 구조</small></a><a href="/articles/#sokdam"><b>속담</b><small>말의 무게</small></a><a href="/articles/#grammar"><b>맞춤법·문법</b><small>헷갈리는 표기 정리</small></a><a href="/articles/#society"><b>경제·법</b><small>비문학 개념어</small></a><a href="/articles/#science"><b>과학 어원</b><small>용어의 뿌리</small></a><a href="/articles/#math"><b>수학 개념</b><small>공식의 탄생</small></a><a href="/articles/#literacy"><b>문해력</b><small>180초 지문 해설</small></a><a href="/articles/#books"><b>책으로 읽는 심화</b><small>초미비니 노트</small></a></div></details><a class="kr-dr__plain" href="/about.html">소개</a><a class="kr-dr__cta" href="/special/mbti/">오늘의 학습 코스 진단 →</a><div class="kr-dr__meta"><a href="/terms.html">이용약관</a><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a></div></nav></div>
+<div class="kr-scrim" id="kr-scrim" data-open="false" hidden></div>
+<!--KR:SHELL:END-->
+<!--KR:CRUMB:START--><nav class="kr-crumb" aria-label="현재 위치"><div class="kr-crumb__in"><ol><li><a href="/">홈</a></li><li><a href="/articles/">지식 칼럼</a></li><li aria-current="page">외부효과·구축효과·낙수효과 — 정책 효과를 읽는 세 가지 이름</li></ol><span class="kr-crumb__badge">Column</span></div></nav><!--KR:CRUMB:END-->
+
+<div class="kr-progress" aria-hidden="true"></div>
+
+<main id="kr-main" class="kr-wrap">
+  <article class="kr-article" data-topic="society">
     <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
-      <a class="kr-eyebrow" href="./index.html" style="color:#ff9f43;background:#ff9f4318;border-color:#ff9f4344">경제·법 개념 · SocietyRoot</a>
+      <a class="kr-eyebrow" href="./index.html">경제·법 개념 · SocietyRoot</a>
       <h1>외부효과·구축효과·낙수효과 — 정책 효과를 읽는 세 가지 이름</h1>
       <p>정부 정책을 평가하는 비문학 개념 세 가지를 정리합니다. 외부효과, 구축효과, 낙수효과의 뜻과 실제 사례를 비교합니다.</p>
     </header>
@@ -108,13 +139,13 @@
       <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
       <div class="kr-grid">
       <a class="kr-card" href="./society-opportunity-cost.html">
-        <span class="kr-card__badge" style="color:#ff9f43">SocietyRoot</span>
+        <span class="kr-card__badge">SocietyRoot</span>
         <h3>기회비용·매몰비용·한계효용 — 선택을 설명하는 세 개의 렌즈</h3>
         <p>경제학의 기본 개념 세 가지를 한자 어원과 함께 정리합니다. 비문학 지문에서 ‘합리적 선택’을 묻는 문장이 쉬워집니다.</p>
         <span class="kr-card__more">4분 읽기 →</span>
       </a>
       <a class="kr-card" href="./society-criminal-law-principles.html">
-        <span class="kr-card__badge" style="color:#ff9f43">SocietyRoot</span>
+        <span class="kr-card__badge">SocietyRoot</span>
         <h3>죄형법정주의·무죄추정·소급효 금지 — 형법의 세 기둥</h3>
         <p>법 지문에 반드시 나오는 형법 원칙 세 가지를 정리합니다. 한자 어원과 실제 판례 상황을 함께 설명합니다.</p>
         <span class="kr-card__more">4분 읽기 →</span>
@@ -124,15 +155,49 @@
     </section>
   </article>
 </main>
-<footer class="kr-footer">
-  <div class="kr-footer__links">
-    <a href="../about.html">소개</a>
-    <a href="../terms.html">이용약관</a>
-    <a href="../privacy.html">개인정보처리방침</a>
-    <a href="../contact.html">문의</a>
-  </div>
-  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
-  <p class="kr-footer__note">지식뿌리는 국어·영어·한자·사회·과학·수학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+<!--KR:FOOT:START-->
+<footer class="kr-foot">
+<div class="kr-foot__in">
+<div class="kr-foot__brand">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<p class="kr-foot__tag">암기하지 마세요, 뿌리부터 이해하세요. 국어·영어·한자·수학·사회·과학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다.</p>
+<p class="kr-foot__mail">콘텐츠 제보·문의 <a href="mailto:chomibinine@gmail.com">chomibinine@gmail.com</a></p>
+</div>
+<nav class="kr-foot__cols" aria-label="사이트 안내">
+<div><h2>국어·어휘</h2><ul>
+<li><a href="/lang/hanja/">한자 뿌리</a></li>
+<li><a href="/lang/saja/">사자성어 뿌리</a></li>
+<li><a href="/lang/sokdam/">속담 뿌리</a></li>
+<li><a href="/lang/korean-grammar/">국어 문법 & 맞춤법</a></li>
+<li><a href="/lang/literature/">문학 개념어</a></li>
+<li><a href="/lang/classic-vocab/">고전 어휘</a></li>
+</ul></div>
+<div><h2>영어·수학·탐구</h2><ul>
+<li><a href="/lang/voca/">VocaRoot</a></li>
+<li><a href="/lang/inevitable-800/">이네비터블 800</a></li>
+<li><a href="/lang/ask-english/">영문에게 물어봐</a></li>
+<li><a href="/math/ask/">수학에게 물어봐</a></li>
+<li><a href="/math/concept/">공식의 뿌리</a></li>
+<li><a href="/explore/society/">비문학 스캐너</a></li>
+<li><a href="/explore/science/">과학 용어의 뿌리</a></li>
+<li><a href="/special/180s-literacy/">180초 문해력</a></li>
+</ul></div>
+<div><h2>칼럼·사이트</h2><ul>
+<li><a href="/articles/">지식 칼럼 48편</a></li>
+<li><a href="/special/mbti/">학습 성향 진단</a></li>
+<li><a href="/special/audio/">오디오 단어장</a></li>
+<li><a href="/about.html">소개</a></li>
+<li><a href="/terms.html">이용약관</a></li>
+<li><a href="/privacy.html">개인정보처리방침</a></li>
+<li><a href="/contact.html">문의</a></li>
+</ul></div>
+</nav>
+</div>
+<div class="kr-foot__bar">
+<p>© 2026 지식뿌리 (Knowledge Root). 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+<a class="kr-foot__counter" href="https://hits.sh/chomibinine.github.io/knowledgeroot/" target="_blank" rel="noopener" aria-label="방문자 통계 보기"><img alt="방문자 수" src="https://hits.sh/chomibinine.github.io/knowledgeroot.svg?view=today-total&label=VISITORS&color=14161a&labelColor=F4F0E7" loading="lazy"></a>
+</div>
 </footer>
+<!--KR:FOOT:END-->
 </body>
 </html>

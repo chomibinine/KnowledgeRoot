@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>지식 뿌리 | Knowledge Root - 통합 지식 포털</title>
-    
+
     <meta name="description" content="지식 뿌리(Knowledge Root) - 암기하지 마세요, 뿌리부터 이해하세요. 국어, 영어, 한자, 사회, 과학, 수학 통합 지식 포털.">
     <meta property="og:title" content="지식 뿌리 | Knowledge Root">
     <meta property="og:description" content="암기하지 마세요, 뿌리부터 이해하세요. 원리로 파헤치는 통합 지식 포털.">
@@ -13,308 +13,400 @@
     <meta property="og:locale" content="ko_KR">
     <meta name="keywords" content="지식뿌리, Knowledge Root, 영단어 어원, 한자 부수, 사자성어, 속담, 맞춤법, 수능 비문학, 과학 용어, 수학 개념, 문해력, 국어 문법, 문학 개념어, 고전 어휘, 수능 어법, 수능 영단어 800">
     <link rel="canonical" href="https://knowledge-root.vercel.app/">
-    <link rel="stylesheet" href="assets/site.css">
 
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
 
     <style>
-        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
-
-        :root {
-            --bg-base: #0a0b10;
-            --text-main: #ffffff;
-            --text-muted: #9aa4b2;
-            --glass-bg: rgba(255, 255, 255, 0.03);
-            --glass-border: rgba(255, 255, 255, 0.08);
-            
-            --lang-color: #00d2d3;
-            --society-color: #ff9f43;
-            --math-color: #f1c40f;
-            --special-color: #f368e0;
+        /* 홈 전용 */
+        .kr-hero2__row { display: flex; align-items: flex-start; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
+        .kr-hero2__col { flex: 1 1 520px; min-width: 0; }
+        .kr-hero2__card {
+            flex: 0 0 300px; align-self: flex-start;
+            background: var(--kr-surface);
+            border: 1px solid var(--kr-line);
+            border-radius: var(--kr-r-xl);
+            padding: 22px 22px 20px;
+            box-shadow: var(--kr-shadow);
+            display: flex; flex-direction: column; gap: 10px;
         }
-
-        * { box-sizing: border-box; }
-
-        body {
-            margin: 0;
-            font-family: Pretendard, sans-serif;
-            background: var(--bg-base);
-            color: var(--text-main);
-            overflow-x: hidden;
-            min-height: 100vh;
+        .kr-hero2__card h2 {
+            margin: 0; font-size: .7rem; font-weight: 800; letter-spacing: .14em;
+            text-transform: uppercase; color: var(--kr-faint);
         }
-
-        /* 배경 네온 효과 */
-        body::before {
-            content: ''; position: fixed; width: 400px; height: 400px;
-            background: rgba(0, 210, 211, 0.08); filter: blur(150px);
-            top: -10%; left: -10%; z-index: -1; pointer-events: none;
+        .kr-hero2__card ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; counter-reset: step; }
+        .kr-hero2__card li { counter-increment: step; display: flex; gap: 10px; font-size: .84rem; color: var(--kr-body); line-height: 1.5; }
+        .kr-hero2__card li::before {
+            content: counter(step, decimal-leading-zero);
+            font-family: var(--kr-mono); font-size: .68rem; font-weight: 700; color: var(--kr-kor);
+            padding-top: 2px;
         }
-        body::after {
-            content: ''; position: fixed; width: 400px; height: 400px;
-            background: rgba(243, 104, 224, 0.08); filter: blur(150px);
-            bottom: -10%; right: -10%; z-index: -1; pointer-events: none;
+        .kr-hero2__card a {
+            margin-top: 4px; font-size: .8rem; font-weight: 700; color: var(--kr-ink);
+            text-decoration: none; border-bottom: 1px solid var(--kr-line-2); align-self: flex-start;
         }
+        .kr-hero2__card a:hover { border-bottom-color: var(--kr-ink); }
 
-        /* 구조 최적화 */
-        .header { text-align: center; padding: 60px 20px 30px; }
-        .header h1 { font-size: 3rem; font-weight: 900; letter-spacing: -1.5px; margin: 0; background: linear-gradient(180deg, #fff 0%, #b2bec3 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .header p { color: var(--text-muted); margin-top: 10px; font-size: 1rem; font-weight: 400; }
-
-        .container { max-width: 960px; margin: 0 auto; padding: 0 20px 40px; }
-        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
-        .full { grid-column: span 2; }
-
-        /* 테마 시스템 (인라인 스타일 제거 및 자동화) */
-        .theme-lang { --theme-color: var(--lang-color); --theme-glow: rgba(0, 210, 211, 0.2); }
-        .theme-soc { --theme-color: var(--society-color); --theme-glow: rgba(255, 159, 67, 0.2); }
-        .theme-math { --theme-color: var(--math-color); --theme-glow: rgba(241, 196, 15, 0.2); }
-        .theme-spec { --theme-color: var(--special-color); --theme-glow: rgba(243, 104, 224, 0.2); }
-
-        .section-title {
-            font-size: 1.2rem; font-weight: 800; color: #fff;
-            margin: 40px 0 15px 0; padding-bottom: 10px;
-            border-bottom: 1px solid var(--theme-glow);
-            display: flex; align-items: center; gap: 8px;
+        .kr-close {
+            margin-top: 64px;
+            border: 1px solid var(--kr-line);
+            border-radius: var(--kr-r-xl);
+            background:
+                radial-gradient(600px 200px at 15% 0%, #F1E9D9 0%, rgba(241, 233, 217, 0) 70%),
+                var(--kr-surface);
+            padding: 34px 32px;
+            display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
         }
-        .section-title span { color: var(--theme-color); }
-        .section-title small { font-size: 0.9rem; font-weight: 500; color: var(--text-muted); margin-left: 4px; }
-
-        /* 카드 UI 및 애니메이션 업그레이드 */
-        .card {
-            background: var(--glass-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-            border: 1px solid var(--glass-border); border-radius: 20px;
-            padding: 24px; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            display: flex; flex-direction: column; align-items: flex-start;
-            text-decoration: none; color: inherit; /* a 태그 리셋 */
+        .kr-close h2 {
+            margin: 0 0 6px; font-family: var(--kr-serif); font-size: 1.36rem;
+            font-weight: 700; letter-spacing: -.03em; color: var(--kr-ink);
         }
-        
-        .card:hover { 
-            transform: translateY(-5px); 
-            background: rgba(255, 255, 255, 0.05); 
-            border-color: var(--theme-glow);
-            box-shadow: 0 12px 30px -10px var(--theme-glow); /* 테마별 글로우 효과 */
+        .kr-close p { margin: 0; font-size: .9rem; color: var(--kr-muted); }
+        @media (max-width: 900px) {
+            .kr-hero2__card { flex: 1 1 100%; }
+            .kr-close { padding: 26px 22px; }
         }
-        
-        .card:focus-visible { outline: 2px solid var(--theme-color); outline-offset: 2px; }
-
-        .card h3 { font-size: 1.3rem; margin: 0 0 8px 0; font-weight: 800; letter-spacing: -0.5px; }
-        .card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; margin: 0 0 16px 0; flex-grow: 1; word-break: keep-all; }
-        
-        .dot { width: 10px; height: 10px; border-radius: 50%; margin-bottom: 14px; background: var(--theme-color); box-shadow: 0 0 10px var(--theme-color); }
-        .tag { font-size: 0.7rem; font-weight: 700; padding: 4px 12px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.1); text-transform: uppercase; color: var(--theme-color); }
-
-        .footer { text-align: center; padding: 40px 20px; color: #6c757d; font-size: 0.85rem; border-top: 1px solid rgba(255,255,255,0.05); }
-        .footer a { color: #888; text-decoration: none; margin: 0 10px; transition: color 0.2s; }
-        .footer a:hover { color: #fff; }
-
-        @media(max-width: 768px) {
-            .header h1 { font-size: 2.2rem; }
-            .grid { grid-template-columns: 1fr; gap: 12px; }
-            .full { grid-column: auto; }
+        @media (max-width: 640px) {
+            .kr-hero2__row { gap: 22px; }
+            .kr-close { margin-top: 44px; }
+            .kr-close h2 { font-size: 1.16rem; }
         }
     </style>
+<link rel="stylesheet" href="/assets/css/theme.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/js/nav.js" defer></script>
 </head>
 
-<body>
+<body class="kr" data-kr="home">
+<!--KR:SHELL:START-->
+<a class="kr-skip" href="#kr-main">본문으로 건너뛰기</a>
+<header class="kr-head" id="krHead">
+<div class="kr-head__in">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<nav class="kr-menu" aria-label="주요 메뉴"><ul>
+<li class="kr-mi"><a class="kr-mi__a" href="/" aria-current="page">홈</a></li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-kor">국어·어휘<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-kor" role="group" aria-label="국어·어휘"><p class="kr-mega__eyebrow">국어·어휘</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/hanja/"><span class="kr-mega__t">한자 뿌리</span><span class="kr-mega__d">부수와 결합 원리 · 8급~1급</span></a><a class="kr-mega__link" href="/lang/saja/"><span class="kr-mega__t">사자성어 뿌리</span><span class="kr-mega__d">고사 유래로 익히는 수능 성어</span></a><a class="kr-mega__link" href="/lang/sokdam/"><span class="kr-mega__t">속담 뿌리</span><span class="kr-mega__d">속담 500 · 장면·예문·대화</span></a><a class="kr-mega__link" href="/lang/korean-grammar/"><span class="kr-mega__t">국어 문법 & 맞춤법</span><span class="kr-mega__d">문법 용어 200 · 맞춤법 20</span></a><a class="kr-mega__link" href="/lang/literature/"><span class="kr-mega__t">문학 개념어</span><span class="kr-mega__d">수능 문학 개념어 200</span></a><a class="kr-mega__link" href="/lang/classic-vocab/"><span class="kr-mega__t">고전 어휘</span><span class="kr-mega__d">옛말 100 · 고전 한자어 200</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-eng">영어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-eng" role="group" aria-label="영어"><p class="kr-mega__eyebrow">영어</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/voca/"><span class="kr-mega__t">VocaRoot</span><span class="kr-mega__d">접두사·어근·접미사 · 영단어 1,200</span></a><a class="kr-mega__link" href="/lang/inevitable-800/"><span class="kr-mega__t">이네비터블 800</span><span class="kr-mega__d">수능 필수 영단어 800 · 20일</span></a><a class="kr-mega__link" href="/lang/ask-english/"><span class="kr-mega__t">영문에게 물어봐</span><span class="kr-mega__d">수능 어법 29번 · 6장 · 18문항</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-math">수학<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-math" role="group" aria-label="수학"><p class="kr-mega__eyebrow">수학</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/math/ask/"><span class="kr-mega__t">수학에게 물어봐</span><span class="kr-mega__d">고교 5과목 · 핵심 개념 61개</span></a><a class="kr-mega__link" href="/math/concept/"><span class="kr-mega__t">공식의 뿌리</span><span class="kr-mega__d">미적분·함수가 태어난 이야기</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-exp">탐구·특화<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-exp" role="group" aria-label="탐구·특화"><div class="kr-mega__group"><p class="kr-mega__gtitle">사회·과학</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/explore/society/"><span class="kr-mega__t">비문학 스캐너</span><span class="kr-mega__d">경제·법 개념어로 읽는 지문</span></a><a class="kr-mega__link" href="/explore/science/"><span class="kr-mega__t">과학 용어의 뿌리</span><span class="kr-mega__d">어원으로 푸는 물리·화학·생명</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">문해력</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/special/180s-literacy/"><span class="kr-mega__t">180초 숏폼 문해력</span><span class="kr-mega__d">3분 타임어택 독해 훈련</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">학습 도구</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/special/mbti/"><span class="kr-mega__t">학습 성향 진단</span><span class="kr-mega__d">12문항으로 맞춤 코스 진단</span></a><a class="kr-mega__link" href="/special/audio/"><span class="kr-mega__t">ASMR 오디오 단어장</span><span class="kr-mega__d">백색소음과 듣는 단어 스크립트</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-col">지식 칼럼<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-col" role="group" aria-label="지식 칼럼"><p class="kr-mega__eyebrow">지식 칼럼 · 주제</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/"><span class="kr-mega__t">칼럼 전체</span><span class="kr-mega__d">어원·원리 해설 48편</span></a><a class="kr-mega__link" href="/articles/#voca"><span class="kr-mega__t">영어 어원</span><span class="kr-mega__d">VocaRoot 심화 해설</span></a><a class="kr-mega__link" href="/articles/#hanja"><span class="kr-mega__t">한자 부수</span><span class="kr-mega__d">부수로 읽는 한자</span></a><a class="kr-mega__link" href="/articles/#saja"><span class="kr-mega__t">사자성어</span><span class="kr-mega__d">고사와 구조</span></a><a class="kr-mega__link" href="/articles/#sokdam"><span class="kr-mega__t">속담</span><span class="kr-mega__d">말의 무게</span></a><a class="kr-mega__link" href="/articles/#grammar"><span class="kr-mega__t">맞춤법·문법</span><span class="kr-mega__d">헷갈리는 표기 정리</span></a><a class="kr-mega__link" href="/articles/#society"><span class="kr-mega__t">경제·법</span><span class="kr-mega__d">비문학 개념어</span></a><a class="kr-mega__link" href="/articles/#science"><span class="kr-mega__t">과학 어원</span><span class="kr-mega__d">용어의 뿌리</span></a><a class="kr-mega__link" href="/articles/#math"><span class="kr-mega__t">수학 개념</span><span class="kr-mega__d">공식의 탄생</span></a><a class="kr-mega__link" href="/articles/#literacy"><span class="kr-mega__t">문해력</span><span class="kr-mega__d">180초 지문 해설</span></a><a class="kr-mega__link" href="/articles/#books"><span class="kr-mega__t">책으로 읽는 심화</span><span class="kr-mega__d">초미비니 노트</span></a></div><div class="kr-mega__foot"><span>어원과 원리로 읽는 해설 48편</span><a href="/articles/">전체 칼럼 보기 →</a></div></div>
+</li>
+</ul></nav>
+<div class="kr-head__end">
+<a class="kr-head__cta" href="/special/mbti/">학습 성향 진단 <span>→</span></a>
+<button class="kr-burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="kr-drawer"><span></span><span></span></button>
+</div>
+</div></header>
+<div class="kr-drawer" id="kr-drawer" data-open="false" hidden aria-label="모바일 메뉴"><div class="kr-drawer__head"><a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a><button class="kr-drawer__close" type="button" aria-label="메뉴 닫기">✕</button></div><nav class="kr-drawer__body" aria-label="전체 메뉴"><a class="kr-dr__plain" href="/" aria-current="page">홈</a><details class="kr-dr__grp"><summary>국어·어휘</summary><div class="kr-dr__list"><a href="/lang/hanja/"><b>한자 뿌리</b><small>부수와 결합 원리 · 8급~1급</small></a><a href="/lang/saja/"><b>사자성어 뿌리</b><small>고사 유래로 익히는 수능 성어</small></a><a href="/lang/sokdam/"><b>속담 뿌리</b><small>속담 500 · 장면·예문·대화</small></a><a href="/lang/korean-grammar/"><b>국어 문법 & 맞춤법</b><small>문법 용어 200 · 맞춤법 20</small></a><a href="/lang/literature/"><b>문학 개념어</b><small>수능 문학 개념어 200</small></a><a href="/lang/classic-vocab/"><b>고전 어휘</b><small>옛말 100 · 고전 한자어 200</small></a></div></details><details class="kr-dr__grp"><summary>영어</summary><div class="kr-dr__list"><a href="/lang/voca/"><b>VocaRoot</b><small>접두사·어근·접미사 · 영단어 1,200</small></a><a href="/lang/inevitable-800/"><b>이네비터블 800</b><small>수능 필수 영단어 800 · 20일</small></a><a href="/lang/ask-english/"><b>영문에게 물어봐</b><small>수능 어법 29번 · 6장 · 18문항</small></a></div></details><details class="kr-dr__grp"><summary>수학</summary><div class="kr-dr__list"><a href="/math/ask/"><b>수학에게 물어봐</b><small>고교 5과목 · 핵심 개념 61개</small></a><a href="/math/concept/"><b>공식의 뿌리</b><small>미적분·함수가 태어난 이야기</small></a></div></details><details class="kr-dr__grp"><summary>탐구·특화</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">사회·과학</p><a href="/explore/society/"><b>비문학 스캐너</b><small>경제·법 개념어로 읽는 지문</small></a><a href="/explore/science/"><b>과학 용어의 뿌리</b><small>어원으로 푸는 물리·화학·생명</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">문해력</p><a href="/special/180s-literacy/"><b>180초 숏폼 문해력</b><small>3분 타임어택 독해 훈련</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">학습 도구</p><a href="/special/mbti/"><b>학습 성향 진단</b><small>12문항으로 맞춤 코스 진단</small></a><a href="/special/audio/"><b>ASMR 오디오 단어장</b><small>백색소음과 듣는 단어 스크립트</small></a></div></details><details class="kr-dr__grp"><summary>지식 칼럼</summary><div class="kr-dr__list"><a href="/articles/"><b>칼럼 전체</b><small>어원·원리 해설 48편</small></a><a href="/articles/#voca"><b>영어 어원</b><small>VocaRoot 심화 해설</small></a><a href="/articles/#hanja"><b>한자 부수</b><small>부수로 읽는 한자</small></a><a href="/articles/#saja"><b>사자성어</b><small>고사와 구조</small></a><a href="/articles/#sokdam"><b>속담</b><small>말의 무게</small></a><a href="/articles/#grammar"><b>맞춤법·문법</b><small>헷갈리는 표기 정리</small></a><a href="/articles/#society"><b>경제·법</b><small>비문학 개념어</small></a><a href="/articles/#science"><b>과학 어원</b><small>용어의 뿌리</small></a><a href="/articles/#math"><b>수학 개념</b><small>공식의 탄생</small></a><a href="/articles/#literacy"><b>문해력</b><small>180초 지문 해설</small></a><a href="/articles/#books"><b>책으로 읽는 심화</b><small>초미비니 노트</small></a></div></details><a class="kr-dr__plain" href="/about.html">소개</a><a class="kr-dr__cta" href="/special/mbti/">오늘의 학습 코스 진단 →</a><div class="kr-dr__meta"><a href="/terms.html">이용약관</a><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a></div></nav></div>
+<div class="kr-scrim" id="kr-scrim" data-open="false" hidden></div>
+<!--KR:SHELL:END-->
 
-<nav class="kr-nav" aria-label="주요 메뉴">
-  <div class="kr-nav__inner">
-    <a class="kr-logo" href="index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
-    <div class="kr-nav__links">
-      <a href="index.html" aria-current="page">홈</a>
-      <a href="articles/index.html">지식 칼럼</a>
-      <a href="about.html">소개</a>
-      <a href="contact.html">문의</a>
+<main id="kr-main">
+
+<section class="kr-hero2">
+  <div class="kr-hero2__in">
+    <div class="kr-hero2__row">
+      <div class="kr-hero2__col">
+        <p class="kr-hero2__eyebrow">무료 학습 포털 · 회원가입 없이</p>
+        <h1>암기하지 마세요,<br><em>뿌리</em>부터 이해하세요.</h1>
+        <p class="kr-hero2__lead">국어·영어·한자·수학·사회·과학을 어원과 원리로 풀어 주는 지식 포털입니다. 하루 20개, 3분, 180초 — 부담 없는 단위로 개념의 뿌리까지 내려갑니다.</p>
+        <div class="kr-hero2__acts">
+          <a class="kr-btn2" href="/lang/voca/">학습 시작하기 <span class="kr-btn2__arrow" aria-hidden="true">→</span></a>
+          <a class="kr-btn2 kr-btn2--ghost" href="/articles/">지식 칼럼 읽기</a>
+        </div>
+        <ul class="kr-hero2__meta">
+          <li><b>15</b>학습 모듈</li>
+          <li><b>48</b>해설 칼럼</li>
+          <li><b>무료</b>회원가입·결제 없음</li>
+        </ul>
+      </div>
+      <aside class="kr-hero2__card" aria-label="처음 방문자를 위한 안내">
+        <h2>이렇게 시작하세요</h2>
+        <ol>
+          <li>오늘 볼 과목을 위 메뉴에서 고릅니다.</li>
+          <li>하루 분량(20개·40단어·3분)만 학습합니다.</li>
+          <li>확인 퀴즈로 기억을 점검합니다.</li>
+          <li>더 깊이 읽고 싶으면 칼럼으로 이어집니다.</li>
+        </ol>
+        <a href="/special/mbti/">내 성향에 맞는 코스 진단 →</a>
+      </aside>
     </div>
   </div>
-</nav>
+</section>
 
-<header class="header">
-    <h1>지식뿌리</h1>
-    <p>암기하지 마세요, 뿌리부터 이해하세요.</p>
-</header>
+<div class="kr-shell">
 
-<main class="container">
-    
-    <section class="theme-lang" aria-labelledby="title-lang">
-        <h2 id="title-lang" class="section-title">
-            <span>📖 언어의 뿌리</span> <small>(국어/영어)</small>
-        </h2>
-        <div class="grid">
-            <a href="./lang/voca/index.html" class="card">
-                <span class="dot"></span>
-                <h3>VocaRoot</h3>
-                <p>접두사·어근·접미사 분해로 저절로 확장되는 마법의 영단어장</p>
-                <div class="tag">English</div>
-            </a>
-            <a href="./lang/hanja/index.html" class="card">
-                <span class="dot"></span>
-                <h3>한자 뿌리</h3>
-                <p>한자능력검정시험 8급~1급. 부수와 결합 원리로 파헤치는 한자의 뼈대</p>
-                <div class="tag">한자</div>
-            </a>
-            <a href="./lang/saja/index.html" class="card">
-                <span class="dot"></span>
-                <h3>사자성어 뿌리</h3>
-                <p>수능 국어 단골 1순위. 역사적 스토리로 각인되는 성어 사전</p>
-                <div class="tag">사자성어</div>
-            </a>
-            <a href="./lang/sokdam/index.html" class="card">
-                <span class="dot"></span>
-                <h3>속담 뿌리</h3>
-                <p>꼭 알아야 할 속담 500개. 장면·예문·대화로 익히는 하루 20개, 25일 완성</p>
-                <div class="tag">속담</div>
-            </a>
-            <a href="./lang/korean-grammar/index.html" class="card full">
-                <span class="dot"></span>
-                <h3>국어 문법 &amp; 맞춤법의 뿌리</h3>
-                <p>수능 문법 용어 200 + 헷갈리는 맞춤법 20 — 한자 풀이·예문·대화로 익히는 하루 20개</p>
-                <div class="tag">국어 문법·맞춤법</div>
-            </a>
-            <a href="./lang/literature/index.html" class="card">
-                <span class="dot"></span>
-                <h3>문학 개념어 노트</h3>
-                <p>수능 문학 개념어 200 — 작품 예시와 대화로 익히는 하루 20개, 10일</p>
-                <div class="tag">문학 개념어</div>
-            </a>
-            <a href="./lang/classic-vocab/index.html" class="card">
-                <span class="dot"></span>
-                <h3>고전 어휘 노트</h3>
-                <p>옛말 100 · 고전 한자어 200 — 작품 구절로 익히는 하루 20개, 15일</p>
-                <div class="tag">고전 어휘</div>
-            </a>
-            <a href="./lang/ask-english/index.html" class="card">
-                <span class="dot"></span>
-                <h3>영문에게 물어봐</h3>
-                <p>수능 어법 29번 — 비유·로직트리 3질문·기출 변형 퀴즈로 푸는 6장</p>
-                <div class="tag">어법</div>
-            </a>
-            <a href="./lang/inevitable-800/index.html" class="card full">
-                <span class="dot"></span>
-                <h3>이네비터블 800</h3>
-                <p>수능 필수 영단어 800 — 쪼개기·카톡 대화·기출 문장으로 익히는 하루 40단어, 20일</p>
-                <div class="tag">영단어</div>
-            </a>
+  <!-- 01 국어·어휘 -->
+  <section class="kr-sec" data-accent="kor" aria-labelledby="sec-kor">
+    <div class="kr-sec__head">
+      <div class="kr-sec__title">
+        <span class="kr-sec__no">01</span>
+        <div>
+          <h2 id="sec-kor">국어·어휘</h2>
+          <p class="kr-sec__desc">부수·고사·장면으로 익히는 국어의 뼈대</p>
         </div>
-    </section>
+      </div>
+      <a class="kr-sec__more" href="/lang/hanja/">한자부터 시작하기 →</a>
+    </div>
+    <div class="kr-tiles">
+      <a class="kr-tile" href="/lang/hanja/">
+        <span class="kr-tile__k">한자 8급~1급</span>
+        <h3 class="kr-tile__t">한자 뿌리</h3>
+        <p class="kr-tile__d">부수와 결합 원리로 파헤치는 한자의 뼈대. 급수별 카드와 퀴즈.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/lang/saja/">
+        <span class="kr-tile__k">수능 국어 단골</span>
+        <h3 class="kr-tile__t">사자성어 뿌리</h3>
+        <p class="kr-tile__d">역사적 스토리로 각인되는 성어 사전. 네 글자의 구조까지 함께 읽습니다.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/lang/sokdam/">
+        <span class="kr-tile__k">속담 500</span>
+        <h3 class="kr-tile__t">속담 뿌리</h3>
+        <p class="kr-tile__d">장면·예문·대화로 익히는 하루 20개, 25일 완성.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/lang/korean-grammar/">
+        <span class="kr-tile__k">문법 200 · 맞춤법 20</span>
+        <h3 class="kr-tile__t">국어 문법 &amp; 맞춤법</h3>
+        <p class="kr-tile__d">수능 문법 용어 200과 헷갈리는 맞춤법 20을 한자 풀이·예문·대화로.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/lang/literature/">
+        <span class="kr-tile__k">문학 개념어 200</span>
+        <h3 class="kr-tile__t">문학 개념어 노트</h3>
+        <p class="kr-tile__d">작품 예시와 대화로 익히는 하루 20개, 10일.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/lang/classic-vocab/">
+        <span class="kr-tile__k">옛말 100 · 한자어 200</span>
+        <h3 class="kr-tile__t">고전 어휘 노트</h3>
+        <p class="kr-tile__d">작품 구절로 익히는 고전 어휘. 옛 표기와 오늘의 뜻을 나란히.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+    </div>
+  </section>
 
-    <section class="theme-soc" aria-labelledby="title-soc">
-        <h2 id="title-soc" class="section-title">
-            <span>🔬 탐구의 뿌리</span> <small>(사회/과학)</small>
-        </h2>
-        <div class="grid">
-            <a href="./explore/society/index.html" class="card">
-                <span class="dot"></span>
-                <h3>비문학 스캐너 (경제/법)</h3>
-                <p>수능 독해력 수직 상승. 금리, 환율, 기회비용 등 필수 개념어 분석</p>
-                <div class="tag">Society</div>
-            </a>
-            <a href="./explore/science/index.html" class="card">
-                <span class="dot"></span>
-                <h3>과학 용어의 뿌리</h3>
-                <p>엔트로피, 미토콘드리아? 어원으로 쉽게 풀어보는 물리/화학/생명</p>
-                <div class="tag">Science</div>
-            </a>
+  <!-- 02 영어 -->
+  <section class="kr-sec" data-accent="eng" aria-labelledby="sec-eng">
+    <div class="kr-sec__head">
+      <div class="kr-sec__title">
+        <span class="kr-sec__no">02</span>
+        <div>
+          <h2 id="sec-eng">영어</h2>
+          <p class="kr-sec__desc">어근으로 단어를 쪼개고, 로직으로 어법을 읽습니다</p>
         </div>
-    </section>
+      </div>
+      <a class="kr-sec__more" href="/lang/voca/">VocaRoot →</a>
+    </div>
+    <div class="kr-tiles">
+      <a class="kr-tile" href="/lang/voca/">
+        <span class="kr-tile__k">영단어 1,200</span>
+        <h3 class="kr-tile__t">VocaRoot</h3>
+        <p class="kr-tile__d">접두사·어근·접미사 분해로 저절로 확장되는 영단어장. 어원별 카드와 테스트.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/lang/inevitable-800/">
+        <span class="kr-tile__k">수능 필수 800</span>
+        <h3 class="kr-tile__t">이네비터블 800</h3>
+        <p class="kr-tile__d">쪼개기·카톡 대화·기출 문장으로 익히는 하루 40단어, 20일.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/lang/ask-english/">
+        <span class="kr-tile__k">수능 어법 29번</span>
+        <h3 class="kr-tile__t">영문에게 물어봐</h3>
+        <p class="kr-tile__d">비유·로직트리 3질문·기출 변형 퀴즈로 푸는 6장.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+    </div>
+  </section>
 
-    <section class="theme-math" aria-labelledby="title-math">
-        <h2 id="title-math" class="section-title">
-            <span>📐 논리의 뿌리</span> <small>(수학)</small>
-        </h2>
-        <div class="grid">
-            <a href="./math/ask/index.html" class="card">
-                <span class="dot"></span>
-                <h3>수학에게 물어봐 (고교 5과목)</h3>
-                <p>공통수학1·공통수학2·대수·확률과 통계·미적분Ⅰ 핵심 개념 61개. 왜 필요한지부터 확인 퀴즈까지</p>
-                <div class="tag">5 Courses</div>
-            </a>
-            <a href="./math/concept/index.html" class="card">
-                <span class="dot"></span>
-                <h3>공식의 뿌리 (미적분/함수)</h3>
-                <p>문제 풀이는 그만! 미분은 도대체 왜 만들었을까? 상위권 도약을 위한 수학 개념 탄생 스토리</p>
-                <div class="tag">Math Concept</div>
-            </a>
+  <!-- 03 수학 -->
+  <section class="kr-sec" data-accent="math" aria-labelledby="sec-math">
+    <div class="kr-sec__head">
+      <div class="kr-sec__title">
+        <span class="kr-sec__no">03</span>
+        <div>
+          <h2 id="sec-math">수학</h2>
+          <p class="kr-sec__desc">공식이 태어난 이유부터 확인 퀴즈까지</p>
         </div>
-    </section>
+      </div>
+      <a class="kr-sec__more" href="/math/ask/">수학에게 물어봐 →</a>
+    </div>
+    <div class="kr-tiles kr-tiles--2">
+      <a class="kr-tile" href="/math/ask/">
+        <span class="kr-tile__k">고교 5과목 · 개념 61</span>
+        <h3 class="kr-tile__t">수학에게 물어봐</h3>
+        <p class="kr-tile__d">공통수학1·2, 대수, 확률과 통계, 미적분Ⅰ의 핵심 개념을 ‘왜 필요할까 → 왜 성립할까 → 어디에 쓰나’ 순서로.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/math/concept/">
+        <span class="kr-tile__k">미적분·함수</span>
+        <h3 class="kr-tile__t">공식의 뿌리</h3>
+        <p class="kr-tile__d">문제 풀이는 그만. 미분은 왜 만들었을까 — 개념 탄생 스토리로 상위권 도약.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+    </div>
+  </section>
 
-    <section class="theme-spec" aria-labelledby="title-spec">
-        <h2 id="title-spec" class="section-title">
-            <span>⚡ 특화 학습 모듈</span>
-        </h2>
-        <div class="grid">
-            <a href="./special/180s-literacy/index.html" class="card">
-                <span class="dot"></span>
-                <h3>🔥 180초 숏폼 문해력</h3>
-                <p>전 과목 비문학 지문을 3분 컷으로! 스와이프하며 돌파하는 타임어택</p>
-                <div class="tag">Time Attack</div>
-            </a>
-            <a href="./special/mbti/index.html" class="card">
-                <span class="dot"></span>
-                <h3>MBTI 학습 큐레이션</h3>
-                <p>내 성향에 맞는 학습법은? 12문항 테스트로 오늘의 맞춤 코스 진단</p>
-                <div class="tag">Personalized</div>
-            </a>
-            <a href="./special/audio/index.html" class="card full">
-                <span class="dot"></span>
-                <h3>🎧 ASMR 오디오 단어장</h3>
-                <p>화면을 끄고 편안하게. 수면 전이나 등교길에 백색소음과 함께 듣는 앰비언트 스크립트</p>
-                <div class="tag">Audio Learn</div>
-            </a>
+  <!-- 04 탐구·특화 -->
+  <section class="kr-sec" data-accent="exp" aria-labelledby="sec-exp">
+    <div class="kr-sec__head">
+      <div class="kr-sec__title">
+        <span class="kr-sec__no">04</span>
+        <div>
+          <h2 id="sec-exp">탐구·특화</h2>
+          <p class="kr-sec__desc">지문을 꿰는 힘, 그리고 내게 맞는 학습 도구</p>
         </div>
-    </section>
+      </div>
+      <a class="kr-sec__more" href="/explore/society/">비문학 스캐너 →</a>
+    </div>
 
-    <section class="theme-lang" aria-labelledby="title-column">
-        <h2 id="title-column" class="section-title">
-            <span>📚 지식 칼럼</span> <small>(어원·원리 해설)</small>
-        </h2>
-        <div class="grid">
-            <a href="./articles/voca-spect-root.html" class="card">
-                <span class="dot"></span>
-                <h3>spec·spect 하나로 영단어 열 개</h3>
-                <p>“보다” 어근이 respect, inspect, expect로 갈라지는 원리</p>
-                <div class="tag">어원</div>
-            </a>
-            <a href="./articles/sokdam-words-weight.html" class="card">
-                <span class="dot"></span>
-                <h3>말의 무게 — 말조심 속담 20</h3>
-                <p>낮말은 새가 듣고 밤말은 쥐가 듣는다에서 배우는 대화의 기술</p>
-                <div class="tag">속담</div>
-            </a>
-            <a href="./articles/society-opportunity-cost.html" class="card full">
-                <span class="dot"></span>
-                <h3>기회비용·매몰비용·한계효용 — 선택의 세 렌즈</h3>
-                <p>비문학 경제 지문이 쉬워지는 기본 개념 세 가지를 한자 어원과 함께 정리</p>
-                <div class="tag">경제</div>
-            </a>
+    <p class="kr-group-label">사회·과학</p>
+    <div class="kr-tiles kr-tiles--2">
+      <a class="kr-tile" href="/explore/society/">
+        <span class="kr-tile__k">경제·법</span>
+        <h3 class="kr-tile__t">비문학 스캐너</h3>
+        <p class="kr-tile__d">금리, 환율, 기회비용 등 수능·내신 필수 개념어를 어원과 사례로 분석합니다.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+      <a class="kr-tile" href="/explore/science/">
+        <span class="kr-tile__k">물리·화학·생명</span>
+        <h3 class="kr-tile__t">과학 용어의 뿌리</h3>
+        <p class="kr-tile__d">엔트로피, 미토콘드리아 — 어원으로 쉽게 풀어보는 과학 용어.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+    </div>
+
+    <p class="kr-group-label">문해력</p>
+    <div class="kr-tiles kr-tiles--1">
+      <a class="kr-tile" href="/special/180s-literacy/">
+        <span class="kr-tile__k">3분 타임어택</span>
+        <h3 class="kr-tile__t">180초 숏폼 문해력</h3>
+        <p class="kr-tile__d">전 과목 비문학 지문을 3분 컷으로. 스와이프하며 돌파하는 독해 훈련.</p>
+        <span class="kr-tile__go">학습하기 →</span>
+      </a>
+    </div>
+
+    <p class="kr-group-label">학습 도구</p>
+    <div class="kr-tiles kr-tiles--2">
+      <a class="kr-tile" href="/special/mbti/">
+        <span class="kr-tile__k">12문항</span>
+        <h3 class="kr-tile__t">학습 성향 진단</h3>
+        <p class="kr-tile__d">내 성향에 맞는 학습법은? 12문항 테스트로 오늘의 맞춤 코스를 진단합니다.</p>
+        <span class="kr-tile__go">진단하기 →</span>
+      </a>
+      <a class="kr-tile" href="/special/audio/">
+        <span class="kr-tile__k">백색소음</span>
+        <h3 class="kr-tile__t">ASMR 오디오 단어장</h3>
+        <p class="kr-tile__d">화면을 끄고 편안하게. 수면 전이나 등굣길에 듣는 앰비언트 스크립트.</p>
+        <span class="kr-tile__go">듣기 →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 05 지식 칼럼 -->
+  <section class="kr-sec" data-accent="col" aria-labelledby="sec-col">
+    <div class="kr-sec__head">
+      <div class="kr-sec__title">
+        <span class="kr-sec__no">05</span>
+        <div>
+          <h2 id="sec-col">지식 칼럼</h2>
+          <p class="kr-sec__desc">어원과 원리로 개념을 글로 읽는 48편</p>
         </div>
-        <p style="text-align:center; margin-top: 18px;">
-            <a href="./articles/index.html" style="color:#00d2d3; font-weight:800; text-decoration:none;">전체 칼럼 보기 →</a>
-        </p>
-    </section>
+      </div>
+      <a class="kr-sec__more" href="/articles/">전체 칼럼 보기 →</a>
+    </div>
+    <div class="kr-cards">
+      <a class="kr-post" href="/articles/voca-spect-root.html">
+        <span class="kr-post__k">영어 어원 · VocaRoot</span>
+        <h3>spec·spect 하나로 영단어 열 개를 얻는 법</h3>
+        <p>respect, inspect, expect는 모두 라틴어 specere(보다)에서 나왔습니다. 접두사가 방향을 정하는 원리.</p>
+        <span class="kr-post__meta"><span>5분</span><span>·</span><span>2,287자</span></span>
+      </a>
+      <a class="kr-post" href="/articles/sokdam-words-weight.html">
+        <span class="kr-post__k">속담</span>
+        <h3>말의 무게 — 말조심 속담 20</h3>
+        <p>낮말은 새가 듣고 밤말은 쥐가 듣는다에서 배우는 대화의 기술.</p>
+        <span class="kr-post__meta"><span>속담 500</span><span>·</span><span>해설</span></span>
+      </a>
+      <a class="kr-post" href="/articles/society-opportunity-cost.html">
+        <span class="kr-post__k">경제·법</span>
+        <h3>기회비용·매몰비용·한계효용 — 선택의 세 렌즈</h3>
+        <p>비문학 경제 지문이 쉬워지는 기본 개념 세 가지를 한자 어원과 함께 정리.</p>
+        <span class="kr-post__meta"><span>비문학</span><span>·</span><span>어원</span></span>
+      </a>
+    </div>
 
+    <div class="kr-close">
+      <div>
+        <h2>무엇부터 볼지 모르겠다면</h2>
+        <p>12문항 진단으로 지금 상태에 맞는 학습 순서를 안내합니다.</p>
+      </div>
+      <a class="kr-btn2" href="/special/mbti/">학습 성향 진단하기 <span class="kr-btn2__arrow" aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+</div>
 </main>
 
-<footer class="footer">
-    <div style="margin-bottom: 20px;">
-        <a href="https://hits.sh/chomibinine.github.io/knowledgeroot/" target="_blank" aria-label="방문자 통계 보기">
-            <img alt="카운터" src="https://hits.sh/chomibinine.github.io/knowledgeroot.svg?view=today-total&label=VISITORS&color=00d2d3&labelColor=0a0b10" />
-        </a>
-    </div>
-    <div style="margin-bottom: 15px;">
-        <a href="about.html">소개</a> |
-        <a href="terms.html">이용약관</a> |
-        <a href="privacy.html">개인정보처리방침</a> |
-        <a href="contact.html">문의</a>
-    </div>
-    <p style="max-width:640px;margin:8px auto 0;font-size:0.78rem;line-height:1.7;color:#5d6673;">지식뿌리는 어원과 원리로 개념을 풀어 주는 무료 학습 포털입니다. 학습 기록은 사용자의 브라우저에만 저장됩니다. 문의: chomibinine@gmail.com</p>
-    © <span id="footer-year"></span> 지식뿌리 (Knowledge Root)
+<!--KR:FOOT:START-->
+<footer class="kr-foot">
+<div class="kr-foot__in">
+<div class="kr-foot__brand">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<p class="kr-foot__tag">암기하지 마세요, 뿌리부터 이해하세요. 국어·영어·한자·수학·사회·과학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다.</p>
+<p class="kr-foot__mail">콘텐츠 제보·문의 <a href="mailto:chomibinine@gmail.com">chomibinine@gmail.com</a></p>
+</div>
+<nav class="kr-foot__cols" aria-label="사이트 안내">
+<div><h2>국어·어휘</h2><ul>
+<li><a href="/lang/hanja/">한자 뿌리</a></li>
+<li><a href="/lang/saja/">사자성어 뿌리</a></li>
+<li><a href="/lang/sokdam/">속담 뿌리</a></li>
+<li><a href="/lang/korean-grammar/">국어 문법 & 맞춤법</a></li>
+<li><a href="/lang/literature/">문학 개념어</a></li>
+<li><a href="/lang/classic-vocab/">고전 어휘</a></li>
+</ul></div>
+<div><h2>영어·수학·탐구</h2><ul>
+<li><a href="/lang/voca/">VocaRoot</a></li>
+<li><a href="/lang/inevitable-800/">이네비터블 800</a></li>
+<li><a href="/lang/ask-english/">영문에게 물어봐</a></li>
+<li><a href="/math/ask/">수학에게 물어봐</a></li>
+<li><a href="/math/concept/">공식의 뿌리</a></li>
+<li><a href="/explore/society/">비문학 스캐너</a></li>
+<li><a href="/explore/science/">과학 용어의 뿌리</a></li>
+<li><a href="/special/180s-literacy/">180초 문해력</a></li>
+</ul></div>
+<div><h2>칼럼·사이트</h2><ul>
+<li><a href="/articles/">지식 칼럼 48편</a></li>
+<li><a href="/special/mbti/">학습 성향 진단</a></li>
+<li><a href="/special/audio/">오디오 단어장</a></li>
+<li><a href="/about.html">소개</a></li>
+<li><a href="/terms.html">이용약관</a></li>
+<li><a href="/privacy.html">개인정보처리방침</a></li>
+<li><a href="/contact.html">문의</a></li>
+</ul></div>
+</nav>
+</div>
+<div class="kr-foot__bar">
+<p>© 2026 지식뿌리 (Knowledge Root). 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+<a class="kr-foot__counter" href="https://hits.sh/chomibinine.github.io/knowledgeroot/" target="_blank" rel="noopener" aria-label="방문자 통계 보기"><img alt="방문자 수" src="https://hits.sh/chomibinine.github.io/knowledgeroot.svg?view=today-total&label=VISITORS&color=14161a&labelColor=F4F0E7" loading="lazy"></a>
+</div>
 </footer>
-
-<script>
-    document.getElementById('footer-year').innerText = new Date().getFullYear();
-</script>
-
+<!--KR:FOOT:END-->
 </body>
 </html>

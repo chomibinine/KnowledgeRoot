@@ -16,159 +16,192 @@
 <meta property="og:url" content="https://knowledge-root.vercel.app/math/ask/index.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../assets/site.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"CollectionPage","name":"수학에게 물어봐 — 고교 수학 5과목","description":"공통수학1·공통수학2·대수·확률과 통계·미적분Ⅰ의 핵심 개념 61개를 개념·원리·활용 순서로 정리한 학습 페이지입니다.","inLanguage":"ko","url":"https://knowledge-root.vercel.app/math/ask/index.html","isPartOf":{"@type":"WebSite","name":"지식뿌리","url":"https://knowledge-root.vercel.app/"}}
 </script>
 <style>
-  :root { --ask-accent: #f1c40f; --ask-soft: rgba(241, 196, 15, 0.12); --ask-line: rgba(241, 196, 15, 0.28); }
+  :root { --ask-accent: var(--kr-math); --ask-soft: var(--kr-math-soft); --ask-line: #DCD2B7; }
 
-  .ask-wrap { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padding: 0 20px 72px; }
+  .ask-wrap { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padding: 0 26px 80px; }
 
-  .ask-hero { padding: 56px 0 26px; text-align: center; }
-  .ask-hero h1 { margin: 0 0 12px; font-size: 2.3rem; line-height: 1.28; font-weight: 900; letter-spacing: -1.2px;
-    background: linear-gradient(180deg, #fff 0%, #d8d2ab 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-  .ask-hero p { margin: 0 auto; max-width: 640px; color: var(--kr-muted); font-size: 1rem; }
-  .ask-hero__meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
-  .ask-hero__meta span { font-size: 0.76rem; font-weight: 700; color: #d9cf94; background: var(--ask-soft);
+  .ask-hero { padding: 52px 0 24px; text-align: center; }
+  .ask-hero h1 { margin: 0 0 14px; font-family: var(--kr-serif); font-size: clamp(1.9rem, 4vw, 2.5rem);
+    line-height: 1.3; font-weight: 700; letter-spacing: -.035em; color: var(--kr-ink); }
+  .ask-hero p { margin: 0 auto; max-width: 640px; color: var(--kr-muted); font-size: 1rem; line-height: 1.8; }
+  .ask-hero__meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 20px; }
+  .ask-hero__meta span { font-size: .76rem; font-weight: 700; color: #6B5620; background: var(--ask-soft);
     border: 1px solid var(--ask-line); padding: 5px 12px; border-radius: 999px; }
 
-  .ask-tabs { display: flex; gap: 6px; padding: 6px; margin: 8px 0 26px; overflow-x: auto; -webkit-overflow-scrolling: touch;
-    background: rgba(255,255,255,0.035); border: 1px solid var(--kr-border); border-radius: 999px; scrollbar-width: none; }
+  .ask-tabs { display: flex; gap: 4px; padding: 5px; margin: 10px 0 26px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    background: var(--kr-surface); border: 1px solid var(--kr-line); border-radius: 999px; scrollbar-width: none; }
   .ask-tabs::-webkit-scrollbar { display: none; }
   .ask-tab { flex: 1 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap;
-    padding: 11px 16px; border: 0; border-radius: 999px; background: transparent; cursor: pointer;
-    color: var(--kr-muted); font-family: inherit; font-size: 0.92rem; font-weight: 800; letter-spacing: -0.3px;
+    padding: 10px 15px; border: 0; border-radius: 999px; background: transparent; cursor: pointer;
+    color: var(--kr-muted); font-family: inherit; font-size: .9rem; font-weight: 700; letter-spacing: -.02em;
     transition: background .2s, color .2s; }
-  .ask-tab:hover { color: #fff; background: rgba(255,255,255,0.05); }
-  .ask-tab.is-active { background: var(--ask-accent); color: #17140a; box-shadow: 0 8px 24px -12px rgba(241,196,15,0.9); }
-  .ask-tab__count { font-size: 0.72rem; font-weight: 900; padding: 1px 7px; border-radius: 999px;
-    background: rgba(255,255,255,0.12); color: inherit; }
-  .ask-tab.is-active .ask-tab__count { background: rgba(0,0,0,0.16); }
+  .ask-tab:hover { color: var(--kr-ink); background: var(--kr-paper-2); }
+  .ask-tab.is-active { background: var(--kr-ink); color: #FBF7EE; }
+  .ask-tab__count { font-size: .7rem; font-weight: 800; padding: 1px 7px; border-radius: 999px;
+    background: var(--kr-paper-2); color: inherit; }
+  .ask-tab.is-active .ask-tab__count { background: rgba(255, 255, 255, .16); }
 
   .ask-panel { display: none; }
   .ask-panel.is-active { display: block; animation: askFade .28s ease both; }
   @keyframes askFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
   .ask-panel__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap;
-    padding: 20px 22px; margin-bottom: 18px; background: var(--kr-surface); border: 1px solid var(--kr-border); border-radius: 20px; }
-  .ask-panel__book { margin: 0 0 4px; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.6px; color: #b9ae74; text-transform: uppercase; }
-  .ask-panel__title { margin: 0 0 6px; font-size: 1.5rem; font-weight: 900; letter-spacing: -0.6px; }
-  .ask-panel__tag { margin: 0; color: var(--kr-muted); font-size: 0.9rem; }
-  .ask-quiz-btn { flex: 0 0 auto; padding: 12px 20px; border: 0; border-radius: 999px; cursor: pointer;
-    background: var(--ask-accent); color: #17140a; font-family: inherit; font-size: 0.9rem; font-weight: 900; }
-  .ask-quiz-btn:hover { filter: brightness(1.06); }
+    padding: 20px 22px; margin-bottom: 16px; background: var(--kr-surface); border: 1px solid var(--kr-line);
+    border-radius: var(--kr-r-lg); }
+  .ask-panel__book { margin: 0 0 5px; font-size: .7rem; font-weight: 800; letter-spacing: .12em; color: #8A7333; text-transform: uppercase; }
+  .ask-panel__title { margin: 0 0 6px; font-family: var(--kr-serif); font-size: 1.42rem; font-weight: 700;
+    letter-spacing: -.03em; color: var(--kr-ink); }
+  .ask-panel__tag { margin: 0; color: var(--kr-muted); font-size: .9rem; }
+  .ask-quiz-btn { flex: 0 0 auto; padding: 11px 20px; border: 1px solid var(--kr-ink); border-radius: 999px; cursor: pointer;
+    background: var(--kr-ink); color: #FBF7EE; font-family: inherit; font-size: .86rem; font-weight: 700;
+    transition: transform .18s, box-shadow .2s; }
+  .ask-quiz-btn:hover { transform: translateY(-1px); box-shadow: 0 14px 26px -18px rgba(20, 22, 26, .8); }
 
-  .ask-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .ask-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
 
-  .ask-card { background: var(--kr-surface); border: 1px solid var(--kr-border); border-radius: 18px; overflow: hidden;
-    transition: border-color .22s, background .22s; }
-  .ask-card:hover { border-color: rgba(241,196,15,0.32); }
-  .ask-card[open] { background: var(--kr-surface-2); border-color: var(--ask-line); }
-  .ask-card__sum { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; cursor: pointer; list-style: none; }
+  .ask-card { background: var(--kr-surface); border: 1px solid var(--kr-line); border-radius: var(--kr-r-lg); overflow: hidden;
+    transition: border-color .22s, box-shadow .22s; }
+  .ask-card:hover { border-color: var(--kr-line-2); box-shadow: var(--kr-shadow); }
+  .ask-card[open] { border-color: var(--ask-line); }
+  .ask-card__sum { display: flex; gap: 14px; align-items: flex-start; padding: 17px 20px; cursor: pointer; list-style: none; }
   .ask-card__sum::-webkit-details-marker { display: none; }
-  .ask-card__no { flex: 0 0 auto; width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center;
-    border-radius: 10px; background: var(--ask-soft); border: 1px solid var(--ask-line); color: var(--ask-accent);
-    font-size: 0.8rem; font-weight: 900; margin-top: 1px; }
+  .ask-card__no { flex: 0 0 auto; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 8px; background: var(--ask-soft); border: 1px solid var(--ask-line); color: #6B5620;
+    font-size: .78rem; font-weight: 800; margin-top: 1px; }
   .ask-card__head { display: block; flex: 1 1 auto; min-width: 0; }
-  .ask-card__title { margin: 0 0 4px; font-size: 1.08rem; font-weight: 800; letter-spacing: -0.4px; line-height: 1.4; color: #fff; }
-  .ask-card__lead { display: block; color: var(--kr-muted); font-size: 0.87rem; line-height: 1.55; }
-  .ask-card__formula { display: inline-block; margin-top: 9px; padding: 5px 10px; border-radius: 8px;
-    background: rgba(241,196,15,0.08); border: 1px solid rgba(241,196,15,0.22); color: #f4d782;
-    font-family: "Times New Roman", Georgia, serif; font-style: normal; font-size: 0.9rem; line-height: 1.5;
+  .ask-card__title { margin: 0 0 4px; font-size: 1.05rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.45; color: var(--kr-ink); }
+  .ask-card__lead { display: block; color: var(--kr-muted); font-size: .86rem; line-height: 1.6; }
+  .ask-card__formula { display: inline-block; margin-top: 9px; padding: 5px 10px; border-radius: 7px;
+    background: var(--kr-paper-2); border: 1px solid var(--kr-line); color: #4A4227;
+    font-family: "Noto Serif KR", "Times New Roman", Georgia, serif; font-style: normal; font-size: .88rem; line-height: 1.55;
     overflow-wrap: anywhere; }
   .ask-card__toggle { flex: 0 0 auto; position: relative; width: 22px; height: 22px; margin-top: 6px; }
-  .ask-card__toggle::before, .ask-card__toggle::after { content: ''; position: absolute; background: #8b93a1; border-radius: 2px; transition: transform .2s; }
-  .ask-card__toggle::before { top: 10px; left: 4px; width: 14px; height: 2px; }
-  .ask-card__toggle::after { top: 4px; left: 10px; width: 2px; height: 14px; }
+  .ask-card__toggle::before, .ask-card__toggle::after { content: ''; position: absolute; background: #A9A398; border-radius: 2px; transition: transform .2s; }
+  .ask-card__toggle::before { top: 10px; left: 4px; width: 14px; height: 1.5px; }
+  .ask-card__toggle::after { top: 4px; left: 10px; width: 1.5px; height: 14px; }
   .ask-card[open] .ask-card__toggle::after { transform: scaleY(0); }
-  .ask-card__body { padding: 2px 20px 20px 68px; }
+  .ask-card__body { padding: 2px 20px 20px 66px; }
   .ask-card__block { margin-bottom: 14px; }
-  .ask-card__block h4 { margin: 0 0 5px; font-size: 0.76rem; font-weight: 900; letter-spacing: 0.4px; color: #b9ae74; }
-  .ask-card__block p { margin: 0; color: #d5dbe3; font-size: 0.94rem; line-height: 1.78; }
-  .ask-card__tip { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--ask-soft);
-    border: 1px solid rgba(241,196,15,0.2); color: #f3e6b0; font-size: 0.88rem; line-height: 1.6; }
-  .ask-card__tip strong { color: var(--ask-accent); margin-right: 6px; }
+  .ask-card__block h4 { margin: 0 0 5px; font-size: .72rem; font-weight: 800; letter-spacing: .1em; color: #8A7333; }
+  .ask-card__block p { margin: 0; color: var(--kr-body); font-size: .94rem; line-height: 1.82; }
+  .ask-card__tip { margin: 14px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--ask-soft);
+    border: 1px solid var(--ask-line); color: #4A4227; font-size: .87rem; line-height: 1.65; }
+  .ask-card__tip strong { color: #6B5620; margin-right: 6px; }
 
-  .ask-index { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--kr-border); }
-  .ask-index h2 { margin: 24px 0 6px; font-size: 1.24rem; font-weight: 900; letter-spacing: -0.5px; }
-  .ask-index__note { color: var(--kr-muted); font-size: 0.9rem; margin: 0 0 22px; }
+  .ask-index { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--kr-line); }
+  .ask-index h2 { margin: 24px 0 6px; font-family: var(--kr-serif); font-size: 1.22rem; font-weight: 700; letter-spacing: -.03em; color: var(--kr-ink); }
+  .ask-index__note { color: var(--kr-muted); font-size: .9rem; margin: 0 0 22px; }
   .ask-index__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px 26px; }
-  .ask-index__col h3 { margin: 0 0 10px; font-size: 1rem; font-weight: 900; color: #fff; }
-  .ask-index__col h3 small { font-size: 0.76rem; font-weight: 600; color: var(--kr-dim); margin-left: 4px; }
+  .ask-index__col h3 { margin: 0 0 10px; font-size: 1rem; font-weight: 800; color: var(--kr-ink); }
+  .ask-index__col h3 small { font-size: .76rem; font-weight: 600; color: var(--kr-faint); margin-left: 4px; }
   .ask-index__col ul { margin: 0; padding-left: 18px; }
-  .ask-index__col li { margin-bottom: 7px; color: #b8c0cc; font-size: 0.87rem; line-height: 1.6; }
-  .ask-index__col li strong { color: #eceff3; font-weight: 700; }
+  .ask-index__col li { margin-bottom: 7px; color: var(--kr-muted); font-size: .87rem; line-height: 1.6; }
+  .ask-index__col li strong { color: var(--kr-ink); font-weight: 700; }
+  .ask-index__col a { color: var(--kr-ink); text-decoration: none; border-bottom: 1px solid var(--kr-line-2); }
 
   /* 퀴즈 */
   .ask-quiz { position: fixed; inset: 0; z-index: 300; display: none; align-items: center; justify-content: center; padding: 18px;
-    background: rgba(6,7,11,0.9); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+    background: rgba(20, 22, 26, .42); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
   .ask-quiz.is-open { display: flex; }
   .ask-quiz__box { width: 100%; max-width: 620px; max-height: 90vh; overflow-y: auto; padding: 26px 24px 24px;
-    background: #0f1118; border: 1px solid var(--kr-border); border-radius: 24px; box-shadow: 0 30px 80px -30px #000; }
+    background: var(--kr-surface); border: 1px solid var(--kr-line); border-radius: var(--kr-r-xl);
+    box-shadow: 0 40px 90px -40px rgba(20, 22, 26, .55); }
   .ask-quiz__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-  .ask-quiz__label { font-size: 0.74rem; font-weight: 900; letter-spacing: 0.6px; color: #b9ae74; text-transform: uppercase; }
+  .ask-quiz__label { font-size: .7rem; font-weight: 800; letter-spacing: .12em; color: #8A7333; text-transform: uppercase; }
   .ask-quiz__close { border: 0; background: transparent; color: var(--kr-muted); font-size: 1.4rem; line-height: 1; cursor: pointer; padding: 2px 6px; }
-  .ask-quiz__bar { height: 4px; border-radius: 999px; background: rgba(255,255,255,0.08); overflow: hidden; margin-bottom: 20px; }
-  .ask-quiz__bar i { display: block; height: 100%; width: 0; background: var(--ask-accent); transition: width .3s; }
-  .ask-quiz__q { margin: 0 0 6px; font-size: 1.02rem; font-weight: 800; line-height: 1.55; color: #fff; }
-  .ask-quiz__prompt { margin: 0 0 18px; padding: 16px 18px; border-radius: 14px; background: var(--ask-soft);
-    border: 1px solid rgba(241,196,15,0.22); color: #f3e6b0; font-size: 0.95rem; line-height: 1.7; overflow-wrap: anywhere; }
+  .ask-quiz__bar { height: 3px; border-radius: 999px; background: var(--kr-paper-3); overflow: hidden; margin-bottom: 20px; }
+  .ask-quiz__bar i { display: block; height: 100%; width: 0; background: var(--kr-math); transition: width .3s; }
+  .ask-quiz__q { margin: 0 0 6px; font-size: 1.02rem; font-weight: 800; line-height: 1.6; color: var(--kr-ink); }
+  .ask-quiz__prompt { margin: 0 0 18px; padding: 16px 18px; border-radius: 12px; background: var(--ask-soft);
+    border: 1px solid var(--ask-line); color: #4A4227; font-size: .95rem; line-height: 1.75; overflow-wrap: anywhere; }
   .ask-quiz__opts { display: flex; flex-direction: column; gap: 9px; }
-  .ask-quiz__opt { text-align: left; padding: 14px 16px; border-radius: 13px; background: rgba(255,255,255,0.04);
-    border: 1px solid var(--kr-border); color: #e3e8ee; font-family: inherit; font-size: 0.95rem; font-weight: 700; cursor: pointer;
+  .ask-quiz__opt { text-align: left; padding: 13px 16px; border-radius: 11px; background: var(--kr-paper);
+    border: 1px solid var(--kr-line); color: var(--kr-body); font-family: inherit; font-size: .95rem; font-weight: 600; cursor: pointer;
     transition: background .18s, border-color .18s; }
-  .ask-quiz__opt:hover:not(:disabled) { background: rgba(255,255,255,0.08); border-color: rgba(241,196,15,0.35); }
-  .ask-quiz__opt.is-correct { background: rgba(46,204,113,0.16); border-color: #2ecc71; color: #b7f5cf; }
-  .ask-quiz__opt.is-wrong { background: rgba(231,76,60,0.16); border-color: #e74c3c; color: #ffc4bb; }
+  .ask-quiz__opt:hover:not(:disabled) { background: #fff; border-color: var(--kr-line-2); }
+  .ask-quiz__opt.is-correct { background: #EAF0EB; border-color: #4F7C63; color: #2F5A42; }
+  .ask-quiz__opt.is-wrong { background: #F8E9E6; border-color: #A9503F; color: #7E3325; }
   .ask-quiz__opt:disabled { cursor: default; }
-  .ask-quiz__feedback { margin: 16px 0 0; font-size: 0.9rem; line-height: 1.65; color: var(--kr-muted); min-height: 22px; }
-  .ask-quiz__feedback strong { color: #fff; }
-  .ask-quiz__next { margin-top: 16px; width: 100%; padding: 14px; border: 0; border-radius: 14px; cursor: pointer;
-    background: var(--ask-accent); color: #17140a; font-family: inherit; font-size: 0.96rem; font-weight: 900; display: none; }
+  .ask-quiz__feedback { margin: 16px 0 0; font-size: .9rem; line-height: 1.7; color: var(--kr-muted); min-height: 22px; }
+  .ask-quiz__feedback strong { color: var(--kr-ink); }
+  .ask-quiz__next { margin-top: 16px; width: 100%; padding: 14px; border: 1px solid var(--kr-ink); border-radius: 12px; cursor: pointer;
+    background: var(--kr-ink); color: #FBF7EE; font-family: inherit; font-size: .95rem; font-weight: 700; display: none; }
   .ask-quiz__next.is-show { display: block; }
   .ask-quiz__result { text-align: center; padding: 10px 0 4px; }
-  .ask-quiz__result .score { font-size: 3.2rem; font-weight: 900; color: var(--ask-accent); line-height: 1; }
+  .ask-quiz__result .score { font-family: var(--kr-serif); font-size: 3.1rem; font-weight: 700; color: var(--kr-math); line-height: 1; }
   .ask-quiz__result p { color: var(--kr-muted); margin: 10px 0 22px; }
   .ask-quiz__actions { display: flex; gap: 10px; }
-  .ask-quiz__actions button { flex: 1; padding: 14px; border-radius: 14px; font-family: inherit; font-weight: 900; cursor: pointer; font-size: 0.94rem; }
-  .ask-quiz__again { border: 0; background: var(--ask-accent); color: #17140a; }
-  .ask-quiz__quit { border: 1px solid var(--kr-border); background: transparent; color: #cfd6df; }
+  .ask-quiz__actions button { flex: 1; padding: 13px; border-radius: 12px; font-family: inherit; font-weight: 700; cursor: pointer; font-size: .92rem; }
+  .ask-quiz__again { border: 1px solid var(--kr-ink); background: var(--kr-ink); color: #FBF7EE; }
+  .ask-quiz__quit { border: 1px solid var(--kr-line-2); background: transparent; color: var(--kr-body); }
 
   @media (max-width: 640px) {
-    .ask-wrap { padding: 0 14px 56px; }
+    .ask-wrap { padding: 0 18px 56px; }
+    .ask-hero { padding: 34px 0 18px; }
     .ask-hero h1 { font-size: 1.72rem; }
     .ask-tabs { border-radius: 16px; }
-    .ask-tab { font-size: 0.86rem; padding: 10px 13px; }
+    .ask-tab { font-size: .84rem; padding: 9px 12px; }
     .ask-panel__head { padding: 16px 18px; }
-    .ask-quiz-btn { width: 100%; }
-    .ask-card__sum { padding: 15px 15px; gap: 11px; }
+    .ask-quiz-btn { width: 100%; text-align: center; }
+    .ask-card__sum { padding: 15px; gap: 11px; }
     .ask-card__body { padding: 2px 16px 18px 16px; }
     .ask-quiz__box { padding: 22px 18px 20px; }
   }
 
   /* 보기 버튼: 긴 보기도 잘리지 않고 전부 보이게 */
-  .ask-quiz__opt { height: auto; min-height: 48px; max-height: none; white-space: normal; word-break: keep-all; overflow-wrap: break-word; line-height: 1.45; padding: 12px 16px; }
+  .ask-quiz__opt { height: auto; min-height: 48px; max-height: none; white-space: normal; word-break: keep-all; overflow-wrap: break-word; line-height: 1.5; padding: 12px 16px; }
   .ask-quiz__box { -webkit-overflow-scrolling: touch; }
 </style>
+<link rel="stylesheet" href="/assets/css/theme.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/js/nav.js" defer></script>
 </head>
-<body class="kr">
+<body class="kr kr-module" data-kr="math-ask">
+<!--KR:SHELL:START-->
+<a class="kr-skip" href="#kr-main">본문으로 건너뛰기</a>
+<header class="kr-head" id="krHead">
+<div class="kr-head__in">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<nav class="kr-menu" aria-label="주요 메뉴"><ul>
+<li class="kr-mi"><a class="kr-mi__a" href="/">홈</a></li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-kor">국어·어휘<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-kor" role="group" aria-label="국어·어휘"><p class="kr-mega__eyebrow">국어·어휘</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/hanja/"><span class="kr-mega__t">한자 뿌리</span><span class="kr-mega__d">부수와 결합 원리 · 8급~1급</span></a><a class="kr-mega__link" href="/lang/saja/"><span class="kr-mega__t">사자성어 뿌리</span><span class="kr-mega__d">고사 유래로 익히는 수능 성어</span></a><a class="kr-mega__link" href="/lang/sokdam/"><span class="kr-mega__t">속담 뿌리</span><span class="kr-mega__d">속담 500 · 장면·예문·대화</span></a><a class="kr-mega__link" href="/lang/korean-grammar/"><span class="kr-mega__t">국어 문법 & 맞춤법</span><span class="kr-mega__d">문법 용어 200 · 맞춤법 20</span></a><a class="kr-mega__link" href="/lang/literature/"><span class="kr-mega__t">문학 개념어</span><span class="kr-mega__d">수능 문학 개념어 200</span></a><a class="kr-mega__link" href="/lang/classic-vocab/"><span class="kr-mega__t">고전 어휘</span><span class="kr-mega__d">옛말 100 · 고전 한자어 200</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-eng">영어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-eng" role="group" aria-label="영어"><p class="kr-mega__eyebrow">영어</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/voca/"><span class="kr-mega__t">VocaRoot</span><span class="kr-mega__d">접두사·어근·접미사 · 영단어 1,200</span></a><a class="kr-mega__link" href="/lang/inevitable-800/"><span class="kr-mega__t">이네비터블 800</span><span class="kr-mega__d">수능 필수 영단어 800 · 20일</span></a><a class="kr-mega__link" href="/lang/ask-english/"><span class="kr-mega__t">영문에게 물어봐</span><span class="kr-mega__d">수능 어법 29번 · 6장 · 18문항</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-math">수학<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-math" role="group" aria-label="수학"><p class="kr-mega__eyebrow">수학</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/math/ask/" aria-current="page"><span class="kr-mega__t">수학에게 물어봐</span><span class="kr-mega__d">고교 5과목 · 핵심 개념 61개</span></a><a class="kr-mega__link" href="/math/concept/"><span class="kr-mega__t">공식의 뿌리</span><span class="kr-mega__d">미적분·함수가 태어난 이야기</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-exp">탐구·특화<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-exp" role="group" aria-label="탐구·특화"><div class="kr-mega__group"><p class="kr-mega__gtitle">사회·과학</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/explore/society/"><span class="kr-mega__t">비문학 스캐너</span><span class="kr-mega__d">경제·법 개념어로 읽는 지문</span></a><a class="kr-mega__link" href="/explore/science/"><span class="kr-mega__t">과학 용어의 뿌리</span><span class="kr-mega__d">어원으로 푸는 물리·화학·생명</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">문해력</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/special/180s-literacy/"><span class="kr-mega__t">180초 숏폼 문해력</span><span class="kr-mega__d">3분 타임어택 독해 훈련</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">학습 도구</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/special/mbti/"><span class="kr-mega__t">학습 성향 진단</span><span class="kr-mega__d">12문항으로 맞춤 코스 진단</span></a><a class="kr-mega__link" href="/special/audio/"><span class="kr-mega__t">ASMR 오디오 단어장</span><span class="kr-mega__d">백색소음과 듣는 단어 스크립트</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-col">지식 칼럼<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-col" role="group" aria-label="지식 칼럼"><p class="kr-mega__eyebrow">지식 칼럼 · 주제</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/"><span class="kr-mega__t">칼럼 전체</span><span class="kr-mega__d">어원·원리 해설 48편</span></a><a class="kr-mega__link" href="/articles/#voca"><span class="kr-mega__t">영어 어원</span><span class="kr-mega__d">VocaRoot 심화 해설</span></a><a class="kr-mega__link" href="/articles/#hanja"><span class="kr-mega__t">한자 부수</span><span class="kr-mega__d">부수로 읽는 한자</span></a><a class="kr-mega__link" href="/articles/#saja"><span class="kr-mega__t">사자성어</span><span class="kr-mega__d">고사와 구조</span></a><a class="kr-mega__link" href="/articles/#sokdam"><span class="kr-mega__t">속담</span><span class="kr-mega__d">말의 무게</span></a><a class="kr-mega__link" href="/articles/#grammar"><span class="kr-mega__t">맞춤법·문법</span><span class="kr-mega__d">헷갈리는 표기 정리</span></a><a class="kr-mega__link" href="/articles/#society"><span class="kr-mega__t">경제·법</span><span class="kr-mega__d">비문학 개념어</span></a><a class="kr-mega__link" href="/articles/#science"><span class="kr-mega__t">과학 어원</span><span class="kr-mega__d">용어의 뿌리</span></a><a class="kr-mega__link" href="/articles/#math"><span class="kr-mega__t">수학 개념</span><span class="kr-mega__d">공식의 탄생</span></a><a class="kr-mega__link" href="/articles/#literacy"><span class="kr-mega__t">문해력</span><span class="kr-mega__d">180초 지문 해설</span></a><a class="kr-mega__link" href="/articles/#books"><span class="kr-mega__t">책으로 읽는 심화</span><span class="kr-mega__d">초미비니 노트</span></a></div><div class="kr-mega__foot"><span>어원과 원리로 읽는 해설 48편</span><a href="/articles/">전체 칼럼 보기 →</a></div></div>
+</li>
+</ul></nav>
+<div class="kr-head__end">
+<a class="kr-head__cta" href="/special/mbti/">학습 성향 진단 <span>→</span></a>
+<button class="kr-burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="kr-drawer"><span></span><span></span></button>
+</div>
+</div></header>
+<div class="kr-drawer" id="kr-drawer" data-open="false" hidden aria-label="모바일 메뉴"><div class="kr-drawer__head"><a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a><button class="kr-drawer__close" type="button" aria-label="메뉴 닫기">✕</button></div><nav class="kr-drawer__body" aria-label="전체 메뉴"><a class="kr-dr__plain" href="/">홈</a><details class="kr-dr__grp"><summary>국어·어휘</summary><div class="kr-dr__list"><a href="/lang/hanja/"><b>한자 뿌리</b><small>부수와 결합 원리 · 8급~1급</small></a><a href="/lang/saja/"><b>사자성어 뿌리</b><small>고사 유래로 익히는 수능 성어</small></a><a href="/lang/sokdam/"><b>속담 뿌리</b><small>속담 500 · 장면·예문·대화</small></a><a href="/lang/korean-grammar/"><b>국어 문법 & 맞춤법</b><small>문법 용어 200 · 맞춤법 20</small></a><a href="/lang/literature/"><b>문학 개념어</b><small>수능 문학 개념어 200</small></a><a href="/lang/classic-vocab/"><b>고전 어휘</b><small>옛말 100 · 고전 한자어 200</small></a></div></details><details class="kr-dr__grp"><summary>영어</summary><div class="kr-dr__list"><a href="/lang/voca/"><b>VocaRoot</b><small>접두사·어근·접미사 · 영단어 1,200</small></a><a href="/lang/inevitable-800/"><b>이네비터블 800</b><small>수능 필수 영단어 800 · 20일</small></a><a href="/lang/ask-english/"><b>영문에게 물어봐</b><small>수능 어법 29번 · 6장 · 18문항</small></a></div></details><details class="kr-dr__grp"><summary>수학</summary><div class="kr-dr__list"><a href="/math/ask/" aria-current="page"><b>수학에게 물어봐</b><small>고교 5과목 · 핵심 개념 61개</small></a><a href="/math/concept/"><b>공식의 뿌리</b><small>미적분·함수가 태어난 이야기</small></a></div></details><details class="kr-dr__grp"><summary>탐구·특화</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">사회·과학</p><a href="/explore/society/"><b>비문학 스캐너</b><small>경제·법 개념어로 읽는 지문</small></a><a href="/explore/science/"><b>과학 용어의 뿌리</b><small>어원으로 푸는 물리·화학·생명</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">문해력</p><a href="/special/180s-literacy/"><b>180초 숏폼 문해력</b><small>3분 타임어택 독해 훈련</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">학습 도구</p><a href="/special/mbti/"><b>학습 성향 진단</b><small>12문항으로 맞춤 코스 진단</small></a><a href="/special/audio/"><b>ASMR 오디오 단어장</b><small>백색소음과 듣는 단어 스크립트</small></a></div></details><details class="kr-dr__grp"><summary>지식 칼럼</summary><div class="kr-dr__list"><a href="/articles/"><b>칼럼 전체</b><small>어원·원리 해설 48편</small></a><a href="/articles/#voca"><b>영어 어원</b><small>VocaRoot 심화 해설</small></a><a href="/articles/#hanja"><b>한자 부수</b><small>부수로 읽는 한자</small></a><a href="/articles/#saja"><b>사자성어</b><small>고사와 구조</small></a><a href="/articles/#sokdam"><b>속담</b><small>말의 무게</small></a><a href="/articles/#grammar"><b>맞춤법·문법</b><small>헷갈리는 표기 정리</small></a><a href="/articles/#society"><b>경제·법</b><small>비문학 개념어</small></a><a href="/articles/#science"><b>과학 어원</b><small>용어의 뿌리</small></a><a href="/articles/#math"><b>수학 개념</b><small>공식의 탄생</small></a><a href="/articles/#literacy"><b>문해력</b><small>180초 지문 해설</small></a><a href="/articles/#books"><b>책으로 읽는 심화</b><small>초미비니 노트</small></a></div></details><a class="kr-dr__plain" href="/about.html">소개</a><a class="kr-dr__cta" href="/special/mbti/">오늘의 학습 코스 진단 →</a><div class="kr-dr__meta"><a href="/terms.html">이용약관</a><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a></div></nav></div>
+<div class="kr-scrim" id="kr-scrim" data-open="false" hidden></div>
+<!--KR:SHELL:END-->
+<!--KR:CRUMB:START--><nav class="kr-crumb" aria-label="현재 위치"><div class="kr-crumb__in"><ol><li><a href="/">홈</a></li><li><a href="/math/ask/">수학</a></li><li aria-current="page">수학에게 물어봐</li></ol><span class="kr-crumb__badge">고교 5과목 · 개념 61</span></div></nav><!--KR:CRUMB:END-->
 
-<nav class="kr-nav" aria-label="주요 메뉴">
-  <div class="kr-nav__inner">
-    <a class="kr-logo" href="../../index.html"><span class="kr-logo__dot"></span>지식뿌리</a>
-    <div class="kr-nav__links">
-      <a href="../../index.html">홈</a>
-      <a href="../../articles/index.html">지식 칼럼</a>
-      <a href="../../about.html">소개</a>
-      <a href="../../contact.html">문의</a>
-    </div>
-  </div>
-</nav>
-
-<header class="ask-hero">
-  <span class="kr-eyebrow" style="color:#f1c40f;background:#f1c40f16;border-color:#f1c40f44">고교 수학 5과목</span>
+<header class="kr-page-head ask-hero">
+  <span class="kr-eyebrow">고교 수학 5과목</span>
   <h1>수학에게 물어봐</h1>
   <p>공식을 외우기 전에 “왜 이 개념이 필요하고, 왜 성립하며, 어디에 쓰이는지”부터 확인하세요. 5권의 개념을 과목별 카드와 확인 퀴즈로 정리했습니다.</p>
   <div class="ask-hero__meta">
@@ -176,7 +209,7 @@
   </div>
 </header>
 
-<main class="ask-wrap">
+<main id="kr-main" class="ask-wrap">
 
   <div class="ask-tabs" role="tablist" aria-label="과목 선택">
       <button class="ask-tab is-active" role="tab" id="tab-common1" aria-controls="panel-common1" aria-selected="true" data-tab="common1" tabindex="0">공통수학1<span class="ask-tab__count">10</span></button>
@@ -1942,20 +1975,6 @@
     <div id="quizBody"></div>
   </div>
 </div>
-
-<footer class="kr-footer">
-  <div class="kr-footer__links">
-    <a href="../../index.html">홈</a>
-    <a href="../../math/concept/index.html">공식의 뿌리</a>
-    <a href="../../articles/index.html">지식 칼럼</a>
-    <a href="../../about.html">소개</a>
-    <a href="../../terms.html">이용약관</a>
-    <a href="../../privacy.html">개인정보처리방침</a>
-    <a href="../../contact.html">문의</a>
-  </div>
-  <div>© 2026 지식뿌리 (Knowledge Root). 암기하지 마세요, 뿌리부터 이해하세요.</div>
-  <p class="kr-footer__note">이 페이지의 개념 정리는 『수학에게 물어봐』 공통수학1·공통수학2·대수·확률과 통계·미적분Ⅰ의 장 구성을 바탕으로 지식뿌리 편집부가 학습용으로 재구성했습니다. 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
-</footer>
 
 <script>
 (function () {
