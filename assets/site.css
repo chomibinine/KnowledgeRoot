@@ -70,7 +70,7 @@ a.kr-eyebrow:hover { border-color: var(--kr-accent, var(--kr-col)); }
 }
 .kr-section-title span { color: var(--kr-accent, var(--kr-ink)); }
 .kr-section-title small { font-size: .8rem; font-weight: 600; color: var(--kr-faint); }
-.kr-cat { scroll-margin-top: 84px; }
+.kr-cat { scroll-margin-top: 124px; }
 
 /* ── 카드 그리드 ───────────────────────────────────────────────────── */
 .kr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
@@ -271,4 +271,8 @@ a.kr-eyebrow:hover { border-color: var(--kr-accent, var(--kr-col)); }
   .kr-btn { width: 100%; justify-content: center; }
   .kr-catnav { top: var(--kr-head-h); }
   .kr-card { padding: 18px; }
+}
+
+@media (max-width: 640px) {
+  .kr-cat { scroll-margin-top: 112px; }
 }
