@@ -1083,3 +1083,6 @@ body[data-kr="voca"] .text-yellow-500 { color: #B8863C !important; }
 body.kr-module .border-emerald-500 { border-color: #4F7C63 !important; }
 body.kr-module .border-emerald-100 { border-color: #DCE7DF !important; }
 body.kr-module .text-emerald-500 { color: #4F7C63 !important; }
+
+/* 숨김 상태는 실제로 렌더하지 않음 (키보드/스크린리더 탐색 방지) */
+.kr-drawer[hidden], .kr-scrim[hidden] { display: none !important; }
