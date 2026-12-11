@@ -1054,6 +1054,12 @@ body.kr-module--dark .kr-page-head.kr-page-head button {
 }
 
 /* ── 학습 세션(전체화면) 레이어는 사이트 헤더 위로 ─────────────────── */
+/* 레이어는 항상 세로 플렉스: 자식(flex-1)이 화면 높이에 맞춰 줄어들어야
+   문제 카드가 길어져도(힌트 펼침) 보기 목록이 잘리지 않고 안쪽에서 스크롤된다. */
+#sessionLayer:not(.hidden) { display: flex; flex-direction: column; }
+#sessionLayer > #sessionContent { min-height: 0; }
+#sessionLayer #quizUI,
+#sessionLayer #studyUI { min-height: 0; overscroll-behavior: contain; }
 body.kr-module #sessionLayer { z-index: 240 !important; }
 body.kr-module #exitModal { z-index: 260 !important; }
 body.kr-module #sessionLayer .flip-card {
