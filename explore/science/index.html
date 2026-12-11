@@ -231,6 +231,8 @@
     </div>
 
     <script>
+        const DATA_FILE_COUNT = 1; // science_NN.json 실제 파일 수
+
         const app = {
   quizStarted: false, optionCache: {},
             db: [], history: {}, sessionWords: [], sessionIdx: 0,
@@ -245,7 +247,7 @@
             async loadData() {
                 try {
                     let allData = [];
-                    for(let i=1; i<=10; i++) {
+                    for(let i=1; i<=DATA_FILE_COUNT; i++) {
                         const fileName = `./science_${String(i).padStart(2, '0')}.json`;
                         const res = await fetch(fileName);
                         if(res.ok) {

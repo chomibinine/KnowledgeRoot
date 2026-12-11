@@ -140,7 +140,7 @@
         <div class="px-4 py-3 border-b flex justify-between items-center shrink-0 bg-white">
             <button onclick="app.confirmExit()" class="p-2"><i data-lucide="x" class="w-6 h-6 text-slate-300"></i></button>
             <span id="sessionDayLabel" class="text-[10px] font-black text-pink-500 uppercase tracking-widest">CHAPTER</span>
-            <div class="text-[11px] font-black"><span id="sessionIdx" class="text-pink-500">1</span>/5</div>
+            <div class="text-[11px] font-black"><span id="sessionIdx" class="text-pink-500">1</span>/<span id="sessionTotal" class="text-slate-400">1</span></div>
         </div>
 
         <div id="sessionContent" class="flex-1 bg-slate-50 relative overflow-hidden" ontouchstart="app.ts(event)" ontouchend="app.te(event)">
@@ -194,6 +194,8 @@
         function vh() { document.documentElement.style.setProperty('--vh', `${window.innerHeight * 0.01}px`); }
         window.addEventListener('resize', vh); vh();
 
+        const TOTAL_FILES = 20; // special/180s-literacy/literacy_NN.json 개수
+
         const app = {
             fullDb: [], filteredDb: [], history: {}, sessionIdx: 0, mode: 'study',
             async init() { this.loadHistory(); await this.loadData(); if(window.lucide) lucide.createIcons(); },
@@ -203,10 +205,11 @@
                 const allData = [];
                 const label = document.getElementById('wordCountLabel');
 
-                // 🚨 1번부터 25번까지 차례대로 빠르고 안전하게 확인
-                for(let i=1; i<=25; i++) {
+                // 1번부터 마지막 지문 파일까지 차례대로 빠르고 안전하게 확인
+                // (지문 파일을 추가하면 TOTAL_FILES 값도 함께 늘려 주세요. 없는 파일은 404 콘솔 에러를 만듭니다.)
+                for(let i=1; i<=TOTAL_FILES; i++) {
                     const num = String(i).padStart(2, '0');
-                    label.textContent = `스캔 중... [ ${num} / 25 ]`; // 화면에 실시간 진행 상황 표시
+                    label.textContent = `스캔 중... [ ${num} / ${TOTAL_FILES} ]`; // 화면에 실시간 진행 상황 표시
                     label.classList.remove('animate-pulse');
                     
                     try {
@@ -256,6 +259,12 @@
             renderGrid() {
                 const grid = document.getElementById('daysGrid'); grid.innerHTML = '';
                 let cleared = 0;
+                if(this.filteredDb.length === 0) {
+                    grid.innerHTML = '<div class="col-span-2 bg-white p-6 rounded-3xl border border-pink-100 text-center"><p class="text-[13px] font-bold text-slate-500">조건에 맞는 지문이 없습니다.<br>난이도나 분야를 바꿔 보세요.</p></div>';
+                    document.getElementById('totalProgressText').textContent = '분석률 0%';
+                    if(window.lucide) lucide.createIcons();
+                    return;
+                }
                 this.filteredDb.forEach((item, i) => {
                     const key = `lit_${item.title}`;
                     const done = this.history[key]; if(done) cleared++;
@@ -277,7 +286,8 @@
                 document.getElementById('studyUI').classList.remove('hidden');
                 document.getElementById('sessionLayer').classList.remove('hidden');
                 document.getElementById('sessionDayLabel').textContent = `CHAPTER ${num}`;
-                document.getElementById('sessionTotal').textContent = data.cards.length;
+                const totalEl = document.getElementById('sessionTotal');
+                if (totalEl) totalEl.textContent = data.cards.length;
                 this.startTimer(); this.renderStudy();
             },
 

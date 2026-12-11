@@ -639,8 +639,9 @@ const app = {
     document.getElementById('sessionIdx').textContent = this.sessionIdx + 1;
     document.getElementById('lCategory').textContent = 'No.' + String(w.no).padStart(3, '0');
     document.getElementById('lQuestion').textContent = w.front;
-    document.getElementById('lHanja').textContent = w.hanja || '';
-    document.getElementById('lPron').textContent = w.pron || '';
+    const hanjaEl = document.getElementById('lHanja'), pronEl = document.getElementById('lPron');
+    hanjaEl.textContent = w.hanja || ''; hanjaEl.classList.toggle('hidden', !w.hanja);
+    pronEl.textContent = w.pron || ''; pronEl.classList.toggle('hidden', !w.pron);
     document.getElementById('lAnswer').textContent = w.answer;
     const box = document.getElementById('lSections'); box.innerHTML = '';
     (w.sections || []).forEach(s => {

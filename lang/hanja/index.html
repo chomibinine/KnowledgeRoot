@@ -247,28 +247,16 @@
                 this.db = [];
                 
                 try {
-                    // 데이터 페칭 최적화 (캐시 무효화 제거 및 에러 시 조기 종료)
-                    for (let i = 1; i <= 40; i++) {
-                        let res = await fetch(`./level${lvl}_part${i}.json`);
-                        if (res.ok) {
+                    // 레벨별 실제 파일 목록(manifest.json)을 먼저 읽어 없는 파일을 요청하지 않는다.
+                    // (예전에는 levelN_part1.json 부터 하나씩 찔러보며 404 콘솔 에러를 남겼다.)
+                    const files = await this.levelFiles(lvl);
+                    for (const name of files) {
+                        try {
+                            const res = await fetch('./' + name);
+                            if (!res.ok) continue;
                             const json = await res.json();
                             this.db.push(...(Array.isArray(json) ? json : (json.hanja || [])));
-                        } else {
-                            // part 파일이 없으면 _final 확인 후 종료
-                            const finalRes = await fetch(`./level${lvl}_part${i}_final.json`);
-                            if(finalRes.ok) {
-                                const json = await finalRes.json();
-                                this.db.push(...(Array.isArray(json) ? json : (json.hanja || [])));
-                            } else if (i === 1) {
-                                // 1번도 없으면 통짜 파일 확인
-                                const fbRes = await fetch(`./level${lvl}.json`);
-                                if(fbRes.ok) {
-                                    const json = await fbRes.json();
-                                    this.db.push(...(Array.isArray(json) ? json : (json.hanja || [])));
-                                }
-                            }
-                            break; // 404 에러 파티 방지
-                        }
+                        } catch (e) { /* 파일 하나가 깨져도 나머지는 계속 읽는다 */ }
                     }
                     
                     // 중복 제거
@@ -287,6 +275,18 @@
                     status.classList.add('hidden'); 
                     this.ri(); 
                 }
+            },
+
+            async levelFiles(lvl) {
+                if (!this._manifest) {
+                    try {
+                        const res = await fetch('./manifest.json');
+                        if (res.ok) this._manifest = await res.json();
+                    } catch (e) { this._manifest = null; }
+                }
+                if (this._manifest && this._manifest[lvl]) return this._manifest[lvl];
+                // manifest를 못 읽었을 때를 위한 예비 경로(예전 방식)
+                return [`level${lvl}_part1.json`, `level${lvl}_part1_final.json`, `level${lvl}.json`];
             },
 
             loadHistory() { const h = localStorage.getItem('hanja_roots_history'); if(h) this.history = JSON.parse(h); },

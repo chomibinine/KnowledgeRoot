@@ -233,6 +233,8 @@
     </div>
 
     <script>
+        const MATH_FILE_COUNT = 19; // math_01.json ~ math_19.json
+
         const app = {
   quizStarted: false, optionCache: {},
             db: [], history: {}, sessionWords: [], sessionIdx: 0,
@@ -247,8 +249,8 @@
             async loadData() {
                 try {
                     let allData = [];
-                    // 총 100개 데이터 확보를 위해 20번까지 루프
-                    for(let i=1; i<=20; i++) {
+                    // math_NN.json 실제 파일 수(19개)까지만 요청한다. 없는 번호를 요청하면 404 콘솔 에러가 남는다.
+                    for(let i=1; i<=MATH_FILE_COUNT; i++) {
                         const fileName = `./math_${String(i).padStart(2, '0')}.json`;
                         try {
                             const res = await fetch(fileName);
