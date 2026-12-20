@@ -295,6 +295,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://knowledge-root.vercel.app/explore/korean-history/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://knowledge-root.vercel.app/explore/integrated-science/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://knowledge-root.vercel.app/explore/integrated-society/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://knowledge-root.vercel.app/math/concept/index.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
