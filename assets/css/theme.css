@@ -430,6 +430,7 @@ body.kr-module > .kr-crumb .kr-crumb__in { padding: 6px 20px; font-size: .72rem;
 .kr-sec[data-accent="eng"] { --acc: var(--kr-eng); --acc-soft: var(--kr-eng-soft); }
 .kr-sec[data-accent="math"] { --acc: var(--kr-math); --acc-soft: var(--kr-math-soft); }
 .kr-sec[data-accent="exp"] { --acc: var(--kr-exp); --acc-soft: var(--kr-exp-soft); }
+.kr-sec[data-accent="hist"] { --acc: #8A5A2B; --acc-soft: #F3EBE1; }
 .kr-sec[data-accent="col"] { --acc: var(--kr-col); --acc-soft: var(--kr-col-soft); }
 
 .kr-sec__head {
@@ -1092,3 +1093,6 @@ body.kr-module .text-emerald-500 { color: #4F7C63 !important; }
 
 /* 숨김 상태는 실제로 렌더하지 않음 (키보드/스크린리더 탐색 방지) */
 .kr-drawer[hidden], .kr-scrim[hidden] { display: none !important; }
+
+/* 칼럼 목록 과목 앵커 */
+.kr-anchor { display: block; position: relative; top: -96px; height: 0; visibility: hidden; }
