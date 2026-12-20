@@ -431,6 +431,7 @@ body.kr-module > .kr-crumb .kr-crumb__in { padding: 6px 20px; font-size: .72rem;
 .kr-sec[data-accent="math"] { --acc: var(--kr-math); --acc-soft: var(--kr-math-soft); }
 .kr-sec[data-accent="exp"] { --acc: var(--kr-exp); --acc-soft: var(--kr-exp-soft); }
 .kr-sec[data-accent="hist"] { --acc: #8A5A2B; --acc-soft: #F3EBE1; }
+.kr-sec[data-accent="sci"] { --acc: #2E6A7A; --acc-soft: #E4EFF2; }
 .kr-sec[data-accent="col"] { --acc: var(--kr-col); --acc-soft: var(--kr-col-soft); }
 
 .kr-sec__head {
@@ -987,6 +988,11 @@ body.kr-module--dark .kr-page-head button { color: #C9D2DF; }
 }
 
 /* ── 반응형 ────────────────────────────────────────────────────────── */
+@media (max-width: 1320px) {
+  .kr-mi__a { padding: 0 10px; }
+  .kr-mi__a::after { left: 10px; right: 10px; }
+}
+
 @media (max-width: 1120px) {
   .kr-head__in { gap: 14px; padding: 0 20px; }
   .kr-mi__a { padding: 0 10px; font-size: .86rem; }
