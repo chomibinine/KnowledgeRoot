@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>초미비니의 미적분Ⅰ 노트 — 20일 차례와 1일 차 미리보기 | 지식뿌리</title>
+<meta name="description" content="초미비니의 미적분Ⅰ 노트 핵심 개념 100개를 하루 5개씩 20일에. 단원별 차례와 1일 차 ‘함수의 극한’ 다섯 개념을 미리 볼 수 있습니다.">
+<meta name="keywords" content="미적분Ⅰ, 초미비니의 미적분Ⅰ 노트, 수학 노트, 초미비니, 핵심 개념, 지식뿌리">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/math/notes/calculus1/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="초미비니의 미적분Ⅰ 노트 — 20일 차례와 1일 차 미리보기 | 지식뿌리">
+<meta property="og:image" content="https://knowledge-root.vercel.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:description" content="초미비니의 미적분Ⅰ 노트 핵심 개념 100개를 하루 5개씩 20일에. 단원별 차례와 1일 차 ‘함수의 극한’ 다섯 개념을 미리 볼 수 있습니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/math/notes/calculus1/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://knowledge-root.vercel.app/assets/img/og.png">
+<meta name="twitter:title" content="초미비니의 미적분Ⅰ 노트 — 20일 차례와 1일 차 미리보기 | 지식뿌리">
+<meta name="twitter:description" content="초미비니의 미적분Ⅰ 노트 핵심 개념 100개를 하루 5개씩 20일에. 단원별 차례와 1일 차 ‘함수의 극한’ 다섯 개념을 미리 볼 수 있습니다.">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/assets/css/theme.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/js/nav.js" defer></script>
+<script src="/assets/js/resume.js" defer></script>
+<script type="application/ld+json" data-kr="breadcrumb">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://knowledge-root.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "수학", "item": "https://knowledge-root.vercel.app/#sec-math"}, {"@type": "ListItem", "position": 3, "name": "수학 노트", "item": "https://knowledge-root.vercel.app/math/notes/"}, {"@type": "ListItem", "position": 4, "name": "미적분Ⅰ", "item": "https://knowledge-root.vercel.app/math/notes/calculus1/"}]}</script>
+</head>
+<body class="kr" data-kr="math-notes">
+<!--KR:SHELL:START-->
+<a class="kr-skip" href="#kr-main">본문으로 건너뛰기</a>
+<header class="kr-head" id="krHead">
+<div class="kr-head__in">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<nav class="kr-menu" aria-label="주요 메뉴"><ul>
+<li class="kr-mi"><a class="kr-mi__a" href="/">홈</a></li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-kor">국어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-kor" role="group" aria-label="국어"><div class="kr-mega__group"><p class="kr-mega__gtitle">독서·문학</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/literature/"><span class="kr-mega__t">문학 개념어</span><span class="kr-mega__d">수능 문학 개념어 200</span></a><a class="kr-mega__link" href="/lang/classic-vocab/"><span class="kr-mega__t">고전 어휘</span><span class="kr-mega__d">옛말 100 · 고전 한자어 200</span></a><a class="kr-mega__link" href="/special/180s-literacy/"><span class="kr-mega__t">180초 숏폼 문해력</span><span class="kr-mega__d">3분 타임어택 독서 훈련</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">문법</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/korean-grammar/"><span class="kr-mega__t">국어 문법 &amp; 맞춤법</span><span class="kr-mega__d">문법 용어 200 · 맞춤법 20</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">어휘·한자</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/hanja/"><span class="kr-mega__t">한자 뿌리</span><span class="kr-mega__d">부수와 결합 원리 · 8급~1급</span></a><a class="kr-mega__link" href="/lang/saja/"><span class="kr-mega__t">사자성어 뿌리</span><span class="kr-mega__d">고사 유래로 익히는 수능 성어</span></a><a class="kr-mega__link" href="/lang/sokdam/"><span class="kr-mega__t">속담 뿌리</span><span class="kr-mega__d">속담 500 · 장면·예문·대화</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">국어 칼럼</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/#grammar"><span class="kr-mega__t">문법·맞춤법</span><span class="kr-mega__d">칼럼 5편</span></a><a class="kr-mega__link" href="/articles/#literature"><span class="kr-mega__t">문학·고전</span><span class="kr-mega__d">칼럼 4편</span></a><a class="kr-mega__link" href="/articles/#literacy"><span class="kr-mega__t">독서·문해력</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#hanja"><span class="kr-mega__t">한자 부수</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#saja"><span class="kr-mega__t">사자성어</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#sokdam"><span class="kr-mega__t">속담</span><span class="kr-mega__d">칼럼 5편</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-math">수학<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-math" role="group" aria-label="수학"><p class="kr-mega__eyebrow">수학</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/math/ask/"><span class="kr-mega__t">수학에게 물어봐</span><span class="kr-mega__d">고교 5과목 · 핵심 개념 61개</span></a><a class="kr-mega__link" href="/math/concept/"><span class="kr-mega__t">공식의 뿌리</span><span class="kr-mega__d">미적분·함수가 태어난 이야기</span></a><a class="kr-mega__link" href="/math/notes/"><span class="kr-mega__t">초미비니 수학 노트</span><span class="kr-mega__d">고교 5권 · 차례와 1일 차 미리보기</span></a><a class="kr-mega__link" href="/articles/#math"><span class="kr-mega__t">수학 칼럼</span><span class="kr-mega__d">공식의 탄생과 개념 · 12편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-eng">영어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-eng" role="group" aria-label="영어"><div class="kr-mega__group"><p class="kr-mega__gtitle">어휘</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/voca/"><span class="kr-mega__t">VocaRoot</span><span class="kr-mega__d">접두사·어근·접미사 · 영단어 1,200</span></a><a class="kr-mega__link" href="/lang/inevitable-800/"><span class="kr-mega__t">이네비터블 800</span><span class="kr-mega__d">수능 필수 영단어 800 · 20일</span></a><a class="kr-mega__link" href="/special/audio/"><span class="kr-mega__t">ASMR 오디오 단어장</span><span class="kr-mega__d">백색소음과 듣는 영단어</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">어법</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/ask-english/"><span class="kr-mega__t">영문에게 물어봐</span><span class="kr-mega__d">수능 어법 29번 · 6장 · 18문항</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">독해</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/jikjin/"><span class="kr-mega__t">직진 독해</span><span class="kr-mega__d">앞에서부터 읽는 수능 독해 · 4단계</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">영어 칼럼</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/#voca"><span class="kr-mega__t">영어 어원</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#eng-suneung"><span class="kr-mega__t">수능 어휘·어법</span><span class="kr-mega__d">칼럼 4편</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-hist">한국사<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-hist" role="group" aria-label="한국사"><p class="kr-mega__eyebrow">한국사</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/korean-history/"><span class="kr-mega__t">한국사 뿌리</span><span class="kr-mega__d">한능검 심화 개념어 400</span></a><a class="kr-mega__link" href="/articles/#history"><span class="kr-mega__t">한국사 칼럼</span><span class="kr-mega__d">흐름으로 읽는 한국사 · 1편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-soc">사회탐구<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-soc" role="group" aria-label="사회탐구"><p class="kr-mega__eyebrow">사회탐구</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/integrated-society/"><span class="kr-mega__t">통합사회 뿌리</span><span class="kr-mega__d">통합사회 1·2 핵심 개념 200</span></a><a class="kr-mega__link" href="/explore/society/"><span class="kr-mega__t">비문학 스캐너</span><span class="kr-mega__d">경제·법 개념어로 읽는 지문</span></a><a class="kr-mega__link" href="/articles/#society"><span class="kr-mega__t">사회탐구 칼럼</span><span class="kr-mega__d">통합사회·경제·법 · 4편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-sci">과학탐구<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-sci" role="group" aria-label="과학탐구"><p class="kr-mega__eyebrow">과학탐구</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/integrated-science/"><span class="kr-mega__t">통합과학 뿌리</span><span class="kr-mega__d">통합과학 1·2 핵심 개념 200</span></a><a class="kr-mega__link" href="/explore/science/"><span class="kr-mega__t">과학 용어의 뿌리</span><span class="kr-mega__d">어원으로 푸는 물리·화학·생명</span></a><a class="kr-mega__link" href="/articles/#science"><span class="kr-mega__t">과학탐구 칼럼</span><span class="kr-mega__d">통합과학·과학 용어 · 4편</span></a></div></div>
+</li>
+</ul></nav>
+<div class="kr-head__end">
+<a class="kr-head__cta" href="/special/mbti/">학습 성향 진단 <span>→</span></a>
+<button class="kr-burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="kr-drawer"><span></span><span></span></button>
+</div>
+</div></header>
+<div class="kr-drawer" id="kr-drawer" data-open="false" hidden aria-label="모바일 메뉴"><div class="kr-drawer__head"><a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a><button class="kr-drawer__close" type="button" aria-label="메뉴 닫기">✕</button></div><nav class="kr-drawer__body" aria-label="전체 메뉴"><a class="kr-dr__plain" href="/">홈</a><details class="kr-dr__grp"><summary>국어</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">독서·문학</p><a href="/lang/literature/"><b>문학 개념어</b><small>수능 문학 개념어 200</small></a><a href="/lang/classic-vocab/"><b>고전 어휘</b><small>옛말 100 · 고전 한자어 200</small></a><a href="/special/180s-literacy/"><b>180초 숏폼 문해력</b><small>3분 타임어택 독서 훈련</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">문법</p><a href="/lang/korean-grammar/"><b>국어 문법 &amp; 맞춤법</b><small>문법 용어 200 · 맞춤법 20</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어휘·한자</p><a href="/lang/hanja/"><b>한자 뿌리</b><small>부수와 결합 원리 · 8급~1급</small></a><a href="/lang/saja/"><b>사자성어 뿌리</b><small>고사 유래로 익히는 수능 성어</small></a><a href="/lang/sokdam/"><b>속담 뿌리</b><small>속담 500 · 장면·예문·대화</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">국어 칼럼</p><a href="/articles/#grammar"><b>문법·맞춤법</b><small>칼럼 5편</small></a><a href="/articles/#literature"><b>문학·고전</b><small>칼럼 4편</small></a><a href="/articles/#literacy"><b>독서·문해력</b><small>칼럼 3편</small></a><a href="/articles/#hanja"><b>한자 부수</b><small>칼럼 3편</small></a><a href="/articles/#saja"><b>사자성어</b><small>칼럼 3편</small></a><a href="/articles/#sokdam"><b>속담</b><small>칼럼 5편</small></a></div></details><details class="kr-dr__grp"><summary>수학</summary><div class="kr-dr__list"><a href="/math/ask/"><b>수학에게 물어봐</b><small>고교 5과목 · 핵심 개념 61개</small></a><a href="/math/concept/"><b>공식의 뿌리</b><small>미적분·함수가 태어난 이야기</small></a><a href="/math/notes/"><b>초미비니 수학 노트</b><small>고교 5권 · 차례와 1일 차 미리보기</small></a><a href="/articles/#math"><b>수학 칼럼</b><small>공식의 탄생과 개념 · 12편</small></a></div></details><details class="kr-dr__grp"><summary>영어</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어휘</p><a href="/lang/voca/"><b>VocaRoot</b><small>접두사·어근·접미사 · 영단어 1,200</small></a><a href="/lang/inevitable-800/"><b>이네비터블 800</b><small>수능 필수 영단어 800 · 20일</small></a><a href="/special/audio/"><b>ASMR 오디오 단어장</b><small>백색소음과 듣는 영단어</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어법</p><a href="/lang/ask-english/"><b>영문에게 물어봐</b><small>수능 어법 29번 · 6장 · 18문항</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">독해</p><a href="/lang/jikjin/"><b>직진 독해</b><small>앞에서부터 읽는 수능 독해 · 4단계</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">영어 칼럼</p><a href="/articles/#voca"><b>영어 어원</b><small>칼럼 3편</small></a><a href="/articles/#eng-suneung"><b>수능 어휘·어법</b><small>칼럼 4편</small></a></div></details><details class="kr-dr__grp"><summary>한국사</summary><div class="kr-dr__list"><a href="/explore/korean-history/"><b>한국사 뿌리</b><small>한능검 심화 개념어 400</small></a><a href="/articles/#history"><b>한국사 칼럼</b><small>흐름으로 읽는 한국사 · 1편</small></a></div></details><details class="kr-dr__grp"><summary>사회탐구</summary><div class="kr-dr__list"><a href="/explore/integrated-society/"><b>통합사회 뿌리</b><small>통합사회 1·2 핵심 개념 200</small></a><a href="/explore/society/"><b>비문학 스캐너</b><small>경제·법 개념어로 읽는 지문</small></a><a href="/articles/#society"><b>사회탐구 칼럼</b><small>통합사회·경제·법 · 4편</small></a></div></details><details class="kr-dr__grp"><summary>과학탐구</summary><div class="kr-dr__list"><a href="/explore/integrated-science/"><b>통합과학 뿌리</b><small>통합과학 1·2 핵심 개념 200</small></a><a href="/explore/science/"><b>과학 용어의 뿌리</b><small>어원으로 푸는 물리·화학·생명</small></a><a href="/articles/#science"><b>과학탐구 칼럼</b><small>통합과학·과학 용어 · 4편</small></a></div></details><a class="kr-dr__plain" href="/articles/">지식 칼럼 전체 51편</a><a class="kr-dr__plain" href="/special/mbti/">학습 성향 진단</a><a class="kr-dr__plain" href="/about.html">소개</a><a class="kr-dr__cta" href="/special/mbti/">오늘의 학습 코스 진단 →</a><div class="kr-dr__meta"><a href="/terms.html">이용약관</a><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a></div></nav></div>
+<div class="kr-scrim" id="kr-scrim" data-open="false" hidden></div>
+<!--KR:SHELL:END-->
+<!--KR:CRUMB:START--><nav class="kr-crumb" aria-label="현재 위치"><div class="kr-crumb__in"><ol><li><a href="/">홈</a></li><li><a href="/#sec-math">수학</a></li><li><a href="/math/notes/">수학 노트</a></li><li aria-current="page">미적분Ⅰ</li></ol><span class="kr-crumb__badge">수학 노트</span></div></nav><!--KR:CRUMB:END-->
+
+<main id="kr-main" class="kr-wrap kr-bk" data-topic="math">
+  <header class="kr-bk-hero">
+    <span class="kr-eyebrow">초미비니 수학 노트 · 미적분Ⅰ</span>
+    <h1>초미비니의 미적분Ⅰ 노트</h1>
+    <p class="kr-bk-hero__lead">극한과 연속에서 출발해 미분계수·도함수와 그래프, 정적분과 넓이·속도까지 한 흐름으로 읽습니다.</p>
+    <ul class="kr-bk-stats"><li><b>100</b>핵심 개념</li><li><b>20</b>일 완성</li><li><b>5</b>하루 개념 수</li><li><b>고2</b>대상 학년</li></ul>
+    <ul class="kr-bk-units" aria-label="단원"><li>함수의 극한과 연속</li><li>미분</li><li>적분</li></ul>
+  </header>
+  <nav class="kr-bk-nav" aria-label="수학 노트 다섯 권"><a class="kr-bk-nav__a" href="/math/notes/common1/">공통수학Ⅰ</a><a class="kr-bk-nav__a" href="/math/notes/common2/">공통수학Ⅱ</a><a class="kr-bk-nav__a" href="/math/notes/algebra/">대수</a><span class="kr-bk-nav__a is-cur" aria-current="page">미적분Ⅰ</span><a class="kr-bk-nav__a" href="/math/notes/prob-stat/">확률과 통계</a></nav>
+  <section class="kr-bk-sec" aria-labelledby="bk-day1">
+    <div class="kr-bk-sec__head"><h2 id="bk-day1">1일 차 미리보기 · 함수의 극한</h2><p>첫날 다섯 개념을 한 줄 핵심과 요점으로 정리했어요.</p></div>
+    <div class="kr-bk-cards"><article class="kr-bk-card">
+      <p class="kr-bk-card__no">001</p>
+      <h3 class="kr-bk-card__t">함수의 수렴</h3>
+      <p class="kr-bk-card__core">x가 a에 한없이 가까워질 때 f(x)가 일정한 값 L에 한없이 가까워지면, f(x)는 L에 수렴한다고 해요.</p>
+      <ul class="kr-bk-card__pts"><li>기호로는 lim<sub>x→a</sub> f(x) = L이라고 써요.</li><li>x = a일 때의 값이 아니라, a에 ‘가까워질 때’의 움직임을 봐요.</li></ul>
+      <p class="kr-bk-card__ex"><span class="kr-bk-card__exk">예</span><span class="kr-bk-card__exv">lim<sub>x→2</sub> (x+1) = 3</span></p>
+    </article>
+    <article class="kr-bk-card">
+      <p class="kr-bk-card__no">002</p>
+      <h3 class="kr-bk-card__t">극한값과 함숫값</h3>
+      <p class="kr-bk-card__core">극한값은 다가갈 때의 값, 함숫값은 그 점에서의 값이에요. 둘은 다를 수 있어요.</p>
+      <ul class="kr-bk-card__pts"><li>함숫값이 없어도 극한값은 있을 수 있어요.</li><li>그래프에 구멍이 뚫린 곳을 떠올리면 쉬워요.</li></ul>
+      <p class="kr-bk-card__ex"><span class="kr-bk-card__exk">예</span><span class="kr-bk-card__exv">f(x) = (x²−1)/(x−1)은 x = 1에서 정의되지 않지만 lim<sub>x→1</sub> f(x) = 2</span></p>
+    </article>
+    <article class="kr-bk-card">
+      <p class="kr-bk-card__no">003</p>
+      <h3 class="kr-bk-card__t">x → ∞일 때의 수렴</h3>
+      <p class="kr-bk-card__core">x가 한없이 커질 때 f(x)가 L에 한없이 가까워지면 lim<sub>x→∞</sub> f(x) = L이라고 써요.</p>
+      <ul class="kr-bk-card__pts"><li>∞는 수가 아니라 ‘한없이 커지는 상태’를 나타내는 기호예요.</li><li>x → −∞도 같은 방법으로 생각해요.</li></ul>
+      <p class="kr-bk-card__ex"><span class="kr-bk-card__exk">예</span><span class="kr-bk-card__exv">lim<sub>x→∞</sub> 1/x = 0</span></p>
+    </article>
+    <article class="kr-bk-card">
+      <p class="kr-bk-card__no">004</p>
+      <h3 class="kr-bk-card__t">함수의 발산</h3>
+      <p class="kr-bk-card__core">수렴하지 않으면 모두 발산이에요. 한없이 커지면 ∞로, 음수이면서 한없이 작아지면 −∞로 발산해요.</p>
+      <ul class="kr-bk-card__pts"><li>양의 무한대로 발산하면 lim<sub>x→a</sub> f(x) = ∞라고 써요.</li><li>∞는 극한값이 아니에요. ‘극한값이 존재한다’는 일정한 수로 수렴할 때만 써요.</li></ul>
+      <p class="kr-bk-card__ex"><span class="kr-bk-card__exk">예</span><span class="kr-bk-card__exv">lim<sub>x→0</sub> 1/x² = ∞</span></p>
+    </article>
+    <article class="kr-bk-card">
+      <p class="kr-bk-card__no">005</p>
+      <h3 class="kr-bk-card__t">좌극한과 우극한</h3>
+      <p class="kr-bk-card__core">x가 a보다 작은 쪽에서 다가갈 때의 극한이 좌극한, 큰 쪽에서 다가갈 때의 극한이 우극한이에요.</p>
+      <ul class="kr-bk-card__pts"><li>좌극한은 lim<sub>x→a−</sub> f(x), 우극한은 lim<sub>x→a+</sub> f(x)로 써요.</li><li>두 값이 같아야 극한값이 존재해요. 이 내용은 6번 개념에서 이어져요.</li></ul>
+      <p class="kr-bk-card__ex"><span class="kr-bk-card__exk">예</span><span class="kr-bk-card__exv">f(x) = |x|/x는 x → 0−일 때 −1, x → 0+일 때 1</span></p>
+    </article></div>
+  </section>
+  <section class="kr-bk-sec" aria-labelledby="bk-toc">
+    <div class="kr-bk-sec__head"><h2 id="bk-toc">20일 차례</h2><p>하루에 5개씩, 개념 번호 순서대로 공부해요. 날짜를 누르면 그날의 개념이 펼쳐집니다.</p></div>
+    <div class="kr-bk-toc"><h3 class="kr-bk-toc__unit">함수의 극한과 연속</h3>
+      <details class="kr-bk-toc__day" open><summary><span class="kr-bk-toc__d">1일 차</span><span class="kr-bk-toc__dt">함수의 극한</span><span class="kr-bk-toc__r">001~005</span></summary><ol><li><span class="kr-bk-toc__n">001</span>함수의 수렴</li><li><span class="kr-bk-toc__n">002</span>극한값과 함숫값</li><li><span class="kr-bk-toc__n">003</span>x → ∞일 때의 수렴</li><li><span class="kr-bk-toc__n">004</span>함수의 발산</li><li><span class="kr-bk-toc__n">005</span>좌극한과 우극한</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">2일 차</span><span class="kr-bk-toc__dt">극한의 성질과 계산</span><span class="kr-bk-toc__r">006~010</span></summary><ol><li><span class="kr-bk-toc__n">006</span>극한값이 존재할 조건</li><li><span class="kr-bk-toc__n">007</span>극한의 성질</li><li><span class="kr-bk-toc__n">008</span>0/0 꼴의 극한: 인수분해</li><li><span class="kr-bk-toc__n">009</span>0/0 꼴의 극한: 유리화</li><li><span class="kr-bk-toc__n">010</span>∞/∞ 꼴의 극한</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">3일 차</span><span class="kr-bk-toc__dt">극한의 활용</span><span class="kr-bk-toc__r">011~015</span></summary><ol><li><span class="kr-bk-toc__n">011</span>∞−∞ 꼴의 극한</li><li><span class="kr-bk-toc__n">012</span>극한값으로 미정계수 구하기</li><li><span class="kr-bk-toc__n">013</span>함수의 극한의 대소 관계</li><li><span class="kr-bk-toc__n">014</span>극한으로 다항함수 정하기</li><li><span class="kr-bk-toc__n">015</span>도형에서의 극한</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">4일 차</span><span class="kr-bk-toc__dt">함수의 연속</span><span class="kr-bk-toc__r">016~020</span></summary><ol><li><span class="kr-bk-toc__n">016</span>연속의 뜻</li><li><span class="kr-bk-toc__n">017</span>불연속인 점 찾기</li><li><span class="kr-bk-toc__n">018</span>구간과 연속함수</li><li><span class="kr-bk-toc__n">019</span>연속함수의 성질</li><li><span class="kr-bk-toc__n">020</span>연속이 되도록 미정계수 정하기</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">5일 차</span><span class="kr-bk-toc__dt">연속함수의 성질</span><span class="kr-bk-toc__r">021~025</span></summary><ol><li><span class="kr-bk-toc__n">021</span>최대·최소 정리</li><li><span class="kr-bk-toc__n">022</span>사잇값 정리</li><li><span class="kr-bk-toc__n">023</span>사잇값 정리와 실근</li><li><span class="kr-bk-toc__n">024</span>조건이 빠지면 깨지는 정리</li><li><span class="kr-bk-toc__n">025</span>실근의 개수 세기</li></ol></details>
+      <h3 class="kr-bk-toc__unit">미분</h3>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">6일 차</span><span class="kr-bk-toc__dt">미분계수</span><span class="kr-bk-toc__r">026~030</span></summary><ol><li><span class="kr-bk-toc__n">026</span>평균변화율</li><li><span class="kr-bk-toc__n">027</span>미분계수</li><li><span class="kr-bk-toc__n">028</span>미분계수의 기하적 의미</li><li><span class="kr-bk-toc__n">029</span>미분가능성과 연속성</li><li><span class="kr-bk-toc__n">030</span>미분가능하지 않은 점</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">7일 차</span><span class="kr-bk-toc__dt">도함수와 미분법</span><span class="kr-bk-toc__r">031~035</span></summary><ol><li><span class="kr-bk-toc__n">031</span>도함수</li><li><span class="kr-bk-toc__n">032</span>y=xⁿ의 도함수</li><li><span class="kr-bk-toc__n">033</span>상수배, 합, 차의 미분법</li><li><span class="kr-bk-toc__n">034</span>곱의 미분법</li><li><span class="kr-bk-toc__n">035</span>{f(x)}ⁿ의 미분</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">8일 차</span><span class="kr-bk-toc__dt">미분법의 활용</span><span class="kr-bk-toc__r">036~040</span></summary><ol><li><span class="kr-bk-toc__n">036</span>h가 들어간 극한과 미분계수</li><li><span class="kr-bk-toc__n">037</span>x → a 꼴의 극한과 미분계수</li><li><span class="kr-bk-toc__n">038</span>미분가능할 조건</li><li><span class="kr-bk-toc__n">039</span>미분을 이용해 다항함수 정하기</li><li><span class="kr-bk-toc__n">040</span>(x−a)²으로 나누어떨어질 조건</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">9일 차</span><span class="kr-bk-toc__dt">접선과 평균값 정리</span><span class="kr-bk-toc__r">041~045</span></summary><ol><li><span class="kr-bk-toc__n">041</span>접점이 주어진 접선</li><li><span class="kr-bk-toc__n">042</span>기울기가 주어진 접선</li><li><span class="kr-bk-toc__n">043</span>곡선 밖의 점에서 그은 접선</li><li><span class="kr-bk-toc__n">044</span>롤의 정리</li><li><span class="kr-bk-toc__n">045</span>평균값 정리</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">10일 차</span><span class="kr-bk-toc__dt">증가·감소와 극값</span><span class="kr-bk-toc__r">046~050</span></summary><ol><li><span class="kr-bk-toc__n">046</span>증가와 감소</li><li><span class="kr-bk-toc__n">047</span>도함수의 부호와 증감</li><li><span class="kr-bk-toc__n">048</span>실수 전체에서 증가할 조건</li><li><span class="kr-bk-toc__n">049</span>극대와 극소</li><li><span class="kr-bk-toc__n">050</span>극대·극소의 판정</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">11일 차</span><span class="kr-bk-toc__dt">함수의 그래프</span><span class="kr-bk-toc__r">051~055</span></summary><ol><li><span class="kr-bk-toc__n">051</span>극값 조건으로 함수 정하기</li><li><span class="kr-bk-toc__n">052</span>삼차함수의 그래프</li><li><span class="kr-bk-toc__n">053</span>삼차함수가 극값을 가질 조건</li><li><span class="kr-bk-toc__n">054</span>사차함수의 그래프</li><li><span class="kr-bk-toc__n">055</span>도함수의 그래프로 원래 함수 읽기</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">12일 차</span><span class="kr-bk-toc__dt">최대·최소와 방정식</span><span class="kr-bk-toc__r">056~060</span></summary><ol><li><span class="kr-bk-toc__n">056</span>닫힌구간에서의 최대·최소</li><li><span class="kr-bk-toc__n">057</span>최대·최소의 활용</li><li><span class="kr-bk-toc__n">058</span>방정식의 실근과 그래프</li><li><span class="kr-bk-toc__n">059</span>삼차방정식의 근의 판별</li><li><span class="kr-bk-toc__n">060</span>f(x)=k의 실근의 개수</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">13일 차</span><span class="kr-bk-toc__dt">부등식과 속도·가속도</span><span class="kr-bk-toc__r">061~065</span></summary><ol><li><span class="kr-bk-toc__n">061</span>모든 실수에서 성립하는 부등식</li><li><span class="kr-bk-toc__n">062</span>범위가 주어진 부등식</li><li><span class="kr-bk-toc__n">063</span>속도와 가속도</li><li><span class="kr-bk-toc__n">064</span>운동 방향이 바뀌는 순간</li><li><span class="kr-bk-toc__n">065</span>위로 던진 물체</li></ol></details>
+      <h3 class="kr-bk-toc__unit">적분</h3>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">14일 차</span><span class="kr-bk-toc__dt">부정적분</span><span class="kr-bk-toc__r">066~070</span></summary><ol><li><span class="kr-bk-toc__n">066</span>부정적분의 뜻</li><li><span class="kr-bk-toc__n">067</span>xⁿ의 부정적분</li><li><span class="kr-bk-toc__n">068</span>부정적분의 성질</li><li><span class="kr-bk-toc__n">069</span>미분과 부정적분의 관계</li><li><span class="kr-bk-toc__n">070</span>도함수로 함수 구하기</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">15일 차</span><span class="kr-bk-toc__dt">정적분의 뜻</span><span class="kr-bk-toc__r">071~075</span></summary><ol><li><span class="kr-bk-toc__n">071</span>넓이와 정적분</li><li><span class="kr-bk-toc__n">072</span>부호가 있는 넓이</li><li><span class="kr-bk-toc__n">073</span>미적분의 기본정리</li><li><span class="kr-bk-toc__n">074</span>정적분의 계산</li><li><span class="kr-bk-toc__n">075</span>정적분의 성질 (상수배, 합, 차)</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">16일 차</span><span class="kr-bk-toc__dt">정적분의 성질</span><span class="kr-bk-toc__r">076~080</span></summary><ol><li><span class="kr-bk-toc__n">076</span>구간을 나누고 합치기</li><li><span class="kr-bk-toc__n">077</span>위끝과 아래끝</li><li><span class="kr-bk-toc__n">078</span>절댓값·구간별 함수의 정적분</li><li><span class="kr-bk-toc__n">079</span>대칭인 함수의 정적분</li><li><span class="kr-bk-toc__n">080</span>정적분 값으로 미정계수 구하기</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">17일 차</span><span class="kr-bk-toc__dt">정적분으로 정의된 함수</span><span class="kr-bk-toc__r">081~085</span></summary><ol><li><span class="kr-bk-toc__n">081</span>정적분으로 정의된 함수의 미분</li><li><span class="kr-bk-toc__n">082</span>정적분으로 정의된 함수에서 식 구하기</li><li><span class="kr-bk-toc__n">083</span>적분 구간이 상수인 정적분</li><li><span class="kr-bk-toc__n">084</span>피적분함수에 x가 있을 때</li><li><span class="kr-bk-toc__n">085</span>정적분으로 정의된 함수의 극값</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">18일 차</span><span class="kr-bk-toc__dt">넓이</span><span class="kr-bk-toc__r">086~090</span></summary><ol><li><span class="kr-bk-toc__n">086</span>곡선과 x축 사이의 넓이</li><li><span class="kr-bk-toc__n">087</span>x축 위아래에 걸친 넓이</li><li><span class="kr-bk-toc__n">088</span>곡선과 직선 사이의 넓이</li><li><span class="kr-bk-toc__n">089</span>두 곡선 사이의 넓이</li><li><span class="kr-bk-toc__n">090</span>넓이 조건으로 미지수 구하기</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">19일 차</span><span class="kr-bk-toc__dt">속도와 거리</span><span class="kr-bk-toc__r">091~095</span></summary><ol><li><span class="kr-bk-toc__n">091</span>위치의 변화량</li><li><span class="kr-bk-toc__n">092</span>시각 t에서의 위치</li><li><span class="kr-bk-toc__n">093</span>움직인 거리</li><li><span class="kr-bk-toc__n">094</span>속도 그래프로 거리 읽기</li><li><span class="kr-bk-toc__n">095</span>방향이 바뀔 때의 거리</li></ol></details>
+      <details class="kr-bk-toc__day"><summary><span class="kr-bk-toc__d">20일 차</span><span class="kr-bk-toc__dt">적분 마무리</span><span class="kr-bk-toc__r">096~100</span></summary><ol><li><span class="kr-bk-toc__n">096</span>포물선과 직선 사이 넓이 공식</li><li><span class="kr-bk-toc__n">097</span>정적분과 넓이 구별하기</li><li><span class="kr-bk-toc__n">098</span>위로 던진 물체 (적분으로)</li><li><span class="kr-bk-toc__n">099</span>두 점이 만나는 시각</li><li><span class="kr-bk-toc__n">100</span>미분과 적분 한눈에</li></ol></details></div>
+  </section>
+  <section class="kr-bk-sec" aria-labelledby="bk-form">
+    <div class="kr-bk-sec__head"><h2 id="bk-form">전자책은 이렇게 짜여 있어요</h2><p>개념 하나를 세 쪽에 담았어요. 첫 쪽에서 뜻을, 둘째 쪽에서 이유를, 셋째 쪽에서 연습을 합니다.</p></div>
+    <ul class="kr-bk-feat"><li><b>① 한 줄 핵심</b><span>개념을 한 문장으로</span></li><li><b>그림</b><span>넓이·그래프·도식으로 한눈에</span></li><li><b>② 차근차근 이해하기</b><span>왜 필요한지, 어떻게 하는지</span></li><li><b>③ 꼭 기억할 것 + 암기법</b><span>공식·용어와 오래 남는 손잡이</span></li><li><b>대화</b><span>막히는 곳을 초미와 비니가 짚어 줌</span></li><li><b>왜 그렇게 될까?</b><span>공식이 나오는 이유를 한 단계씩</span></li><li><b>예제 1·2</b><span>풀이를 한 줄씩 따라가기</span></li><li><b>④ 실수 주의</b><span>자주 틀리는 곳</span></li><li><b>⑤ 바로 풀어 보기</b><span>혼자 풀고 정답 맞히기</span></li></ul>
+  </section>
+  <p class="kr-bk-src">이 페이지는 『초미비니의 미적분Ⅰ 노트』(초비담 지음)의 차례와 1일 차 개념을 지식뿌리 형식으로 다시 정리한 미리보기입니다. 그림·대화·예제·연습 문제 등 전체 내용은 전자책에 있어요.</p>
+  <p class="kr-bk-more"><a class="kr-btn" href="/math/notes/">수학 노트 다섯 권 모두 보기</a> <a class="kr-btn" href="/math/ask/">수학에게 물어봐로 개념 확인하기</a></p>
+</main>
+
+<!--KR:FOOT:START-->
+<footer class="kr-foot">
+<div class="kr-foot__in">
+<div class="kr-foot__brand">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<p class="kr-foot__tag">암기하지 마세요, 뿌리부터 이해하세요. 국어·영어·한자·수학·사회·과학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다.</p>
+<p class="kr-foot__mail">콘텐츠 제보·문의 <a href="mailto:chomibinine@gmail.com">chomibinine@gmail.com</a></p>
+</div>
+<nav class="kr-foot__cols" aria-label="사이트맵">
+<div data-accent="kor"><h2>국어</h2><ul>
+<li><a href="/lang/literature/">문학 개념어</a></li>
+<li><a href="/lang/classic-vocab/">고전 어휘</a></li>
+<li><a href="/special/180s-literacy/">180초 숏폼 문해력</a></li>
+<li><a href="/lang/korean-grammar/">국어 문법 &amp; 맞춤법</a></li>
+<li><a href="/lang/hanja/">한자 뿌리</a></li>
+<li><a href="/lang/saja/">사자성어 뿌리</a></li>
+<li><a href="/lang/sokdam/">속담 뿌리</a></li>
+</ul></div>
+<div data-accent="math"><h2>수학</h2><ul>
+<li><a href="/math/ask/">수학에게 물어봐</a></li>
+<li><a href="/math/concept/">공식의 뿌리</a></li>
+<li><a href="/math/notes/">초미비니 수학 노트</a></li>
+</ul></div>
+<div data-accent="eng"><h2>영어</h2><ul>
+<li><a href="/lang/voca/">VocaRoot</a></li>
+<li><a href="/lang/inevitable-800/">이네비터블 800</a></li>
+<li><a href="/special/audio/">ASMR 오디오 단어장</a></li>
+<li><a href="/lang/ask-english/">영문에게 물어봐</a></li>
+<li><a href="/lang/jikjin/">직진 독해</a></li>
+</ul></div>
+<div data-accent="hist"><h2>한국사</h2><ul>
+<li><a href="/explore/korean-history/">한국사 뿌리</a></li>
+</ul></div>
+<div data-accent="exp"><h2>사회탐구</h2><ul>
+<li><a href="/explore/integrated-society/">통합사회 뿌리</a></li>
+<li><a href="/explore/society/">비문학 스캐너</a></li>
+</ul></div>
+<div data-accent="sci"><h2>과학탐구</h2><ul>
+<li><a href="/explore/integrated-science/">통합과학 뿌리</a></li>
+<li><a href="/explore/science/">과학 용어의 뿌리</a></li>
+</ul></div>
+<div><h2>칼럼·사이트</h2><ul>
+<li><a href="/articles/">지식 칼럼 51편</a></li>
+<li><a href="/special/mbti/">학습 성향 진단</a></li>
+<li><a href="/about.html">소개</a></li>
+<li><a href="/terms.html">이용약관</a></li>
+<li><a href="/privacy.html">개인정보처리방침</a></li>
+<li><a href="/contact.html">문의</a></li>
+</ul></div>
+</nav>
+</div>
+<div class="kr-foot__bar">
+<p>© 2026 지식뿌리 (Knowledge Root). 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+<a class="kr-foot__counter" href="https://hits.sh/chomibinine.github.io/knowledgeroot/" target="_blank" rel="noopener" aria-label="방문자 통계 보기"><img alt="방문자 수" src="https://hits.sh/chomibinine.github.io/knowledgeroot.svg?view=today-total&label=VISITORS&color=14161a&labelColor=F4F0E7" loading="lazy"></a>
+</div>
+</footer>
+<!--KR:FOOT:END-->
+</body>
+</html>
