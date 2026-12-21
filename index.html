@@ -22,61 +22,9 @@
 
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
 
-    <style>
-        /* 홈 전용 */
-        .kr-hero2__row { display: flex; align-items: flex-start; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
-        .kr-hero2__col { flex: 1 1 520px; min-width: 0; }
-        .kr-hero2__card {
-            flex: 0 0 300px; align-self: flex-start;
-            background: var(--kr-surface);
-            border: 1px solid var(--kr-line);
-            border-radius: var(--kr-r-xl);
-            padding: 22px 22px 20px;
-            box-shadow: var(--kr-shadow);
-            display: flex; flex-direction: column; gap: 10px;
-        }
-        .kr-hero2__card h2 {
-            margin: 0; font-size: .7rem; font-weight: 800; letter-spacing: .14em;
-            text-transform: uppercase; color: var(--kr-faint);
-        }
-        .kr-hero2__card ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; counter-reset: step; }
-        .kr-hero2__card li { counter-increment: step; display: flex; gap: 10px; font-size: .84rem; color: var(--kr-body); line-height: 1.5; }
-        .kr-hero2__card li::before {
-            content: counter(step, decimal-leading-zero);
-            font-family: var(--kr-mono); font-size: .68rem; font-weight: 700; color: var(--kr-kor);
-            padding-top: 2px;
-        }
-        .kr-hero2__card a {
-            margin-top: 4px; font-size: .8rem; font-weight: 700; color: var(--kr-ink);
-            text-decoration: none; border-bottom: 1px solid var(--kr-line-2); align-self: flex-start;
-        }
-        .kr-hero2__card a:hover { border-bottom-color: var(--kr-ink); }
-
-        .kr-close {
-            margin-top: 64px;
-            border: 1px solid var(--kr-line);
-            border-radius: var(--kr-r-xl);
-            background:
-                radial-gradient(600px 200px at 15% 0%, #F1E9D9 0%, rgba(241, 233, 217, 0) 70%),
-                var(--kr-surface);
-            padding: 34px 32px;
-            display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
-        }
-        .kr-close h2 {
-            margin: 0 0 6px; font-family: var(--kr-serif); font-size: 1.36rem;
-            font-weight: 700; letter-spacing: -.03em; color: var(--kr-ink);
-        }
-        .kr-close p { margin: 0; font-size: .9rem; color: var(--kr-muted); }
-        @media (max-width: 900px) {
-            .kr-hero2__card { flex: 1 1 100%; }
-            .kr-close { padding: 26px 22px; }
-        }
-        @media (max-width: 640px) {
-            .kr-hero2__row { gap: 22px; }
-            .kr-close { margin-top: 44px; }
-            .kr-close h2 { font-size: 1.16rem; }
-        }
-    </style>
+    
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/css/theme.css">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/js/nav.js" defer></script>
@@ -128,45 +76,78 @@
 
 <main id="kr-main">
 
-<section class="kr-hero2">
-  <div class="kr-hero2__in">
-    <div class="kr-hero2__row">
-      <div class="kr-hero2__col">
-        <p class="kr-hero2__eyebrow">무료 학습 포털 · 회원가입 없이</p>
-        <h1>암기하지 마세요,<br><em>뿌리</em>부터 이해하세요.</h1>
-        <p class="kr-hero2__lead">국어·영어·한자·수학·사회·과학을 어원과 원리로 풀어 주는 지식 포털입니다. 하루 20개, 3분, 180초 — 부담 없는 단위로 개념의 뿌리까지 내려갑니다.</p>
-        <div class="kr-hero2__acts">
-          <a class="kr-btn2" href="/lang/voca/">학습 시작하기 <span class="kr-btn2__arrow" aria-hidden="true">→</span></a>
-          <a class="kr-btn2 kr-btn2--ghost" href="/articles/">지식 칼럼 읽기</a>
-        </div>
-        <ul class="kr-hero2__meta">
-          <li><b>17</b>학습 모듈</li>
-          <li><b>51</b>해설 칼럼</li>
-          <li><b>무료</b>회원가입·결제 없음</li>
-        </ul>
+<section class="kr-hx" aria-labelledby="kr-hx-title">
+  <div class="kr-hx__in">
+    <div class="kr-hx__copy">
+      <p class="kr-hx__eyebrow">무료 학습 포털 · 회원가입 없이</p>
+      <h1 id="kr-hx-title">암기하지 마세요,<br><em>뿌리</em>부터 이해하세요.</h1>
+      <p class="kr-hx__lead">국어·영어·한자·수학·사회·과학을 어원과 원리로 풀어 주는 지식 포털입니다. 하루 20개, 3분, 180초 — 부담 없는 단위로 개념의 뿌리까지 내려갑니다.</p>
+      <div class="kr-hx__acts">
+        <a class="kr-btn2 kr-btn2--sun" href="/lang/voca/">학습 시작하기 <span class="kr-btn2__arrow" aria-hidden="true">→</span></a>
+        <a class="kr-btn2 kr-btn2--line" href="/articles/">지식 칼럼 읽기</a>
       </div>
-      <aside class="kr-hero2__card" aria-label="처음 방문자를 위한 안내">
-        <h2>이렇게 시작하세요</h2>
-        <ol>
-          <li>국어·수학·영어·한국사·사회탐구·과학탐구 가운데 오늘 볼 과목을 고릅니다.</li>
-          <li>하루 분량(20개·40단어·3분)만 학습합니다.</li>
-          <li>확인 퀴즈로 기억을 점검합니다.</li>
-          <li>더 깊이 읽고 싶으면 칼럼으로 이어집니다.</li>
-        </ol>
-        <a href="/special/mbti/">내 성향에 맞는 코스 진단 →</a>
-      </aside>
+      <ul class="kr-hx__meta">
+        <li><b>17</b>학습 모듈</li>
+        <li><b>51</b>해설 칼럼</li>
+        <li><b>무료</b>회원가입·결제 없음</li>
+      </ul>
     </div>
+    <figure class="kr-hx__demo" aria-label="학습 카드 예시: 문학 개념어 ‘화자’">
+      <div class="kr-demo kr-demo--back" aria-hidden="true">
+        <span class="kr-demo__chip kr-demo__chip--eng">영어 · VocaRoot</span>
+        <p class="kr-demo__term">spect</p>
+        <p class="kr-demo__ans">라틴어 specere, ‘보다’</p>
+        <p class="kr-demo__row">re<b>spect</b> · in<b>spect</b> · ex<b>pect</b></p>
+      </div>
+      <div class="kr-demo">
+        <div class="kr-demo__top">
+          <span class="kr-demo__chip">국어 · 문학 개념어</span>
+          <span class="kr-demo__day">Day 01</span>
+        </div>
+        <p class="kr-demo__term">화자 <span lang="zh-Hant">話者</span></p>
+        <p class="kr-demo__ans">시 속에서 말하는 사람</p>
+        <p class="kr-demo__sec"><b>한 글자씩</b>話 말씀 화 · 者 놈 자 → 말하는 사람</p>
+        <div class="kr-demo__talk" aria-hidden="true">
+          <p class="kr-demo__q">화자는 시인이지?</p>
+          <p class="kr-demo__a">꼭 그렇진 않아. 시인이 만든 목소리야</p>
+        </div>
+        <a class="kr-demo__go" href="/lang/literature/">이 카드로 학습하기 <span aria-hidden="true">→</span></a>
+      </div>
+      <figcaption class="kr-sr">문학 개념어 노트의 실제 학습 카드 한 장을 옮긴 예시입니다.</figcaption>
+    </figure>
   </div>
 </section>
 
+<nav class="kr-subj" aria-label="과목 바로가기">
+  <div class="kr-subj__in">
+    <a class="kr-subj__a" data-accent="kor" href="#sec-kor"><span class="kr-subj__ic" aria-hidden="true">가</span><span class="kr-subj__t">국어</span><span class="kr-subj__d">모듈 7 · 칼럼 23</span></a>
+    <a class="kr-subj__a" data-accent="math" href="#sec-math"><span class="kr-subj__ic" aria-hidden="true">∑</span><span class="kr-subj__t">수학</span><span class="kr-subj__d">모듈 2 · 칼럼 12</span></a>
+    <a class="kr-subj__a" data-accent="eng" href="#sec-eng"><span class="kr-subj__ic" aria-hidden="true">Aa</span><span class="kr-subj__t">영어</span><span class="kr-subj__d">모듈 4 · 칼럼 7</span></a>
+    <a class="kr-subj__a" data-accent="hist" href="#sec-hist"><span class="kr-subj__ic" aria-hidden="true">史</span><span class="kr-subj__t">한국사</span><span class="kr-subj__d">모듈 1 · 칼럼 1</span></a>
+    <a class="kr-subj__a" data-accent="exp" href="#sec-soc"><span class="kr-subj__ic" aria-hidden="true">社</span><span class="kr-subj__t">사회탐구</span><span class="kr-subj__d">모듈 2 · 칼럼 4</span></a>
+    <a class="kr-subj__a" data-accent="sci" href="#sec-sci"><span class="kr-subj__ic" aria-hidden="true">科</span><span class="kr-subj__t">과학탐구</span><span class="kr-subj__d">모듈 2 · 칼럼 4</span></a>
+  </div>
+</nav>
+
 <div class="kr-shell">
   <div id="kr-resume-home" hidden></div>
+
+  <section class="kr-steps" aria-labelledby="kr-steps-t">
+    <h2 id="kr-steps-t" class="kr-steps__t">이렇게 시작하세요</h2>
+    <ol class="kr-steps__list">
+      <li><b>과목 고르기</b>국어·수학·영어·한국사·사회탐구·과학탐구 가운데 오늘 볼 과목을 고릅니다.</li>
+      <li><b>하루 분량만</b>하루 분량(20개·40단어·3분)만 학습합니다.</li>
+      <li><b>퀴즈로 점검</b>확인 퀴즈로 기억을 점검합니다.</li>
+      <li><b>칼럼으로 깊이</b>더 깊이 읽고 싶으면 칼럼으로 이어집니다.</li>
+    </ol>
+    <a class="kr-steps__more" href="/special/mbti/">내 성향에 맞는 코스 진단 →</a>
+  </section>
 
   <!-- 01 국어 -->
   <section class="kr-sec" data-accent="kor" aria-labelledby="sec-kor">
     <div class="kr-sec__head">
       <div class="kr-sec__title">
-        <span class="kr-sec__no">01</span>
+        <span class="kr-sec__no" aria-hidden="true">가</span>
         <div>
           <h2 id="sec-kor">국어</h2>
           <p class="kr-sec__desc">독서·문학·문법·어휘, 수능 국어의 네 갈래를 뿌리부터</p>
@@ -231,7 +212,7 @@
   <section class="kr-sec" data-accent="math" aria-labelledby="sec-math">
     <div class="kr-sec__head">
       <div class="kr-sec__title">
-        <span class="kr-sec__no">02</span>
+        <span class="kr-sec__no" aria-hidden="true">∑</span>
         <div>
           <h2 id="sec-math">수학</h2>
           <p class="kr-sec__desc">공식이 태어난 이유부터 확인 퀴즈까지</p>
@@ -259,7 +240,7 @@
   <section class="kr-sec" data-accent="eng" aria-labelledby="sec-eng">
     <div class="kr-sec__head">
       <div class="kr-sec__title">
-        <span class="kr-sec__no">03</span>
+        <span class="kr-sec__no" aria-hidden="true">Aa</span>
         <div>
           <h2 id="sec-eng">영어</h2>
           <p class="kr-sec__desc">어근으로 단어를 쪼개고, 로직으로 어법을 읽습니다</p>
@@ -303,7 +284,7 @@
   <section class="kr-sec" data-accent="hist" aria-labelledby="sec-hist">
     <div class="kr-sec__head">
       <div class="kr-sec__title">
-        <span class="kr-sec__no">04</span>
+        <span class="kr-sec__no" aria-hidden="true">史</span>
         <div>
           <h2 id="sec-hist">한국사</h2>
           <p class="kr-sec__desc">수능 필수 과목, 시대의 흐름을 개념어로 잡습니다</p>
@@ -325,7 +306,7 @@
   <section class="kr-sec" data-accent="exp" aria-labelledby="sec-soc">
     <div class="kr-sec__head">
       <div class="kr-sec__title">
-        <span class="kr-sec__no">05</span>
+        <span class="kr-sec__no" aria-hidden="true">社</span>
         <div>
           <h2 id="sec-soc">사회탐구</h2>
           <p class="kr-sec__desc">통합사회 1·2와 경제·법 개념어를 뿌리부터</p>
@@ -353,7 +334,7 @@
   <section class="kr-sec" data-accent="sci" aria-labelledby="sec-sci">
     <div class="kr-sec__head">
       <div class="kr-sec__title">
-        <span class="kr-sec__no">06</span>
+        <span class="kr-sec__no" aria-hidden="true">科</span>
         <div>
           <h2 id="sec-sci">과학탐구</h2>
           <p class="kr-sec__desc">통합과학 1·2와 과학 용어를 어원과 원리로</p>
@@ -381,7 +362,7 @@
   <section class="kr-sec" data-accent="col" aria-labelledby="sec-col">
     <div class="kr-sec__head">
       <div class="kr-sec__title">
-        <span class="kr-sec__no">07</span>
+        <span class="kr-sec__no" aria-hidden="true">文</span>
         <div>
           <h2 id="sec-col">지식 칼럼</h2>
           <p class="kr-sec__desc">어원과 원리로 개념을 글로 읽는 51편</p>
