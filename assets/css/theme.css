@@ -1348,7 +1348,7 @@ h1, h2, h3 { text-wrap: balance; }
 .kr-tile__t { font-size: 1.1rem; }
 .kr-tile__d { font-size: .88rem; color: var(--kr-muted); }
 .kr-tile__go { color: var(--acc, var(--kr-brand)); font-weight: 700; font-size: .84rem; }
-.kr-tiles--1 .kr-tile { align-items: center; }
+@media (min-width: 641px) { .kr-tiles--1 .kr-tile { align-items: center; } }
 
 .kr-post { border-radius: 16px; box-shadow: var(--kr-shadow); }
 .kr-post__k { color: var(--kr-brand-ink); letter-spacing: 0; text-transform: none; font-size: .76rem; }
