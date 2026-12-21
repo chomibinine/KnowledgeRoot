@@ -1432,3 +1432,8 @@ body[data-kr="literacy"] { --accent: var(--kr-kor); --accent-soft: var(--kr-kor-
   .kr-close h2 { font-size: 1.18rem; }
 }
 .kr-btn2, .kr-head__cta, .kr-hx__meta li, .kr-subj__t { white-space: nowrap; }
+/* 휴대폰: 한 칸 카드가 세로로 쌓일 때 설명 칸이 300px 높이로 늘어나던 빈 공간 제거 */
+@media (max-width: 640px) {
+  .kr-tiles--1 .kr-tile__k, .kr-tiles--1 .kr-tile__t, .kr-tiles--1 .kr-tile__d, .kr-tiles--1 .kr-tile__go { flex: 0 0 auto; }
+  .kr-tiles--1 .kr-tile__go { margin-top: 8px; }
+}
