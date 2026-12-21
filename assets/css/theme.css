@@ -1564,3 +1564,53 @@ body[data-kr="literacy"] { --accent: var(--kr-kor); --accent-soft: var(--kr-kor-
   .kr-jj-row--h { display: none; }
   .kr-bk-steps li { flex-direction: column; gap: 2px; }
 }
+
+/* ── v2.2 수학 노트 전체 본문 (전자책 전체) ─────────────────────── */
+.kr-bkf-day { padding: 4px 16px 16px; }
+.kr-bkf-intro { margin: 4px 0 12px; font-size: .9rem; line-height: 1.8; color: var(--kr-body); }
+.kr-bkf-day .kr-bk-cards { grid-template-columns: minmax(0, 1fr); }
+.kr-bk-card--full .kr-bk-card__sub { margin: -6px 0 10px; font-size: .84rem; color: var(--kr-muted); }
+.kr-bkf h4 { margin: 16px 0 6px; font-size: .8rem; font-weight: 800; letter-spacing: .02em; color: var(--kr-accent); }
+.kr-bkf p, .kr-bkf li, .kr-bkf dd, .kr-bkf dt { font-size: .88rem; line-height: 1.75; color: var(--kr-body); word-break: keep-all; overflow-wrap: anywhere; }
+.kr-bkf ul, .kr-bkf ol { margin: 0; padding: 0 0 0 18px; }
+.kr-bkf li + li { margin-top: 3px; }
+.kr-bkf b { color: var(--kr-ink); }
+.kr-bkf dl { margin: 0; display: grid; grid-template-columns: minmax(80px, max-content) 1fr; gap: 4px 12px; }
+.kr-bkf dt { font-weight: 700; color: var(--kr-ink); }
+.kr-bkf dd { margin: 0; }
+.kr-bkf .kr-bkf-ex { margin: 8px 0; padding: 10px 12px; border: 1px solid var(--kr-line); border-radius: var(--kr-r-sm); background: var(--kr-paper-2); }
+.kr-bkf .kr-bkf-ans { font-weight: 700; color: var(--kr-ink); }
+.kr-bkf details, .kr-bkf-day > details { margin-top: 8px; padding: 6px 10px; border-radius: var(--kr-r-sm); background: var(--kr-paper-2); }
+.kr-bkf summary, .kr-bkf-day > details summary { cursor: pointer; font-size: .84rem; font-weight: 700; color: var(--kr-ink); }
+.kr-bkf-talk { margin-top: 12px; display: grid; gap: 4px; }
+.kr-bkf-talk p { margin: 0; font-size: .86rem; line-height: 1.65; }
+.kr-bkf-talk b { margin-right: 6px; font-size: .76rem; color: var(--kr-accent); }
+.kr-bkf-q { margin: 0; padding: 0; list-style: none; }
+.kr-bkf-q li.q { margin-top: 12px; font-weight: 700; color: var(--kr-ink); }
+.kr-bkf-q li.o { padding-left: 12px; }
+@media (max-width: 640px) { .kr-bkf dl { grid-template-columns: 1fr; } .kr-bkf dt { margin-top: 6px; } }
+/* ── v2.3 직진 독해 2권 전체 본문 ─────────────────────── */
+.kr-jjf .kr-bkf-day { padding-top: 8px; }
+.kr-jjf-pr { margin: 12px 0 0; border: 1px solid var(--kr-line); border-radius: var(--kr-r); background: var(--kr-surface); }
+.kr-jjf-pr > summary { padding: 11px 14px; cursor: pointer; font-size: .9rem; font-weight: 800; color: var(--kr-ink); }
+.kr-jjf-pr > .kr-bkf { padding: 0 14px 14px; }
+.kr-jjf-words { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.kr-jjf-w { padding: 14px; border: 1px solid var(--kr-line); border-radius: var(--kr-r-sm); background: var(--kr-paper-2); }
+.kr-jjf-w__no { margin: 0; font-size: .7rem; font-weight: 800; color: var(--kr-faint); }
+.kr-jjf-w .kr-jj-word__w { font-size: 1.15rem; }
+.kr-jjf-w .kr-jj-word__m { margin: 2px 0 8px; }
+.kr-jjf-w .kr-jj-word__split { margin: 0 0 6px; font-size: .82rem; }
+.kr-jjf-w__ex { margin: 8px 0 0; display: grid; gap: 2px; }
+.kr-jjf-en { font-size: .84rem; color: var(--kr-ink); }
+.kr-jjf-ko { font-size: .8rem; color: var(--kr-muted); }
+.kr-jjf-q { margin: 6px 0; font-weight: 700; color: var(--kr-ink) !important; }
+.kr-jjf-ch { list-style: none; padding: 0 !important; }
+.kr-jjf-pass { margin: 10px 0; padding: 12px 14px; border-radius: var(--kr-r-sm); border: 1px solid var(--kr-line); background: var(--kr-surface); font-size: .95rem !important; line-height: 1.85 !important; color: var(--kr-ink) !important; word-break: normal !important; }
+.kr-jjf-pass u { text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.kr-jjf .kr-jj-read { padding: 14px; box-shadow: none; }
+.kr-jjf .kr-jj-read em { margin-top: 2px; }
+.kr-jjf .kr-jj-read em.kr-jjf-k { color: #b23b2e; }
+.kr-jjf-chx { list-style: none; padding: 0 !important; }
+.kr-jjf-chx li + li { margin-top: 8px !important; }
+.kr-jjf-tip { margin-top: 10px; font-size: .82rem !important; color: var(--kr-muted) !important; }
+@media (max-width: 640px) { .kr-jjf-words { grid-template-columns: 1fr; } }
