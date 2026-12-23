@@ -1614,3 +1614,18 @@ body[data-kr="literacy"] { --accent: var(--kr-kor); --accent-soft: var(--kr-kor-
 .kr-jjf-chx li + li { margin-top: 8px !important; }
 .kr-jjf-tip { margin-top: 10px; font-size: .82rem !important; color: var(--kr-muted) !important; }
 @media (max-width: 640px) { .kr-jjf-words { grid-template-columns: 1fr; } }
+/* ── v2.4 수학에게 물어봐 전체 본문 ─────────────────────── */
+.kr-ask-pg { margin: 14px 0 0; padding: 16px; border: 1px solid var(--kr-line); border-radius: var(--kr-r); background: var(--kr-surface); }
+.kr-ask-pg__k { margin: 0; font-size: .72rem; font-weight: 800; letter-spacing: .04em; color: var(--kr-accent); }
+.kr-ask-pg__t { margin: 2px 0 8px; font-size: 1.02rem; font-weight: 800; color: var(--kr-ink); }
+.kr-ask-pg .kr-bkf p { margin: 6px 0; }
+.kr-ask-muted { color: var(--kr-muted) !important; font-size: .84rem !important; }
+.kr-ask-good { padding: 6px 10px; border-radius: var(--kr-r-sm); background: var(--kr-accent-soft); }
+.kr-ask-badge { display: inline-block; margin: 10px 0 2px !important; padding: 2px 10px; border-radius: 999px; background: var(--kr-accent); color: #fff !important; font-size: .76rem !important; font-weight: 800; }
+.kr-ask-tip { margin-top: 12px !important; padding: 8px 12px; border-left: 3px solid #b66900; border-radius: var(--kr-r-sm); background: var(--kr-paper-2); }
+.kr-ask-tip b { color: #b66900 !important; margin-right: 4px; }
+.kr-ask-tblw { margin: 8px 0; overflow-x: auto; }
+.kr-ask-tbl { width: 100%; border-collapse: collapse; font-size: .84rem; }
+.kr-ask-tbl th, .kr-ask-tbl td { padding: 7px 9px; border: 1px solid var(--kr-line); text-align: left; vertical-align: top; color: var(--kr-body); word-break: keep-all; }
+.kr-ask-tbl th { background: var(--kr-paper-2); color: var(--kr-ink); font-weight: 700; }
+@media (max-width: 640px) { .kr-ask-pg { padding: 12px; } }
