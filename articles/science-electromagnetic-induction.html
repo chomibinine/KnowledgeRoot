@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>자석을 움직이면 전기가 생긴다 — 전자기 유도와 발전기·변압기 | 지식뿌리 칼럼</title>
+<meta name="description" content="패러데이 법칙과 렌츠 법칙으로 전자기 유도의 세기와 방향을 정리하고, 발전기와 변압기, 고전압 송전, 무선 충전과 교통카드의 원리를 설명합니다.">
+<meta name="keywords" content="전자기 유도, 패러데이 법칙, 렌츠 법칙, 발전기, 변압기, 송전, 무선 충전, 통합과학 에너지">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/science-electromagnetic-induction.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="자석을 움직이면 전기가 생긴다 — 전자기 유도와 발전기·변압기 | 지식뿌리 칼럼">
+<meta property="og:image" content="https://knowledge-root.vercel.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:description" content="패러데이 법칙과 렌츠 법칙으로 전자기 유도의 세기와 방향을 정리하고, 발전기와 변압기, 고전압 송전, 무선 충전과 교통카드의 원리를 설명합니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/science-electromagnetic-induction.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://knowledge-root.vercel.app/assets/img/og.png">
+<meta name="twitter:title" content="자석을 움직이면 전기가 생긴다 — 전자기 유도와 발전기·변압기 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="패러데이 법칙과 렌츠 법칙으로 전자기 유도의 세기와 방향을 정리하고, 발전기와 변압기, 고전압 송전, 무선 충전과 교통카드의 원리를 설명합니다.">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"자석을 움직이면 전기가 생긴다 — 전자기 유도와 발전기·변압기","description":"패러데이 법칙과 렌츠 법칙으로 전자기 유도의 세기와 방향을 정리하고, 발전기와 변압기, 고전압 송전, 무선 충전과 교통카드의 원리를 설명합니다.",
+"inLanguage":"ko","datePublished":"2026-12-23","dateModified":"2026-12-23",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/science-electromagnetic-induction.html"}}
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/assets/css/theme.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/js/nav.js" defer></script>
+<script src="/assets/js/resume.js" defer></script>
+<script type="application/ld+json" data-kr="breadcrumb">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://knowledge-root.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "지식 칼럼", "item": "https://knowledge-root.vercel.app/articles/"}, {"@type": "ListItem", "position": 3, "name": "자석을 움직이면 전기가 생긴다 — 전자기 유도와 발전기·변압기", "item": "https://knowledge-root.vercel.app/articles/science-electromagnetic-induction.html"}]}</script>
+</head>
+<body class="kr" data-kr="articles">
+<!--KR:SHELL:START-->
+<a class="kr-skip" href="#kr-main">본문으로 건너뛰기</a>
+<header class="kr-head" id="krHead">
+<div class="kr-head__in">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<nav class="kr-menu" aria-label="주요 메뉴"><ul>
+<li class="kr-mi"><a class="kr-mi__a" href="/">홈</a></li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-kor">국어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-kor" role="group" aria-label="국어"><div class="kr-mega__group"><p class="kr-mega__gtitle">독서·문학</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/literature/"><span class="kr-mega__t">문학 개념어</span><span class="kr-mega__d">수능 문학 개념어 200</span></a><a class="kr-mega__link" href="/lang/classic-vocab/"><span class="kr-mega__t">고전 어휘</span><span class="kr-mega__d">옛말 100 · 고전 한자어 200</span></a><a class="kr-mega__link" href="/special/180s-literacy/"><span class="kr-mega__t">180초 숏폼 문해력</span><span class="kr-mega__d">3분 타임어택 독서 훈련</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">문법</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/korean-grammar/"><span class="kr-mega__t">국어 문법 &amp; 맞춤법</span><span class="kr-mega__d">문법 용어 200 · 맞춤법 20</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">어휘·한자</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/hanja/"><span class="kr-mega__t">한자 뿌리</span><span class="kr-mega__d">부수와 결합 원리 · 8급~1급</span></a><a class="kr-mega__link" href="/lang/saja/"><span class="kr-mega__t">사자성어 뿌리</span><span class="kr-mega__d">고사 유래로 익히는 수능 성어</span></a><a class="kr-mega__link" href="/lang/sokdam/"><span class="kr-mega__t">속담 뿌리</span><span class="kr-mega__d">속담 500 · 장면·예문·대화</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">국어 칼럼</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/#grammar"><span class="kr-mega__t">문법·맞춤법</span><span class="kr-mega__d">칼럼 5편</span></a><a class="kr-mega__link" href="/articles/#literature"><span class="kr-mega__t">문학·고전</span><span class="kr-mega__d">칼럼 4편</span></a><a class="kr-mega__link" href="/articles/#literacy"><span class="kr-mega__t">독서·문해력</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#hanja"><span class="kr-mega__t">한자 부수</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#saja"><span class="kr-mega__t">사자성어</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#sokdam"><span class="kr-mega__t">속담</span><span class="kr-mega__d">칼럼 5편</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-math">수학<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-math" role="group" aria-label="수학"><p class="kr-mega__eyebrow">수학</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/math/ask/"><span class="kr-mega__t">수학에게 물어봐</span><span class="kr-mega__d">개념 61개 요약 · 4권 본문 전체</span></a><a class="kr-mega__link" href="/math/concept/"><span class="kr-mega__t">공식의 뿌리</span><span class="kr-mega__d">미적분·함수가 태어난 이야기</span></a><a class="kr-mega__link" href="/math/notes/"><span class="kr-mega__t">초미비니 수학 노트</span><span class="kr-mega__d">고교 5권 · 개념 500 전체</span></a><a class="kr-mega__link" href="/articles/#math"><span class="kr-mega__t">수학 칼럼</span><span class="kr-mega__d">공식의 탄생과 개념 · 12편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-eng">영어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-eng" role="group" aria-label="영어"><div class="kr-mega__group"><p class="kr-mega__gtitle">어휘</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/voca/"><span class="kr-mega__t">VocaRoot</span><span class="kr-mega__d">접두사·어근·접미사 · 영단어 1,200</span></a><a class="kr-mega__link" href="/lang/inevitable-800/"><span class="kr-mega__t">이네비터블 800</span><span class="kr-mega__d">수능 필수 영단어 800 · 20일</span></a><a class="kr-mega__link" href="/special/audio/"><span class="kr-mega__t">ASMR 오디오 단어장</span><span class="kr-mega__d">백색소음과 듣는 영단어</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">어법</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/ask-english/"><span class="kr-mega__t">영문에게 물어봐</span><span class="kr-mega__d">수능 어법 29번 · 6장 · 18문항</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">독해</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/jikjin/"><span class="kr-mega__t">직진 독해</span><span class="kr-mega__d">앞에서부터 읽는 수능 독해 · 4단계</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">영어 칼럼</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/#voca"><span class="kr-mega__t">영어 어원</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#eng-suneung"><span class="kr-mega__t">수능 어휘·어법·독해</span><span class="kr-mega__d">칼럼 7편</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-hist">한국사<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-hist" role="group" aria-label="한국사"><p class="kr-mega__eyebrow">한국사</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/korean-history/"><span class="kr-mega__t">한국사 뿌리</span><span class="kr-mega__d">한능검 심화 개념어 400</span></a><a class="kr-mega__link" href="/articles/#history"><span class="kr-mega__t">한국사 칼럼</span><span class="kr-mega__d">흐름으로 읽는 한국사 · 6편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-soc">사회탐구<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-soc" role="group" aria-label="사회탐구"><p class="kr-mega__eyebrow">사회탐구</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/integrated-society/"><span class="kr-mega__t">통합사회 뿌리</span><span class="kr-mega__d">통합사회 1·2 핵심 개념 200</span></a><a class="kr-mega__link" href="/explore/society/"><span class="kr-mega__t">비문학 스캐너</span><span class="kr-mega__d">경제·법 개념어로 읽는 지문</span></a><a class="kr-mega__link" href="/articles/#society"><span class="kr-mega__t">사회탐구 칼럼</span><span class="kr-mega__d">통합사회·경제·법 · 8편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-sci">과학탐구<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-sci" role="group" aria-label="과학탐구"><p class="kr-mega__eyebrow">과학탐구</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/integrated-science/"><span class="kr-mega__t">통합과학 뿌리</span><span class="kr-mega__d">통합과학 1·2 핵심 개념 200</span></a><a class="kr-mega__link" href="/explore/science/"><span class="kr-mega__t">과학 용어의 뿌리</span><span class="kr-mega__d">어원으로 푸는 물리·화학·생명</span></a><a class="kr-mega__link" href="/articles/#science"><span class="kr-mega__t">과학탐구 칼럼</span><span class="kr-mega__d">통합과학·과학 용어 · 8편</span></a></div></div>
+</li>
+</ul></nav>
+<div class="kr-head__end">
+<a class="kr-head__cta" href="/special/mbti/">학습 성향 진단 <span>→</span></a>
+<button class="kr-burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="kr-drawer"><span></span><span></span></button>
+</div>
+</div></header>
+<div class="kr-drawer" id="kr-drawer" data-open="false" hidden aria-label="모바일 메뉴"><div class="kr-drawer__head"><a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a><button class="kr-drawer__close" type="button" aria-label="메뉴 닫기">✕</button></div><nav class="kr-drawer__body" aria-label="전체 메뉴"><a class="kr-dr__plain" href="/">홈</a><details class="kr-dr__grp"><summary>국어</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">독서·문학</p><a href="/lang/literature/"><b>문학 개념어</b><small>수능 문학 개념어 200</small></a><a href="/lang/classic-vocab/"><b>고전 어휘</b><small>옛말 100 · 고전 한자어 200</small></a><a href="/special/180s-literacy/"><b>180초 숏폼 문해력</b><small>3분 타임어택 독서 훈련</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">문법</p><a href="/lang/korean-grammar/"><b>국어 문법 &amp; 맞춤법</b><small>문법 용어 200 · 맞춤법 20</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어휘·한자</p><a href="/lang/hanja/"><b>한자 뿌리</b><small>부수와 결합 원리 · 8급~1급</small></a><a href="/lang/saja/"><b>사자성어 뿌리</b><small>고사 유래로 익히는 수능 성어</small></a><a href="/lang/sokdam/"><b>속담 뿌리</b><small>속담 500 · 장면·예문·대화</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">국어 칼럼</p><a href="/articles/#grammar"><b>문법·맞춤법</b><small>칼럼 5편</small></a><a href="/articles/#literature"><b>문학·고전</b><small>칼럼 4편</small></a><a href="/articles/#literacy"><b>독서·문해력</b><small>칼럼 3편</small></a><a href="/articles/#hanja"><b>한자 부수</b><small>칼럼 3편</small></a><a href="/articles/#saja"><b>사자성어</b><small>칼럼 3편</small></a><a href="/articles/#sokdam"><b>속담</b><small>칼럼 5편</small></a></div></details><details class="kr-dr__grp"><summary>수학</summary><div class="kr-dr__list"><a href="/math/ask/"><b>수학에게 물어봐</b><small>고교 5과목 · 핵심 개념 61개</small></a><a href="/math/concept/"><b>공식의 뿌리</b><small>미적분·함수가 태어난 이야기</small></a><a href="/math/notes/"><b>초미비니 수학 노트</b><small>고교 5권 · 개념 500 전체</small></a><a href="/articles/#math"><b>수학 칼럼</b><small>공식의 탄생과 개념 · 12편</small></a></div></details><details class="kr-dr__grp"><summary>영어</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어휘</p><a href="/lang/voca/"><b>VocaRoot</b><small>접두사·어근·접미사 · 영단어 1,200</small></a><a href="/lang/inevitable-800/"><b>이네비터블 800</b><small>수능 필수 영단어 800 · 20일</small></a><a href="/special/audio/"><b>ASMR 오디오 단어장</b><small>백색소음과 듣는 영단어</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어법</p><a href="/lang/ask-english/"><b>영문에게 물어봐</b><small>수능 어법 29번 · 6장 · 18문항</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">독해</p><a href="/lang/jikjin/"><b>직진 독해</b><small>앞에서부터 읽는 수능 독해 · 4단계</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">영어 칼럼</p><a href="/articles/#voca"><b>영어 어원</b><small>칼럼 3편</small></a><a href="/articles/#eng-suneung"><b>수능 어휘·어법·독해</b><small>칼럼 7편</small></a></div></details><details class="kr-dr__grp"><summary>한국사</summary><div class="kr-dr__list"><a href="/explore/korean-history/"><b>한국사 뿌리</b><small>한능검 심화 개념어 400</small></a><a href="/articles/#history"><b>한국사 칼럼</b><small>흐름으로 읽는 한국사 · 6편</small></a></div></details><details class="kr-dr__grp"><summary>사회탐구</summary><div class="kr-dr__list"><a href="/explore/integrated-society/"><b>통합사회 뿌리</b><small>통합사회 1·2 핵심 개념 200</small></a><a href="/explore/society/"><b>비문학 스캐너</b><small>경제·법 개념어로 읽는 지문</small></a><a href="/articles/#society"><b>사회탐구 칼럼</b><small>통합사회·경제·법 · 8편</small></a></div></details><details class="kr-dr__grp"><summary>과학탐구</summary><div class="kr-dr__list"><a href="/explore/integrated-science/"><b>통합과학 뿌리</b><small>통합과학 1·2 핵심 개념 200</small></a><a href="/explore/science/"><b>과학 용어의 뿌리</b><small>어원으로 푸는 물리·화학·생명</small></a><a href="/articles/#science"><b>과학탐구 칼럼</b><small>통합과학·과학 용어 · 8편</small></a></div></details><a class="kr-dr__plain" href="/articles/" aria-current="page">지식 칼럼 전체 67편</a><a class="kr-dr__plain" href="/special/mbti/">학습 성향 진단</a><a class="kr-dr__plain" href="/about.html">소개</a><a class="kr-dr__cta" href="/special/mbti/">오늘의 학습 코스 진단 →</a><div class="kr-dr__meta"><a href="/terms.html">이용약관</a><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a></div></nav></div>
+<div class="kr-scrim" id="kr-scrim" data-open="false" hidden></div>
+<!--KR:SHELL:END-->
+<!--KR:CRUMB:START--><nav class="kr-crumb" aria-label="현재 위치"><div class="kr-crumb__in"><ol><li><a href="/">홈</a></li><li><a href="/articles/">지식 칼럼</a></li><li><a href="/articles/#science">과학탐구</a></li><li aria-current="page">자석을 움직이면 전기가 생긴다 — 전자기 유도와 발전기·변압기</li></ol><span class="kr-crumb__badge">Column</span></div></nav><!--KR:CRUMB:END-->
+
+<div class="kr-progress" aria-hidden="true"></div>
+
+<main id="kr-main" class="kr-wrap">
+  <article class="kr-article" data-topic="explore">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="./index.html#science">통합과학 · 통합과학 뿌리</a>
+      <h1>자석을 움직이면 전기가 생긴다 — 전자기 유도와 발전기·변압기</h1>
+      <p>패러데이 법칙과 렌츠 법칙으로 전자기 유도의 세기와 방향을 정리하고, 발전기와 변압기, 고전압 송전, 무선 충전과 교통카드의 원리를 설명합니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-23">2026. 12. 23</time><span>·</span>
+<span>약 5분</span><span>·</span>
+<span>3,003자</span>
+    </div>
+    <div class="kr-prose">
+<p>스마트폰을 충전 패드에 올려놓기만 해도 충전되고, 교통카드를 단말기에 대기만 해도 요금이 결제됩니다. 전선을 꽂지 않았는데 어떻게 전기가 생길까요? 답은 <strong>전자기 유도</strong>입니다. 발전소에서 전기를 만드는 원리도, 변전소에서 전압을 바꾸는 원리도 모두 같은 현상입니다. 이 칼럼은 전자기 유도의 원리와 법칙, 그리고 발전기와 변압기, 생활 속 활용을 차례로 정리합니다.</p>
+
+<h2>1. 전류가 자기장을 만든다면, 거꾸로도 될까</h2>
+<p>1820년 외르스테드는 전류가 흐르는 도선 옆에서 나침반 바늘이 움직이는 것을 발견했습니다. 전류가 자기장을 만든다는 사실이 알려지자, 과학자들은 반대로 자기장으로 전류를 만들 수 있는지 궁금해했습니다. 1831년 <strong>패러데이</strong>가 그 답을 찾았습니다. 코일 근처에서 자석을 움직이면 코일에 전류가 흐른다는 것입니다.</p>
+<p>중요한 점은 자석이 가만히 있으면 전류가 흐르지 않는다는 것입니다. 전류는 코일을 지나는 자기장, 더 정확히는 코일을 통과하는 자기 선속이 <strong>변할 때만</strong> 생깁니다. 이렇게 자기장의 변화로 전류가 생기는 현상이 전자기 유도이고, 이때 흐르는 전류를 유도 전류라고 합니다.</p>
+
+<h2>2. 유도 전류의 세기 — 패러데이 법칙</h2>
+<p>유도 전류를 만드는 힘인 유도 기전력은 코일을 통과하는 자기 선속이 <strong>빨리 변할수록</strong>, 코일을 <strong>많이 감을수록</strong> 커집니다. 이것이 패러데이 법칙입니다. 그래서 실험에서 유도 전류를 키우려면 다음과 같이 합니다.</p>
+<ul>
+<li>자석을 더 빠르게 움직입니다.</li>
+<li>더 센 자석을 씁니다.</li>
+<li>코일의 감은 수를 늘립니다.</li>
+</ul>
+<p>자석을 코일 속에 넣은 채 멈추면 아무리 센 자석이라도 유도 전류는 0입니다. “세기”가 아니라 “변화”가 핵심이라는 점을 꼭 기억해야 합니다.</p>
+
+<h2>3. 유도 전류의 방향 — 렌츠 법칙</h2>
+<p>유도 전류는 아무 방향으로나 흐르지 않습니다. <strong>자기 선속의 변화를 방해하는 방향</strong>으로 흐릅니다. 이것이 렌츠 법칙입니다. 자석의 N극을 코일에 가까이 가져가면, 코일은 다가오는 N극을 밀어내도록 자석 쪽 끝이 N극이 되게 전류가 흐릅니다. 반대로 N극을 멀어지게 하면, 멀어지는 N극을 붙잡도록 자석 쪽 끝이 S극이 되게 전류가 흐릅니다.</p>
+<p>렌츠 법칙은 에너지 보존과 연결됩니다. 만약 유도 전류가 변화를 돕는 방향으로 흐른다면, 자석을 조금만 밀어도 저절로 점점 빨라지며 끝없이 전기가 생기게 됩니다. 그런 일은 일어나지 않습니다. 자석을 움직이는 데 쓴 일이 전기 에너지로 바뀌는 것입니다.</p>
+
+<h2>4. 발전기 — 운동 에너지를 전기 에너지로</h2>
+<p>발전기는 자석 사이에서 코일을 회전시키거나, 코일 안에서 자석을 회전시켜 자기 선속을 계속 변하게 만드는 장치입니다. 그 결과 코일에 유도 전류가 계속 흐릅니다. 화력·원자력 발전은 증기로, 수력 발전은 떨어지는 물로, 풍력 발전은 바람으로 발전기의 터빈을 돌립니다. 에너지원은 달라도 마지막 단계는 모두 전자기 유도입니다. 회전하는 코일에서는 자기 선속이 커졌다 작아졌다를 되풀이하므로 전류의 방향이 주기적으로 바뀌는 <strong>교류</strong>가 만들어집니다.</p>
+<p>태양광 발전은 예외입니다. 태양 전지는 빛 에너지를 직접 전기 에너지로 바꾸므로 발전기를 돌리지 않습니다.</p>
+
+<h2>5. 변압기와 송전 — 왜 높은 전압으로 보낼까</h2>
+<p>변압기는 철심에 두 코일을 감은 장치입니다. 1차 코일에 교류가 흐르면 철심 속 자기장이 계속 변하고, 그 변화가 2차 코일에 전자기 유도를 일으킵니다. 이때 전압의 비는 코일을 감은 수의 비와 같습니다. 1차 코일을 100번, 2차 코일을 1,000번 감았다면 전압이 10배로 높아집니다. 변압기는 자기장의 변화를 이용하므로 교류에서만 작동합니다.</p>
+<p>발전소는 만든 전기를 매우 높은 전압으로 바꾸어 멀리 보냅니다. 같은 전력을 보낼 때 전압을 높이면 전류가 작아지는데, 송전선에서 열로 잃는 전력은 전류의 제곱에 비례하기 때문입니다. 전압을 10배로 높이면 전류는 10분의 1이 되고, 열로 잃는 전력은 100분의 1로 줄어듭니다. 그리고 우리 집 가까이의 변압기에서 다시 전압을 낮추어 220V로 씁니다.</p>
+
+<div class="kr-table-wrap">
+<table class="kr-table">
+<caption>표 1. 생활 속 전자기 유도</caption>
+<thead><tr><th>장치</th><th>변하는 자기장을 만드는 방법</th><th>유도 전류의 쓰임</th></tr></thead>
+<tbody>
+<tr><td>발전기</td><td>코일 또는 자석의 회전</td><td>전기 생산</td></tr>
+<tr><td>변압기</td><td>1차 코일의 교류</td><td>전압 바꾸기</td></tr>
+<tr><td>무선 충전기</td><td>충전 패드 코일의 교류</td><td>스마트폰 배터리 충전</td></tr>
+<tr><td>교통카드</td><td>단말기가 만드는 변하는 자기장</td><td>카드 칩 작동</td></tr>
+<tr><td>인덕션 레인지</td><td>코일의 교류</td><td>냄비 바닥에 생긴 전류로 열 발생</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote>자기장이 있다고 전기가 생기지 않는다. 자기장이 변할 때 전기가 생긴다.</blockquote>
+
+<p>전자기 유도는 안전 장치에도 쓰입니다. 공항 검색대의 금속 탐지기는 변하는 자기장을 만들어 금속 물체에 유도 전류를 일으키고, 그 전류가 만드는 자기장을 감지해 금속을 찾아냅니다. 전기 기타의 픽업도 자석 위에서 진동하는 금속 줄이 코일 속 자기장을 바꾸어 전기 신호를 만듭니다. 이처럼 “움직임이나 변화가 전기 신호로 바뀐다”는 원리는 생각보다 많은 곳에 숨어 있습니다.</p>
+
+<h2>6. 시험에서 자주 헷갈리는 점</h2>
+<ul>
+<li>자석이 코일 안에 정지해 있으면 유도 전류는 흐르지 않습니다.</li>
+<li>유도 전류는 자기 선속의 변화를 방해하는 방향으로 흐릅니다. 돕는 방향이 아닙니다.</li>
+<li>변압기는 직류에서는 작동하지 않습니다.</li>
+<li>고전압 송전의 목적은 전류를 줄여 송전선에서 열로 잃는 전력을 줄이는 것입니다.</li>
+</ul>
+
+<h2>7. 스스로 확인하기</h2>
+<ul>
+<li><strong>Q1.</strong> 유도 전류를 크게 하는 방법 두 가지는?<br>→ 자석을 더 빠르게 움직이기, 코일의 감은 수를 늘리기, 더 센 자석 쓰기 가운데 두 가지입니다.</li>
+<li><strong>Q2.</strong> 1차 코일 200회, 2차 코일 50회인 변압기에 220V를 걸면 2차 쪽 전압은?<br>→ 감은 수의 비가 4 대 1이므로 55V입니다.</li>
+<li><strong>Q3.</strong> 송전 전압을 2배로 높이면 송전선에서 잃는 전력은 어떻게 될까요?<br>→ 전류가 절반이 되므로 잃는 전력은 4분의 1이 됩니다.</li>
+</ul>
+
+<h2>8. 정리</h2>
+<ul>
+<li>전자기 유도는 코일을 지나는 자기 선속이 변할 때 유도 전류가 생기는 현상이다.</li>
+<li>유도 기전력은 변화가 빠를수록, 감은 수가 많을수록 크다(패러데이 법칙).</li>
+<li>유도 전류는 변화를 방해하는 방향으로 흐른다(렌츠 법칙).</li>
+<li>발전기, 변압기, 무선 충전, 교통카드, 인덕션은 모두 전자기 유도를 이용한다.</li>
+</ul>
+<h2>참고 자료</h2>
+<ul>
+<li>교육부 고시 고등학교 과학과 교육과정 — 통합과학 ‘발전기와 전기 에너지’ 내용</li>
+<li>한국전력공사 — 전력 계통과 송배전 안내</li>
+</ul>
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>통합과학 뿌리로 바로 확인하기</strong>통합과학 1·2 핵심 개념 200을 다루는 학습 모듈에서 에너지 개념을 문제로 점검해 보세요.</p>
+      <a class="kr-btn" href="../explore/integrated-science/index.html">퀴즈 풀기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./science-entropy-inertia.html">
+        <span class="kr-card__badge">과학탐구</span>
+        <h3>엔트로피·관성·동위원소 — 물리·화학 용어의 그리스어 뿌리</h3>
+        <p>엔트로피, 관성, 동위원소의 이름에는 발견자의 문제의식이 담겨 있습니다. 어원으로 개념을 다시 세웁니다.</p>
+        <span class="kr-card__more">5분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./science-plate-boundaries.html">
+        <span class="kr-card__badge">과학탐구</span>
+        <h3>발산·수렴·보존 경계 — 판 구조론으로 읽는 지진과 화산</h3>
+        <p>판이 멀어지는 곳, 가까워지는 곳, 어긋나는 곳에서 생기는 지형과 지진·화산을 표로 정리합니다. 우리나라 지진과 판의 관계도 함께 살펴봅니다.</p>
+        <span class="kr-card__more">5분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<!--KR:FOOT:START-->
+<footer class="kr-foot">
+<div class="kr-foot__in">
+<div class="kr-foot__brand">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<p class="kr-foot__tag">암기하지 마세요, 뿌리부터 이해하세요. 국어·영어·한자·수학·사회·과학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다.</p>
+<p class="kr-foot__mail">콘텐츠 제보·문의 <a href="mailto:chomibinine@gmail.com">chomibinine@gmail.com</a></p>
+</div>
+<nav class="kr-foot__cols" aria-label="사이트맵">
+<div data-accent="kor"><h2>국어</h2><ul>
+<li><a href="/lang/literature/">문학 개념어</a></li>
+<li><a href="/lang/classic-vocab/">고전 어휘</a></li>
+<li><a href="/special/180s-literacy/">180초 숏폼 문해력</a></li>
+<li><a href="/lang/korean-grammar/">국어 문법 &amp; 맞춤법</a></li>
+<li><a href="/lang/hanja/">한자 뿌리</a></li>
+<li><a href="/lang/saja/">사자성어 뿌리</a></li>
+<li><a href="/lang/sokdam/">속담 뿌리</a></li>
+</ul></div>
+<div data-accent="math"><h2>수학</h2><ul>
+<li><a href="/math/ask/">수학에게 물어봐</a></li>
+<li><a href="/math/concept/">공식의 뿌리</a></li>
+<li><a href="/math/notes/">초미비니 수학 노트</a></li>
+</ul></div>
+<div data-accent="eng"><h2>영어</h2><ul>
+<li><a href="/lang/voca/">VocaRoot</a></li>
+<li><a href="/lang/inevitable-800/">이네비터블 800</a></li>
+<li><a href="/special/audio/">ASMR 오디오 단어장</a></li>
+<li><a href="/lang/ask-english/">영문에게 물어봐</a></li>
+<li><a href="/lang/jikjin/">직진 독해</a></li>
+</ul></div>
+<div data-accent="hist"><h2>한국사</h2><ul>
+<li><a href="/explore/korean-history/">한국사 뿌리</a></li>
+</ul></div>
+<div data-accent="exp"><h2>사회탐구</h2><ul>
+<li><a href="/explore/integrated-society/">통합사회 뿌리</a></li>
+<li><a href="/explore/society/">비문학 스캐너</a></li>
+</ul></div>
+<div data-accent="sci"><h2>과학탐구</h2><ul>
+<li><a href="/explore/integrated-science/">통합과학 뿌리</a></li>
+<li><a href="/explore/science/">과학 용어의 뿌리</a></li>
+</ul></div>
+<div><h2>칼럼·사이트</h2><ul>
+<li><a href="/articles/">지식 칼럼 67편</a></li>
+<li><a href="/special/mbti/">학습 성향 진단</a></li>
+<li><a href="/about.html">소개</a></li>
+<li><a href="/terms.html">이용약관</a></li>
+<li><a href="/privacy.html">개인정보처리방침</a></li>
+<li><a href="/contact.html">문의</a></li>
+</ul></div>
+</nav>
+</div>
+<div class="kr-foot__bar">
+<p>© 2026 지식뿌리 (Knowledge Root). 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+<a class="kr-foot__counter" href="https://hits.sh/chomibinine.github.io/knowledgeroot/" target="_blank" rel="noopener" aria-label="방문자 통계 보기"><img alt="방문자 수" src="https://hits.sh/chomibinine.github.io/knowledgeroot.svg?view=today-total&label=VISITORS&color=14161a&labelColor=F4F0E7" loading="lazy"></a>
+</div>
+</footer>
+<!--KR:FOOT:END-->
+</body>
+</html>
