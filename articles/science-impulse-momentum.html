@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<title>에어백은 충격을 줄이지 않는다 — 운동량과 충격량으로 보는 안전장치 | 지식뿌리 칼럼</title>
+<meta name="description" content="운동량과 충격량의 뜻, 충격량이 운동량의 변화량과 같은 까닭, 시간을 늘려 힘을 줄이는 에어백·안전벨트·헬멧의 원리와 운동량 보존 법칙을 계산 예시와 함께 정리합니다.">
+<meta name="keywords" content="운동량, 충격량, 에어백, 안전벨트, 운동량 보존, 뉴턴 운동 법칙, 작용 반작용, 통합과학 역학">
+<meta name="author" content="지식뿌리 (Knowledge Root)">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://knowledge-root.vercel.app/articles/science-impulse-momentum.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
+<meta property="og:title" content="에어백은 충격을 줄이지 않는다 — 운동량과 충격량으로 보는 안전장치 | 지식뿌리 칼럼">
+<meta property="og:image" content="https://knowledge-root.vercel.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:description" content="운동량과 충격량의 뜻, 충격량이 운동량의 변화량과 같은 까닭, 시간을 늘려 힘을 줄이는 에어백·안전벨트·헬멧의 원리와 운동량 보존 법칙을 계산 예시와 함께 정리합니다.">
+<meta property="og:url" content="https://knowledge-root.vercel.app/articles/science-impulse-momentum.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://knowledge-root.vercel.app/assets/img/og.png">
+<meta name="twitter:title" content="에어백은 충격을 줄이지 않는다 — 운동량과 충격량으로 보는 안전장치 | 지식뿌리 칼럼">
+<meta name="twitter:description" content="운동량과 충격량의 뜻, 충격량이 운동량의 변화량과 같은 까닭, 시간을 늘려 힘을 줄이는 에어백·안전벨트·헬멧의 원리와 운동량 보존 법칙을 계산 예시와 함께 정리합니다.">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9954282181306694" crossorigin="anonymous"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article",
+"headline":"에어백은 충격을 줄이지 않는다 — 운동량과 충격량으로 보는 안전장치","description":"운동량과 충격량의 뜻, 충격량이 운동량의 변화량과 같은 까닭, 시간을 늘려 힘을 줄이는 에어백·안전벨트·헬멧의 원리와 운동량 보존 법칙을 계산 예시와 함께 정리합니다.",
+"inLanguage":"ko","datePublished":"2026-12-26","dateModified":"2026-12-26",
+"author":{"@type":"Organization","name":"지식뿌리"},
+"publisher":{"@type":"Organization","name":"지식뿌리"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/science-impulse-momentum.html"}}
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/assets/css/theme.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/js/nav.js" defer></script>
+<script src="/assets/js/resume.js" defer></script>
+<script type="application/ld+json" data-kr="breadcrumb">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://knowledge-root.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "지식 칼럼", "item": "https://knowledge-root.vercel.app/articles/"}, {"@type": "ListItem", "position": 3, "name": "에어백은 충격을 줄이지 않는다 — 운동량과 충격량으로 보는 안전장치", "item": "https://knowledge-root.vercel.app/articles/science-impulse-momentum.html"}]}</script>
+</head>
+<body class="kr" data-kr="articles">
+<!--KR:SHELL:START-->
+<a class="kr-skip" href="#kr-main">본문으로 건너뛰기</a>
+<header class="kr-head" id="krHead">
+<div class="kr-head__in">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<nav class="kr-menu" aria-label="주요 메뉴"><ul>
+<li class="kr-mi"><a class="kr-mi__a" href="/">홈</a></li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-kor">국어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-kor" role="group" aria-label="국어"><div class="kr-mega__group"><p class="kr-mega__gtitle">독서·문학</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/literature/"><span class="kr-mega__t">문학 개념어</span><span class="kr-mega__d">수능 문학 개념어 200</span></a><a class="kr-mega__link" href="/lang/classic-vocab/"><span class="kr-mega__t">고전 어휘</span><span class="kr-mega__d">옛말 100 · 고전 한자어 200</span></a><a class="kr-mega__link" href="/special/180s-literacy/"><span class="kr-mega__t">180초 숏폼 문해력</span><span class="kr-mega__d">3분 타임어택 독서 훈련</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">문법</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/korean-grammar/"><span class="kr-mega__t">국어 문법 &amp; 맞춤법</span><span class="kr-mega__d">문법 용어 200 · 맞춤법 20</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">어휘·한자</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/hanja/"><span class="kr-mega__t">한자 뿌리</span><span class="kr-mega__d">부수와 결합 원리 · 8급~1급</span></a><a class="kr-mega__link" href="/lang/saja/"><span class="kr-mega__t">사자성어 뿌리</span><span class="kr-mega__d">고사 유래로 익히는 수능 성어</span></a><a class="kr-mega__link" href="/lang/sokdam/"><span class="kr-mega__t">속담 뿌리</span><span class="kr-mega__d">속담 500 · 장면·예문·대화</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">국어 칼럼</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/#grammar"><span class="kr-mega__t">문법·맞춤법</span><span class="kr-mega__d">칼럼 5편</span></a><a class="kr-mega__link" href="/articles/#literature"><span class="kr-mega__t">문학·고전</span><span class="kr-mega__d">칼럼 4편</span></a><a class="kr-mega__link" href="/articles/#literacy"><span class="kr-mega__t">독서·문해력</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#hanja"><span class="kr-mega__t">한자 부수</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#saja"><span class="kr-mega__t">사자성어</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#sokdam"><span class="kr-mega__t">속담</span><span class="kr-mega__d">칼럼 5편</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-math">수학<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-math" role="group" aria-label="수학"><p class="kr-mega__eyebrow">수학</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/math/ask/"><span class="kr-mega__t">수학에게 물어봐</span><span class="kr-mega__d">개념 61개 요약 · 4권 본문 전체</span></a><a class="kr-mega__link" href="/math/concept/"><span class="kr-mega__t">공식의 뿌리</span><span class="kr-mega__d">미적분·함수가 태어난 이야기</span></a><a class="kr-mega__link" href="/math/notes/"><span class="kr-mega__t">초미비니 수학 노트</span><span class="kr-mega__d">고교 5권 · 개념 500 전체</span></a><a class="kr-mega__link" href="/articles/#math"><span class="kr-mega__t">수학 칼럼</span><span class="kr-mega__d">공식의 탄생과 개념 · 12편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-eng">영어<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega kr-mega--wide" id="kr-mega-eng" role="group" aria-label="영어"><div class="kr-mega__group"><p class="kr-mega__gtitle">어휘</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/lang/voca/"><span class="kr-mega__t">VocaRoot</span><span class="kr-mega__d">접두사·어근·접미사 · 영단어 1,200</span></a><a class="kr-mega__link" href="/lang/inevitable-800/"><span class="kr-mega__t">이네비터블 800</span><span class="kr-mega__d">수능 필수 영단어 800 · 20일</span></a><a class="kr-mega__link" href="/special/audio/"><span class="kr-mega__t">ASMR 오디오 단어장</span><span class="kr-mega__d">백색소음과 듣는 영단어</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">어법</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/ask-english/"><span class="kr-mega__t">영문에게 물어봐</span><span class="kr-mega__d">수능 어법 29번 · 6장 · 18문항</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">독해</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/lang/jikjin/"><span class="kr-mega__t">직진 독해</span><span class="kr-mega__d">앞에서부터 읽는 수능 독해 · 4단계</span></a></div></div><div class="kr-mega__group"><p class="kr-mega__gtitle">영어 칼럼</p><div class="kr-mega__grid kr-mega__grid--2"><a class="kr-mega__link" href="/articles/#voca"><span class="kr-mega__t">영어 어원</span><span class="kr-mega__d">칼럼 3편</span></a><a class="kr-mega__link" href="/articles/#eng-suneung"><span class="kr-mega__t">수능 어휘·어법·독해</span><span class="kr-mega__d">칼럼 9편</span></a></div></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-hist">한국사<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-hist" role="group" aria-label="한국사"><p class="kr-mega__eyebrow">한국사</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/korean-history/"><span class="kr-mega__t">한국사 뿌리</span><span class="kr-mega__d">한능검 심화 개념어 400</span></a><a class="kr-mega__link" href="/articles/#history"><span class="kr-mega__t">한국사 칼럼</span><span class="kr-mega__d">흐름으로 읽는 한국사 · 8편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-soc">사회탐구<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-soc" role="group" aria-label="사회탐구"><p class="kr-mega__eyebrow">사회탐구</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/integrated-society/"><span class="kr-mega__t">통합사회 뿌리</span><span class="kr-mega__d">통합사회 1·2 핵심 개념 200</span></a><a class="kr-mega__link" href="/explore/society/"><span class="kr-mega__t">비문학 스캐너</span><span class="kr-mega__d">경제·법 개념어로 읽는 지문</span></a><a class="kr-mega__link" href="/articles/#society"><span class="kr-mega__t">사회탐구 칼럼</span><span class="kr-mega__d">통합사회·경제·법 · 10편</span></a></div></div>
+</li>
+<li class="kr-mi kr-mi--sub" data-open="false">
+<button class="kr-mi__a kr-mi__btn" type="button" aria-expanded="false" aria-controls="kr-mega-sci">과학탐구<svg class="kr-mi__chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.6 5 6.6 8 3.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="kr-mega" id="kr-mega-sci" role="group" aria-label="과학탐구"><p class="kr-mega__eyebrow">과학탐구</p><div class="kr-mega__grid"><a class="kr-mega__link" href="/explore/integrated-science/"><span class="kr-mega__t">통합과학 뿌리</span><span class="kr-mega__d">통합과학 1·2 핵심 개념 200</span></a><a class="kr-mega__link" href="/explore/science/"><span class="kr-mega__t">과학 용어의 뿌리</span><span class="kr-mega__d">어원으로 푸는 물리·화학·생명</span></a><a class="kr-mega__link" href="/articles/#science"><span class="kr-mega__t">과학탐구 칼럼</span><span class="kr-mega__d">통합과학·과학 용어 · 10편</span></a></div></div>
+</li>
+</ul></nav>
+<div class="kr-head__end">
+<a class="kr-head__cta" href="/special/mbti/">학습 성향 진단 <span>→</span></a>
+<button class="kr-burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="kr-drawer"><span></span><span></span></button>
+</div>
+</div></header>
+<div class="kr-drawer" id="kr-drawer" data-open="false" hidden aria-label="모바일 메뉴"><div class="kr-drawer__head"><a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a><button class="kr-drawer__close" type="button" aria-label="메뉴 닫기">✕</button></div><nav class="kr-drawer__body" aria-label="전체 메뉴"><a class="kr-dr__plain" href="/">홈</a><details class="kr-dr__grp"><summary>국어</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">독서·문학</p><a href="/lang/literature/"><b>문학 개념어</b><small>수능 문학 개념어 200</small></a><a href="/lang/classic-vocab/"><b>고전 어휘</b><small>옛말 100 · 고전 한자어 200</small></a><a href="/special/180s-literacy/"><b>180초 숏폼 문해력</b><small>3분 타임어택 독서 훈련</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">문법</p><a href="/lang/korean-grammar/"><b>국어 문법 &amp; 맞춤법</b><small>문법 용어 200 · 맞춤법 20</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어휘·한자</p><a href="/lang/hanja/"><b>한자 뿌리</b><small>부수와 결합 원리 · 8급~1급</small></a><a href="/lang/saja/"><b>사자성어 뿌리</b><small>고사 유래로 익히는 수능 성어</small></a><a href="/lang/sokdam/"><b>속담 뿌리</b><small>속담 500 · 장면·예문·대화</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">국어 칼럼</p><a href="/articles/#grammar"><b>문법·맞춤법</b><small>칼럼 5편</small></a><a href="/articles/#literature"><b>문학·고전</b><small>칼럼 4편</small></a><a href="/articles/#literacy"><b>독서·문해력</b><small>칼럼 3편</small></a><a href="/articles/#hanja"><b>한자 부수</b><small>칼럼 3편</small></a><a href="/articles/#saja"><b>사자성어</b><small>칼럼 3편</small></a><a href="/articles/#sokdam"><b>속담</b><small>칼럼 5편</small></a></div></details><details class="kr-dr__grp"><summary>수학</summary><div class="kr-dr__list"><a href="/math/ask/"><b>수학에게 물어봐</b><small>고교 5과목 · 핵심 개념 61개</small></a><a href="/math/concept/"><b>공식의 뿌리</b><small>미적분·함수가 태어난 이야기</small></a><a href="/math/notes/"><b>초미비니 수학 노트</b><small>고교 5권 · 개념 500 전체</small></a><a href="/articles/#math"><b>수학 칼럼</b><small>공식의 탄생과 개념 · 12편</small></a></div></details><details class="kr-dr__grp"><summary>영어</summary><div class="kr-dr__list"><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어휘</p><a href="/lang/voca/"><b>VocaRoot</b><small>접두사·어근·접미사 · 영단어 1,200</small></a><a href="/lang/inevitable-800/"><b>이네비터블 800</b><small>수능 필수 영단어 800 · 20일</small></a><a href="/special/audio/"><b>ASMR 오디오 단어장</b><small>백색소음과 듣는 영단어</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">어법</p><a href="/lang/ask-english/"><b>영문에게 물어봐</b><small>수능 어법 29번 · 6장 · 18문항</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">독해</p><a href="/lang/jikjin/"><b>직진 독해</b><small>앞에서부터 읽는 수능 독해 · 4단계</small></a><p class="kr-mega__gtitle" style="margin:10px 10px 4px">영어 칼럼</p><a href="/articles/#voca"><b>영어 어원</b><small>칼럼 3편</small></a><a href="/articles/#eng-suneung"><b>수능 어휘·어법·독해</b><small>칼럼 9편</small></a></div></details><details class="kr-dr__grp"><summary>한국사</summary><div class="kr-dr__list"><a href="/explore/korean-history/"><b>한국사 뿌리</b><small>한능검 심화 개념어 400</small></a><a href="/articles/#history"><b>한국사 칼럼</b><small>흐름으로 읽는 한국사 · 8편</small></a></div></details><details class="kr-dr__grp"><summary>사회탐구</summary><div class="kr-dr__list"><a href="/explore/integrated-society/"><b>통합사회 뿌리</b><small>통합사회 1·2 핵심 개념 200</small></a><a href="/explore/society/"><b>비문학 스캐너</b><small>경제·법 개념어로 읽는 지문</small></a><a href="/articles/#society"><b>사회탐구 칼럼</b><small>통합사회·경제·법 · 10편</small></a></div></details><details class="kr-dr__grp"><summary>과학탐구</summary><div class="kr-dr__list"><a href="/explore/integrated-science/"><b>통합과학 뿌리</b><small>통합과학 1·2 핵심 개념 200</small></a><a href="/explore/science/"><b>과학 용어의 뿌리</b><small>어원으로 푸는 물리·화학·생명</small></a><a href="/articles/#science"><b>과학탐구 칼럼</b><small>통합과학·과학 용어 · 10편</small></a></div></details><a class="kr-dr__plain" href="/articles/" aria-current="page">지식 칼럼 전체 75편</a><a class="kr-dr__plain" href="/special/mbti/">학습 성향 진단</a><a class="kr-dr__plain" href="/about.html">소개</a><a class="kr-dr__cta" href="/special/mbti/">오늘의 학습 코스 진단 →</a><div class="kr-dr__meta"><a href="/terms.html">이용약관</a><a href="/privacy.html">개인정보처리방침</a><a href="/contact.html">문의</a></div></nav></div>
+<div class="kr-scrim" id="kr-scrim" data-open="false" hidden></div>
+<!--KR:SHELL:END-->
+<!--KR:CRUMB:START--><nav class="kr-crumb" aria-label="현재 위치"><div class="kr-crumb__in"><ol><li><a href="/">홈</a></li><li><a href="/articles/">지식 칼럼</a></li><li><a href="/articles/#science">과학탐구</a></li><li aria-current="page">에어백은 충격을 줄이지 않는다 — 운동량과 충격량으로 보는 안전장치</li></ol><span class="kr-crumb__badge">Column</span></div></nav><!--KR:CRUMB:END-->
+
+<div class="kr-progress" aria-hidden="true"></div>
+
+<main id="kr-main" class="kr-wrap">
+  <article class="kr-article" data-topic="explore">
+    <header class="kr-hero kr-hero--left" style="padding-bottom:8px">
+      <a class="kr-eyebrow" href="./index.html#science">통합과학 · 통합과학 뿌리</a>
+      <h1>에어백은 충격을 줄이지 않는다 — 운동량과 충격량으로 보는 안전장치</h1>
+      <p>운동량과 충격량의 뜻, 충격량이 운동량의 변화량과 같은 까닭, 시간을 늘려 힘을 줄이는 에어백·안전벨트·헬멧의 원리와 운동량 보존 법칙을 계산 예시와 함께 정리합니다.</p>
+    </header>
+    <div class="kr-article__meta">
+      <span>지식뿌리 편집부</span><span>·</span>
+      <time datetime="2026-12-26">2026. 12. 26</time><span>·</span>
+<span>약 5분</span><span>·</span>
+<span>3,067자</span>
+    </div>
+    <div class="kr-prose">
+<p>계란을 맨바닥에 떨어뜨리면 깨지지만 방석 위에 떨어뜨리면 멀쩡합니다. 야구 선수는 공을 받을 때 글러브를 뒤로 빼고, 자동차에는 에어백이 있습니다. 이 장면들은 모두 하나의 원리로 설명됩니다. <strong>충격량은 운동량의 변화와 같고, 같은 충격량이라도 시간을 길게 늘리면 받는 힘은 작아진다</strong>는 원리입니다. 이 칼럼은 운동량과 충격량의 뜻을 정리하고, 생활 속 안전장치에 이 원리가 어떻게 쓰이는지 살펴봅니다.</p>
+
+<h2>1. 운동량 — 움직이는 물체가 가진 ‘기세’</h2>
+<p>같은 속도로 달려오는 자전거와 트럭 가운데 트럭을 멈추기가 훨씬 어렵습니다. 같은 무게의 공이라도 빠른 공을 받을 때 손이 더 아픕니다. 이처럼 움직이는 물체의 기세는 질량과 속도에 모두 비례하는데, 이를 <strong>운동량</strong>이라고 합니다.</p>
+<p>운동량 = 질량 × 속도 (p = mv)</p>
+<p>단위는 kg·m/s입니다. 운동량은 크기와 방향을 함께 가진 양이어서, 오른쪽으로 움직이는 물체와 왼쪽으로 움직이는 물체의 운동량은 부호가 반대입니다.</p>
+
+<h2>2. 충격량 — 힘이 시간 동안 쌓인 양</h2>
+<p>물체의 운동량을 바꾸려면 힘이 필요합니다. 그런데 같은 힘이라도 오래 작용할수록 운동량이 더 많이 바뀝니다. 그래서 힘과 그 힘이 작용한 시간을 곱한 양을 <strong>충격량</strong>이라고 부릅니다.</p>
+<p>충격량 = 힘 × 시간 (I = FΔt)</p>
+<p>뉴턴의 운동 제2법칙(F = ma)에서 가속도는 속도의 변화를 시간으로 나눈 값이므로, 식을 정리하면 <strong>FΔt = mΔv</strong>, 곧 <strong>충격량 = 운동량의 변화량</strong>이 됩니다. 물체가 받은 충격량만큼 운동량이 변한다는 뜻입니다.</p>
+
+<h2>3. 시간을 늘리면 힘이 줄어든다</h2>
+<p>달리던 물체가 멈출 때 운동량의 변화량은 처음 운동량과 같습니다. 이 값은 어떻게 멈추든 똑같습니다. 그러므로 받는 충격량도 같습니다. 바뀔 수 있는 것은 <strong>멈추는 데 걸린 시간</strong>뿐입니다. 충격량이 정해져 있을 때 시간이 길어지면 물체가 받는 평균 힘은 작아집니다.</p>
+<p>숫자로 확인해 보겠습니다. 질량 0.15kg인 공이 40m/s로 날아와 멈춘다면 운동량의 변화량은 6kg·m/s입니다. 공을 0.01초 만에 멈추면 평균 힘은 600N이지만, 글러브를 뒤로 빼며 0.06초에 걸쳐 멈추면 100N으로 6분의 1이 됩니다. 손이 받는 아픔이 줄어드는 까닭입니다.</p>
+
+<div class="kr-table-wrap">
+<table class="kr-table">
+<caption>표 1. 충돌 시간을 늘려 힘을 줄이는 장치</caption>
+<thead><tr><th>장치·동작</th><th>늘어나는 것</th><th>결과</th></tr></thead>
+<tbody>
+<tr><td>자동차 에어백</td><td>머리와 가슴이 멈추는 시간</td><td>탑승자가 받는 힘 감소</td></tr>
+<tr><td>범퍼·차체의 찌그러지는 구역</td><td>차가 멈추는 시간</td><td>차 안의 사람에게 전해지는 힘 감소</td></tr>
+<tr><td>운동화 밑창·매트</td><td>발이나 몸이 멈추는 시간</td><td>관절이 받는 충격 감소</td></tr>
+<tr><td>공을 받을 때 손을 뒤로 빼기</td><td>공이 멈추는 시간</td><td>손이 받는 힘 감소</td></tr>
+<tr><td>높은 곳에서 뛰어내릴 때 무릎 굽히기</td><td>몸이 멈추는 시간</td><td>다리가 받는 힘 감소</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>안전벨트도 같은 원리를 씁니다. 안전벨트는 충돌 순간 약간 늘어나며 몸이 멈추는 시간을 늘리고, 넓은 띠로 힘을 가슴과 골반에 나누어 받게 합니다. 자전거 헬멧 안쪽의 스티로폼 층은 충격을 받으면 찌그러지면서 머리가 멈추는 시간을 늘립니다. 그래서 한 번 큰 충격을 받은 헬멧은 겉이 멀쩡해 보여도 바꾸어 쓰는 것이 좋습니다. 이미 찌그러진 층은 다시 시간을 늘려 주지 못하기 때문입니다.</p>
+
+<h2>4. 반대로, 시간을 줄여 힘을 키우는 경우</h2>
+<p>같은 원리를 거꾸로 쓰기도 합니다. 망치로 못을 박을 때 단단한 쇠망치를 쓰는 것은 접촉 시간을 짧게 해 못이 받는 힘을 크게 하기 위해서입니다. 반대로 골프나 야구에서 공을 멀리 보내려면 공에 큰 운동량을 주어야 하므로, 클럽이나 배트로 공을 끝까지 밀어 주는 ‘팔로스루’ 동작으로 힘이 작용하는 시간을 늘려 충격량 자체를 키웁니다. 앞의 경우는 운동량 변화가 정해져 있을 때 시간을 줄여 힘을 키운 것이고, 뒤의 경우는 힘의 크기에 한계가 있을 때 시간을 늘려 충격량을 키운 것입니다. 무엇이 정해져 있고 무엇을 바꾸는지를 구별하는 것이 핵심입니다.</p>
+
+<p>스포츠에서도 쉽게 찾아볼 수 있습니다. 체조 선수가 착지할 때 무릎을 깊게 굽히고, 높이뛰기 선수가 두꺼운 매트 위로 떨어지며, 권투 선수가 상대의 주먹이 날아오는 방향으로 고개를 살짝 돌리는 것도 모두 멈추는 시간을 늘려 몸이 받는 힘을 줄이는 동작입니다.</p>
+
+<h2>5. 운동량 보존 — 충돌 전후의 총합은 같다</h2>
+<p>두 물체가 부딪칠 때 서로 주고받는 힘은 크기가 같고 방향이 반대입니다(작용 반작용 법칙). 부딪친 시간도 같으므로 두 물체가 받는 충격량은 크기가 같고 방향이 반대입니다. 그 결과 한 물체가 얻은 운동량만큼 다른 물체가 잃게 되어, 밖에서 힘이 작용하지 않는 한 <strong>충돌 전후 운동량의 총합은 변하지 않습니다</strong>. 이것이 운동량 보존 법칙입니다. 대포를 쏘면 포신이 뒤로 밀리는 현상, 로켓이 가스를 뒤로 내뿜으며 앞으로 나아가는 현상이 모두 이 법칙으로 설명됩니다.</p>
+<blockquote>멈추기까지의 충격량은 정해져 있다. 그 충격을 얼마나 오래 나누어 받느냐가 다칠지 말지를 가른다.</blockquote>
+
+<h2>6. 시험에서 자주 헷갈리는 점</h2>
+<ul>
+<li>에어백은 충격량을 줄이는 장치가 아닙니다. 충격량은 같고, 시간을 늘려 평균 힘을 줄입니다.</li>
+<li>운동량은 질량과 속도의 곱이므로, 가벼운 물체도 매우 빠르면 운동량이 클 수 있습니다.</li>
+<li>충격량의 단위 N·s는 운동량의 단위 kg·m/s와 같습니다.</li>
+<li>충돌에서 두 물체가 받는 힘의 크기는 질량과 관계없이 같습니다. 질량이 작은 쪽의 속도 변화가 더 클 뿐입니다.</li>
+</ul>
+
+<h2>7. 스스로 확인하기</h2>
+<ul>
+<li><strong>Q1.</strong> 질량 1,000kg인 자동차가 20m/s로 달리다 멈췄습니다. 받은 충격량의 크기는?<br>→ 운동량 변화량과 같으므로 1,000 × 20 = 20,000N·s입니다.</li>
+<li><strong>Q2.</strong> Q1의 자동차가 0.1초 만에 멈출 때와 0.5초에 걸쳐 멈출 때 평균 힘의 비는?<br>→ 힘은 시간에 반비례하므로 5 : 1입니다.</li>
+<li><strong>Q3.</strong> 트럭과 승용차가 정면으로 부딪쳤을 때 서로 받는 힘의 크기는 어떻게 될까요?<br>→ 크기가 같습니다. 승용차의 속도 변화가 더 커서 피해가 더 클 수 있습니다.</li>
+</ul>
+
+<h2>8. 정리</h2>
+<ul>
+<li>운동량은 질량 × 속도이며, 크기와 방향을 가진다.</li>
+<li>충격량은 힘 × 시간이며, 물체가 받은 충격량은 운동량의 변화량과 같다.</li>
+<li>충격량이 같을 때 시간을 늘리면 평균 힘이 줄어 안전해진다.</li>
+<li>외부 힘이 없으면 충돌 전후 운동량의 총합은 보존된다.</li>
+</ul>
+<h2>참고 자료</h2>
+<ul>
+<li>교육부 고시 고등학교 과학과 교육과정 — 통합과학 ‘역학적 시스템(충격량과 운동량)’ 내용</li>
+<li>한국교통안전공단 — 자동차 안전도 평가와 충돌 안전 안내</li>
+</ul>
+    </div>
+
+    <div class="kr-cta">
+      <p><strong>통합과학 뿌리로 바로 확인하기</strong>통합과학 1·2 핵심 개념 200을 다루는 학습 모듈에서 역학 개념을 문제로 점검해 보세요.</p>
+      <a class="kr-btn" href="../explore/integrated-science/index.html">퀴즈 풀기 →</a>
+    </div>
+
+    <section class="kr-related" aria-labelledby="rel-title">
+      <h2 id="rel-title">함께 읽으면 좋은 칼럼</h2>
+      <div class="kr-grid">
+      <a class="kr-card" href="./science-electromagnetic-induction.html">
+        <span class="kr-card__badge">과학탐구</span>
+        <h3>자석을 움직이면 전기가 생긴다 — 전자기 유도와 발전기·변압기</h3>
+        <p>패러데이 법칙과 렌츠 법칙으로 전자기 유도의 세기와 방향을 정리하고, 발전기와 변압기, 고전압 송전, 무선 충전과 교통카드의 원리를 설명합니다.</p>
+        <span class="kr-card__more">5분 읽기 →</span>
+      </a>
+      <a class="kr-card" href="./science-entropy-inertia.html">
+        <span class="kr-card__badge">과학탐구</span>
+        <h3>엔트로피·관성·동위원소 — 물리·화학 용어의 그리스어 뿌리</h3>
+        <p>엔트로피, 관성, 동위원소의 이름에는 발견자의 문제의식이 담겨 있습니다. 어원으로 개념을 다시 세웁니다.</p>
+        <span class="kr-card__more">5분 읽기 →</span>
+      </a>
+      </div>
+      <p style="text-align:center;margin-top:26px"><a class="kr-btn kr-btn--ghost" href="./index.html">전체 칼럼 보기</a></p>
+    </section>
+  </article>
+</main>
+<!--KR:FOOT:START-->
+<footer class="kr-foot">
+<div class="kr-foot__in">
+<div class="kr-foot__brand">
+<a class="kr-brand" href="/" aria-label="지식뿌리 홈"><span class="kr-brand__mark" aria-hidden="true">根</span><span class="kr-brand__name">지식뿌리<span class="kr-brand__en">Knowledge Root</span></span></a>
+<p class="kr-foot__tag">암기하지 마세요, 뿌리부터 이해하세요. 국어·영어·한자·수학·사회·과학의 개념을 어원과 원리로 풀어 주는 무료 학습 포털입니다.</p>
+<p class="kr-foot__mail">콘텐츠 제보·문의 <a href="mailto:chomibinine@gmail.com">chomibinine@gmail.com</a></p>
+</div>
+<nav class="kr-foot__cols" aria-label="사이트맵">
+<div data-accent="kor"><h2>국어</h2><ul>
+<li><a href="/lang/literature/">문학 개념어</a></li>
+<li><a href="/lang/classic-vocab/">고전 어휘</a></li>
+<li><a href="/special/180s-literacy/">180초 숏폼 문해력</a></li>
+<li><a href="/lang/korean-grammar/">국어 문법 &amp; 맞춤법</a></li>
+<li><a href="/lang/hanja/">한자 뿌리</a></li>
+<li><a href="/lang/saja/">사자성어 뿌리</a></li>
+<li><a href="/lang/sokdam/">속담 뿌리</a></li>
+</ul></div>
+<div data-accent="math"><h2>수학</h2><ul>
+<li><a href="/math/ask/">수학에게 물어봐</a></li>
+<li><a href="/math/concept/">공식의 뿌리</a></li>
+<li><a href="/math/notes/">초미비니 수학 노트</a></li>
+</ul></div>
+<div data-accent="eng"><h2>영어</h2><ul>
+<li><a href="/lang/voca/">VocaRoot</a></li>
+<li><a href="/lang/inevitable-800/">이네비터블 800</a></li>
+<li><a href="/special/audio/">ASMR 오디오 단어장</a></li>
+<li><a href="/lang/ask-english/">영문에게 물어봐</a></li>
+<li><a href="/lang/jikjin/">직진 독해</a></li>
+</ul></div>
+<div data-accent="hist"><h2>한국사</h2><ul>
+<li><a href="/explore/korean-history/">한국사 뿌리</a></li>
+</ul></div>
+<div data-accent="exp"><h2>사회탐구</h2><ul>
+<li><a href="/explore/integrated-society/">통합사회 뿌리</a></li>
+<li><a href="/explore/society/">비문학 스캐너</a></li>
+</ul></div>
+<div data-accent="sci"><h2>과학탐구</h2><ul>
+<li><a href="/explore/integrated-science/">통합과학 뿌리</a></li>
+<li><a href="/explore/science/">과학 용어의 뿌리</a></li>
+</ul></div>
+<div><h2>칼럼·사이트</h2><ul>
+<li><a href="/articles/">지식 칼럼 75편</a></li>
+<li><a href="/special/mbti/">학습 성향 진단</a></li>
+<li><a href="/about.html">소개</a></li>
+<li><a href="/terms.html">이용약관</a></li>
+<li><a href="/privacy.html">개인정보처리방침</a></li>
+<li><a href="/contact.html">문의</a></li>
+</ul></div>
+</nav>
+</div>
+<div class="kr-foot__bar">
+<p>© 2026 지식뿌리 (Knowledge Root). 학습 기록은 사용자의 브라우저에만 저장됩니다.</p>
+<a class="kr-foot__counter" href="https://hits.sh/chomibinine.github.io/knowledgeroot/" target="_blank" rel="noopener" aria-label="방문자 통계 보기"><img alt="방문자 수" src="https://hits.sh/chomibinine.github.io/knowledgeroot.svg?view=today-total&label=VISITORS&color=14161a&labelColor=F4F0E7" loading="lazy"></a>
+</div>
+</footer>
+<!--KR:FOOT:END-->
+</body>
+</html>
