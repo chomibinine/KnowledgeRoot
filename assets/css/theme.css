@@ -212,7 +212,7 @@ img { max-width: 100%; }
 }
 .kr-mega__grid { display: grid; grid-template-columns: 1fr; gap: 2px; }
 .kr-mega__grid--2 { grid-template-columns: repeat(2, minmax(232px, 1fr)); gap: 2px 12px; }
-.kr-mega--wide { min-width: 0; }
+.kr-mega--wide { min-width: 0; max-height: calc(100vh - var(--kr-head-h) - 12px); overflow-y: auto; }
 .kr-mega__group { margin-bottom: 4px; }
 .kr-mega__group:last-child { margin-bottom: 0; }
 .kr-mega__group .kr-mega__grid { margin-bottom: 8px; }

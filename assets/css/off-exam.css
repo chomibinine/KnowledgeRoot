@@ -1,0 +1,71 @@
+/* 『시험엔 안 나오는데』 — 이야기 펼침 · 삽화 · 허브 차례 */
+@font-face { font-family: "KR Jua"; src: url("/assets/fonts/kr-jua.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "KR Pen"; src: url("/assets/fonts/kr-pen.woff2") format("woff2"); font-display: swap; }
+.kr-oxp { --kr-accent: var(--acc); --kr-accent-soft: var(--acc-soft); }
+
+.kr-ox-note { margin: 14px 0 4px; padding: 14px 18px; border-radius: var(--kr-r); background: var(--kr-accent-soft); }
+.kr-ox-note h2 { margin: 0 0 4px; font-size: .82rem; color: var(--kr-accent); }
+.kr-ox-note ul { margin: 0; padding: 0 0 0 18px; font-size: .88rem; line-height: 1.75; }
+.kr-ox-grp { margin-top: 28px; }
+.kr-oxp .kr-resume-bar { margin: 10px 0; }
+
+.kr-ox { scroll-margin-top: calc(var(--kr-head-h) + 12px); }
+.kr-ox > summary h3 { margin: 0; line-height: 1.45; letter-spacing: -.015em; }
+.kr-ox > summary .kr-bk-toc__d { min-width: 30px; font-size: .84rem; }
+.kr-ox[open] > summary { border-bottom: 1px solid var(--kr-line); }
+.kr-ox[open] > summary h3 { font-size: 1.16rem; }
+.kr-ox-body { max-width: 680px; margin: 0 auto; padding: 18px 18px 24px; }
+.kr-ox-body p, .kr-ox-body li { font-size: 1rem; line-height: 1.85; color: var(--kr-body); margin: 0 0 14px; word-break: keep-all; overflow-wrap: anywhere; }
+.kr-ox-body ul { margin: 0 0 14px; padding: 0 0 0 20px; }
+.kr-ox-body li { margin: 0 0 4px; }
+.kr-ox-body b { color: var(--kr-accent); font-weight: 800; }
+.kr-ox-body h4 { display: flex; align-items: center; gap: 10px; margin: 28px 0 10px; font-size: 1.08rem; line-height: 1.45; letter-spacing: -.02em; color: var(--kr-ink); }
+.kr-ox-body h4 i { flex: none; width: 22px; height: 30px; border-radius: 11px; display: grid; place-items: center; background: var(--kr-ink); color: #fff; font-style: normal; font-size: .8rem; }
+.kr-ox-art { display: block; width: 100%; height: auto; aspect-ratio: 560 / 300; border-radius: var(--kr-r-lg); margin: 0 0 18px; }
+.kr-ox-body em { display: block; font-style: normal; font-size: .76rem; font-weight: 800; color: var(--kr-accent); }
+.kr-ox-body .kr-ox-tb { padding: 12px 16px; border-radius: var(--kr-r); background: var(--kr-accent-soft); font-weight: 700; color: var(--kr-ink); line-height: 1.65; }
+.kr-ox-body .kr-ox-why { font-family: "KR Pen", var(--kr-sans); font-size: 2.1rem; line-height: 1; color: #D92D3A; margin: 20px 0 12px; transform: rotate(-2deg); transform-origin: left; }
+.kr-ox-body .kr-ox-punch { font-size: 1.2rem; font-weight: 800; line-height: 1.55; color: var(--kr-accent); }
+.kr-ox-body .kr-ox-say span { display: inline-block; padding: 9px 16px; border-radius: 18px 18px 18px 4px; background: var(--kr-paper-3); font-weight: 700; line-height: 1.6; color: var(--kr-ink); }
+.kr-ox-ex { margin: 24px 0 16px; padding: 16px 18px; border: 1px dashed #E3B341; border-radius: var(--kr-r-lg); background: #FFFBF0; }
+.kr-ox-ex h4 { margin: 0 0 8px; font-size: .95rem; color: #8A5A00; }
+.kr-ox-scroll { overflow-x: auto; }
+.kr-ox-ex svg { display: block; width: 100%; height: auto; }
+.kr-ox-ex table { width: 100%; border-collapse: collapse; font-size: .9rem; line-height: 1.6; }
+.kr-ox-ex th { text-align: left; font-size: .8rem; color: var(--kr-muted); padding: 4px 10px 4px 0; vertical-align: bottom; }
+.kr-ox-ex td { padding: 7px 10px 7px 0; border-top: 1px solid #F1E2B8; color: var(--kr-body); vertical-align: top; }
+.kr-ox-ex td:first-child { font-weight: 700; color: var(--kr-ink); }
+.kr-ox-ch { display: flex; flex-wrap: wrap; gap: 8px; }
+.kr-ox-ch span { flex: 1 1 84px; padding: 10px 8px; border: 1px solid #F1E2B8; border-radius: 12px; background: #fff; text-align: center; font-weight: 800; color: var(--kr-ink); line-height: 1.4; }
+.kr-ox-ch small { display: block; font-size: .8rem; font-weight: 500; color: var(--kr-muted); }
+.kr-ox-body .kr-ox-tick { padding: 14px 18px; border: 2px solid var(--kr-accent); border-radius: var(--kr-r-lg); font-size: 1.05rem; font-weight: 800; line-height: 1.65; color: var(--kr-ink); }
+.kr-ox-body .kr-ox-memo { padding: 12px 18px; border-radius: var(--kr-r-lg); background: var(--kr-paper-2); font-size: .95rem; line-height: 1.7; }
+.kr-ox-body .kr-ox-src { margin: 0; font-size: .78rem; line-height: 1.7; color: var(--kr-faint); }
+.kr-ox-next { display: block; width: 100%; margin: 18px 0 0; padding: 14px 16px; border: 1px solid var(--kr-line-2); border-radius: var(--kr-r); background: var(--kr-surface); font: 700 .92rem/1.5 var(--kr-sans); color: var(--kr-ink); text-align: left; word-break: keep-all; cursor: pointer; }
+.kr-ox-next:hover { border-color: var(--kr-accent); color: var(--kr-accent); }
+
+.kr-ox-hero { display: grid; grid-template-columns: minmax(0, 1fr) 236px; gap: 40px; align-items: center; }
+.kr-ox-cover svg { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: var(--kr-shadow-lift); }
+.kr-ox-acts { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 0; }
+.kr-ox-acts button { cursor: pointer; font-family: inherit; }
+.kr-ox-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.kr-ox-idx { border: 1px solid var(--kr-line); border-radius: var(--kr-r-lg); overflow: hidden; padding-bottom: 12px; }
+.kr-ox-idx__h { display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: var(--acc-soft); text-decoration: none; }
+.kr-ox-idx__h svg { flex: none; }
+.kr-ox-idx__h span { flex: 1; }
+.kr-ox-idx__h small { display: block; font-size: .76rem; font-weight: 800; color: var(--acc); }
+.kr-ox-idx__h b { font-size: 1.08rem; color: var(--kr-ink); letter-spacing: -.02em; }
+.kr-ox-idx__h i { font-style: normal; font-weight: 700; color: var(--acc); }
+.kr-ox-idx h3 { margin: 16px 16px 2px; font-size: .78rem; color: var(--acc); }
+.kr-ox-idx ol { list-style: none; margin: 0; padding: 0 8px; }
+.kr-ox-idx li a { display: flex; gap: 8px; padding: 7px 8px; border-radius: 8px; font-size: .9rem; line-height: 1.5; color: var(--kr-body); text-decoration: none; }
+.kr-ox-idx li a:hover { background: var(--kr-paper-2); color: var(--kr-ink); }
+.kr-ox-idx u { flex: none; min-width: 26px; text-decoration: none; font-size: .8rem; font-weight: 700; line-height: 1.7; color: var(--kr-faint); font-variant-numeric: tabular-nums; }
+.kr-ox-how { margin: 0; padding: 0 0 0 20px; font-size: .92rem; line-height: 1.85; }
+@media (max-width: 760px) {
+  .kr-ox-hero { grid-template-columns: 1fr; gap: 24px; }
+  .kr-ox-cover { max-width: 210px; margin: 0 auto; }
+  .kr-ox-grid { grid-template-columns: 1fr; }
+  .kr-oxp .kr-bk-nav__a { flex: 1 1 30%; padding: 9px 6px; }
+  .kr-ox-body { padding: 14px 14px 20px; }
+}

@@ -20,7 +20,13 @@
     '/explore/integrated-society/': ['통합사회 뿌리', '사회탐구', 'krisoc_history'],
     '/explore/society/': ['비문학 스캐너', '사회탐구', 'society_history'],
     '/explore/integrated-science/': ['통합과학 뿌리', '과학탐구', 'krisci_history'],
-    '/explore/science/': ['과학 용어의 뿌리', '과학탐구', 'science_history']
+    '/explore/science/': ['과학 용어의 뿌리', '과학탐구', 'science_history'],
+    '/special/off-exam/kor/': ['시험엔 안 나오는데', '국어', null],
+    '/special/off-exam/math/': ['시험엔 안 나오는데', '수학', null],
+    '/special/off-exam/eng/': ['시험엔 안 나오는데', '영어', null],
+    '/special/off-exam/history/': ['시험엔 안 나오는데', '한국사', null],
+    '/special/off-exam/society/': ['시험엔 안 나오는데', '사회탐구', null],
+    '/special/off-exam/science/': ['시험엔 안 나오는데', '과학탐구', null]
   };
   function path() {
     var p = location.pathname.replace(/index\.html$/, '');
