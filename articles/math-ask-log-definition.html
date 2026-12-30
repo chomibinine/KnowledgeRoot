@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace("https://knowledge-root.vercel.app"+location.pathname.replace(/^\/KnowledgeRoot/i,"")+location.search+location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -30,7 +31,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article",
 "headline":"로그는 지수를 거꾸로 묻는 수 — 성질은 지수법칙의 번역이다","description":"log₂8 = 3은 새로운 개념이 아니라 ‘2를 몇 번 곱해야 8이 되나’를 묻는 기호입니다. 로그의 성질이 지수법칙과 똑같은 모양인 이유를 정리합니다.",
-"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-30",
 "author":{"@type":"Organization","name":"지식뿌리"},
 "publisher":{"@type":"Organization","name":"지식뿌리"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-ask-log-definition.html"}}
@@ -99,10 +100,9 @@
       <span>지식뿌리 편집부</span><span>·</span>
       <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
       <span>약 5분</span><span>·</span>
-      <span>1,946자</span>
+      <span>3,226자</span>
     </div>
     <div class="kr-prose">
-
 <p>“2를 몇 번 곱해야 8이 되는가?” 답은 3이다. 그 “몇 번”을 부르는 이름이 로그다. log₂8 = 3은 새로운 개념이 아니라 지수를 거꾸로 묻는 기호일 뿐이다. 그래서 로그의 성질은 외우는 것이 아니라 <strong>지수법칙을 로그의 언어로 번역한 것</strong>이다. 이 관점 하나로 로그 단원의 절반이 정리된다.</p>
 
 <h2>1. 정의와 조건</h2>
@@ -117,14 +117,30 @@
 </ul>
 <p>왜 이런 일이 생기는지 확인해 보자. M = aᵐ, N = aⁿ이라 두면 MN = aᵐ⁺ⁿ이다. 양변을 로그로 쓰면 logₐMN = m + n = logₐM + logₐN이다. 외울 것이 하나도 없이 지수의 규칙에서 그대로 나온다.</p>
 
-<h2>3. 밑의 변환</h2>
-<p>계산기에는 상용로그(밑 10)와 자연로그(밑 e)만 있다. 그래서 밑을 바꾸는 방법이 필요하다. 밑이 b인 로그의 값을 밑이 a인 로그로 나타내면 logₐN / logₐb가 된다. 유도는 간단하다. 밑이 b인 로그의 값을 x라 하면 bˣ = N이고, 양변에 밑 a인 로그를 취하면 x logₐb = logₐN이므로 x = logₐN / logₐb다. 이 식 덕분에 어떤 밑의 로그도 하나의 기준으로 계산할 수 있다.</p>
+<h2>3. 틀리기 쉬운 식 바로잡기</h2>
+<p>로그의 성질은 “곱 → 합”이 핵심인데, 이 모양이 익숙해지면 아무 데나 합으로 쪼개고 싶어진다. 아래 표의 왼쪽 식은 모두 틀린 식이다. 숫자를 하나 넣어 보면 금방 확인된다.</p>
+<div class="kr-table-wrap">
+<table class="kr-table">
+  <caption>표 1. 자주 하는 착각과 반례</caption>
+  <thead><tr><th>틀린 식</th><th>반례</th><th>바른 생각</th></tr></thead>
+  <tbody>
+    <tr><td>logₐ(M + N) = logₐM + logₐN</td><td>log₂(4 + 4) = 3, log₂4 + log₂4 = 4</td><td>합으로 쪼개지는 것은 곱뿐이다</td></tr>
+    <tr><td>(logₐM)² = 2 logₐM</td><td>(log₂8)² = 9, 2 log₂8 = 6</td><td>2 logₐM은 logₐM²이다</td></tr>
+    <tr><td>logₐM / logₐN = logₐ(M/N)</td><td>log₂8 / log₂4 = 3/2, log₂(8/4) = 1</td><td>로그끼리 나눈 것은 밑의 변환 꼴이다</td></tr>
+  </tbody>
+</table>
+</div>
+<p>진수 조건을 빠뜨리는 실수도 많다. log₂(x − 1) + log₂(x + 1) = 3을 풀면 log₂(x² − 1) = 3에서 x² − 1 = 8, x = 3 또는 x = −3이 나온다. 그런데 처음 식의 진수 x − 1과 x + 1이 양수여야 하므로 x &gt; 1이고, 답은 x = 3 하나다. 성질을 써서 식을 합치기 전에 원래 식의 조건부터 적어 두자.</p>
 
-<h2>4. 상용로그는 왜 따로 부를까</h2>
+<h2>4. 밑의 변환</h2>
+<p>계산기에는 상용로그(밑 10)와 자연로그(밑 e)만 있다. 그래서 밑을 바꾸는 방법이 필요하다. 밑이 b인 로그의 값을 밑이 a인 로그로 나타내면 logₐN / logₐb가 된다. 유도는 간단하다. 밑이 b인 로그의 값을 x라 하면 bˣ = N이고, 양변에 밑 a인 로그를 취하면 x logₐb = logₐN이므로 x = logₐN / logₐb다. 이 식 덕분에 어떤 밑의 로그도 하나의 기준으로 계산할 수 있다.</p>
+<p>밑의 변환은 계산을 줄이는 데도 쓰인다. log₄8은 밑을 2로 바꾸면 log₂8 / log₂4 = 3/2다. log₂3 × log₃8은 두 식을 모두 밑이 10인 로그로 바꾸면 (log 3 / log 2) × (log 8 / log 3)이 되어 log 3이 약분되고, log 8 / log 2 = log₂8 = 3만 남는다. 앞 로그의 진수와 뒤 로그의 밑이 같으면 사슬처럼 이어져 지워진다고 기억하면 편하다.</p>
+
+<h2>5. 상용로그는 왜 따로 부를까</h2>
 <p>우리는 10진법으로 수를 쓴다. 그래서 밑이 10인 로그는 자릿수와 소수점 위치를 말할 때 특히 편하다. 1000은 네 자리 수이고 log 1000 = 3이다. 로그의 정수 부분(지표)이 자릿수보다 1 작다는 규칙이 여기서 나온다.</p>
 <div class="kr-table-wrap">
 <table class="kr-table">
-  <caption>표 1. 상용로그의 지표와 가수가 하는 일</caption>
+  <caption>표 2. 상용로그의 지표와 가수가 하는 일</caption>
   <thead><tr><th>부분</th><th>담당</th><th>예</th></tr></thead>
   <tbody>
     <tr><td>지표 (정수 부분)</td><td>크기, 자릿수</td><td>log 300 = 2.4771 → 지표 2</td></tr>
@@ -135,21 +151,25 @@
 </div>
 <p>그래서 가수가 같으면 숫자의 배열이 같다. 3, 30, 300은 모두 가수가 0.4771이고, 크기만 지표로 달라진다. 소수점 아래 첫 유효숫자도 같은 원리로 읽는다. 0.003은 3 × 10⁻³이므로 지표가 −3, 즉 소수점 아래 세 번째 자리에서 3이 시작된다.</p>
 
-<h2>5. 지수함수와 로그함수는 거울상</h2>
+<h2>6. 모의고사에 나오는 방식</h2>
+<p>상용로그는 큰 수의 자릿수를 묻는 문제로 자주 나온다. log 2 = 0.3010으로 주어졌을 때 2³⁰은 몇 자리 수일까. log 2³⁰ = 30 × 0.3010 = 9.03이므로 정수 부분이 9이고, 2³⁰은 10자리 수다. 실제로 2³⁰ = 1,073,741,824로 열 자리가 맞다.</p>
+<p>밑과 진수의 조건을 함께 묻는 문제도 단골이다. 밑이 x − 1이고 진수가 5 − x인 로그가 정의되는 정수 x의 개수를 구해 보자. 밑 조건에서 x − 1 &gt; 0, x − 1 ≠ 1이므로 x &gt; 1, x ≠ 2이고, 진수 조건에서 x &lt; 5다. 따라서 1 &lt; x &lt; 5에서 2를 뺀 정수 3, 4의 두 개다. 밑의 조건 두 가지와 진수의 조건 한 가지, 모두 세 가지를 빠짐없이 적는 것이 요령이다.</p>
+
+<h2>7. 지수함수와 로그함수는 거울상</h2>
 <p>y = 2ˣ의 그래프를 직선 y = x에 대해 뒤집으면 y = log₂x가 된다. 역함수 관계 그대로다. 그래서 지수함수가 점 (0, 1)을 지나면 로그함수는 (1, 0)을 지나고, 지수함수의 점근선이 x축이면 로그함수의 점근선은 y축이다. 밑이 1보다 크면 둘 다 증가하고, 0과 1 사이면 둘 다 감소한다. 대소 비교와 부등식의 부등호 방향도 이 사실에서 결정된다.</p>
 
 <div class="kr-callout"><strong>기억 포인트</strong>aˣ = N을 x = logₐN으로 바꿔 쓰고, 밑과 진수의 조건을 먼저 확인한다. 성질은 지수법칙을 번역한 것이므로 외울 필요가 없다.</div>
 
-<h2>6. 정리</h2>
+<h2>8. 정리</h2>
 <ul>
   <li>로그는 지수를 거꾸로 묻는 기호다.</li>
   <li>밑은 1이 아닌 양수, 진수는 양수여야 한다.</li>
   <li>곱은 합, 나눗셈은 차, 거듭제곱은 곱으로 바뀐다.</li>
-  <li>밑의 변환으로 어떤 로그도 하나의 기준으로 계산한다.</li>
+  <li>합으로 쪼개지는 것은 곱뿐이다. logₐ(M + N)은 로그의 성질로 쪼갤 수 없다.</li>
+  <li>밑의 변환으로 어떤 로그도 하나의 기준으로 계산하고, 사슬 꼴은 약분해 줄인다.</li>
   <li>상용로그의 지표는 자릿수, 가수는 숫자의 배열을 담당한다.</li>
 </ul>
 <p>로그가 어렵게 느껴지는 이유는 기호가 낯설어서지 구조가 복잡해서가 아니다. “몇 번 곱했나”를 묻는 말로 되돌려 읽으면 대부분의 문제가 지수 문제로 바뀐다.</p>
-
     </div>
 
     <div class="kr-cta">

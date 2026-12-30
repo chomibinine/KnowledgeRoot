@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace("https://knowledge-root.vercel.app"+location.pathname.replace(/^\/KnowledgeRoot/i,"")+location.search+location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -30,7 +31,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article",
 "headline":"인수분해는 왜 ‘해체’인가 — 곱으로 바꾸면 보이는 것","description":"인수분해는 복잡한 다항식을 단순한 곱으로 쪼개는 작업입니다. 공통인수, 곱셈 공식, 근과의 관계를 통해 원리를 정리합니다.",
-"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-30",
 "author":{"@type":"Organization","name":"지식뿌리"},
 "publisher":{"@type":"Organization","name":"지식뿌리"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-factorization.html"}}
@@ -98,8 +99,8 @@
     <div class="kr-article__meta">
       <span>지식뿌리 편집부</span><span>·</span>
       <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
-      <span>약 4분</span><span>·</span>
-      <span>1,750자</span>
+      <span>약 5분</span><span>·</span>
+      <span>3,188자</span>
     </div>
     <div class="kr-prose">
 <p>인수분해(因數分解)는 因(원인 인) + 數(셀 수) + 分(나눌 분) + 解(풀 해)입니다. “수를 이루는 원인으로 나누어 푼다”는 뜻입니다. 덧셈으로 길게 늘어선 식을 곱셈의 형태로 바꾸는 일, 즉 <strong>식의 해체</strong>입니다.</p>
@@ -112,12 +113,12 @@
 <ul>
   <li><strong>공통인수 빼기</strong>: 3x² + 6x = 3x(x + 2). 모든 항에 공통으로 들어 있는 조각을 밖으로 꺼냅니다.</li>
   <li><strong>곱셈 공식의 역이용</strong>: a² - b² = (a + b)(a - b), a² + 2ab + b² = (a + b)².</li>
-  <li><strong>십자 곱셈(인수정리)</strong>: x² + (p + q)x + pq = (x + p)(x + q). 두 수의 합이 1차항 계수, 곱이 상수항이 되도록 찾습니다.</li>
+  <li><strong>십자 곱셈(합·곱 찾기)</strong>: x² + (p + q)x + pq = (x + p)(x + q). 두 수의 합이 1차항 계수, 곱이 상수항이 되도록 찾습니다.</li>
 </ul>
 <p>실전 순서는 항상 같습니다. ① 공통인수가 있는가 ② 곱셈 공식에 맞는가 ③ 십자 곱셈으로 되는가. 이 순서를 지키면 대부분의 이차식이 풀립니다.</p>
 
 <h2>3. 인수분해와 근의 관계</h2>
-<p>이차식 ax² + bx + c가 (x - α)(x - β)로 인수분해되면, α와 β는 방정식의 근입니다. 그래서 인수분해는 “근을 찾는 일”과 같습니다. 반대로 근을 알면 식을 복원할 수 있습니다. 이 관계는 고차식으로 확장됩니다. 삼차식이 (x - α)로 나누어떨어지면 α는 근입니다(<strong>인수정리</strong>).</p>
+<p>이차식 ax² + bx + c가 a(x - α)(x - β)로 인수분해되면, α와 β는 방정식의 근입니다. 그래서 인수분해는 “근을 찾는 일”과 같습니다. 반대로 근을 알면 식을 복원할 수 있습니다. 이 관계는 고차식으로 확장됩니다. 삼차식이 (x - α)로 나누어떨어지면 α는 근입니다(<strong>인수정리</strong>).</p>
 
 <div class="kr-table-wrap">
 <table class="kr-table">
@@ -142,12 +143,28 @@
 
 <div class="kr-callout"><strong>연습 순서</strong>공통인수 → 곱셈 공식 → 십자 곱셈 → 치환 → 근의 공식. 이 순서를 몸에 익히면 낯선 식도 막히지 않습니다.</div>
 
-<h2>6. 정리</h2>
+<h2>6. 손으로 풀어 보는 세 가지 예제</h2>
+<p><strong>예제 1. 2x² + 5x - 3</strong>: 이차항 계수가 1이 아니면 십자 곱셈이 조금 복잡해집니다. 이럴 때는 a × c = 2 × (-3) = -6을 먼저 계산하고, 곱이 -6이면서 합이 5인 두 수 6과 -1을 찾습니다. 가운데 항을 나누어 2x² + 6x - x - 3으로 쓰면 2x(x + 3) - (x + 3) = (2x - 1)(x + 3)이 됩니다.</p>
+<p><strong>예제 2. x³ - 8</strong>: 8 = 2³이므로 세제곱의 차 공식을 씁니다. a = x, b = 2를 넣으면 (x - 2)(x² + 2x + 4)입니다. 뒤의 이차식은 판별식이 4 - 16 = -12로 음수라서 실수 범위에서는 더 이상 인수분해되지 않습니다.</p>
+<p><strong>예제 3. x³ - 2x² - 5x + 6</strong>: 공식에 맞지 않는 삼차식은 상수항 6의 약수(±1, ±2, ±3, ±6)를 하나씩 넣어 봅니다. 최고차항 계수가 1이 아니면 후보가 “상수항의 약수 ÷ 최고차항 계수의 약수”로 넓어진다는 점도 함께 기억해 둡니다. x = 1을 넣으면 1 - 2 - 5 + 6 = 0이므로 (x - 1)이 인수입니다. 조립제법으로 나누면 몫이 x² - x - 6이고, 이를 다시 인수분해하면 (x - 1)(x - 3)(x + 2)가 됩니다.</p>
+
+<h2>7. 자주 하는 실수와 바로잡는 법</h2>
+<ul>
+  <li><strong>중간에 멈추기</strong>: x⁴ - 1 = (x² + 1)(x² - 1)에서 끝내면 감점입니다. x² - 1이 다시 (x + 1)(x - 1)로 풀리므로 답은 (x² + 1)(x + 1)(x - 1)입니다.</li>
+  <li><strong>공통인수 놓치기</strong>: 2x² - 8을 바로 공식에 넣으려 하면 막힙니다. 먼저 2를 꺼내 2(x² - 4) = 2(x + 2)(x - 2)로 정리합니다.</li>
+  <li><strong>부호 뒤바꾸기</strong>: x² - x - 6을 (x + 3)(x - 2)로 쓰면 전개했을 때 x² + x - 6이 됩니다. 합이 -1, 곱이 -6인 두 수는 -3과 2이므로 (x - 3)(x + 2)가 맞습니다.</li>
+  <li><strong>안 되는 식 억지로 풀기</strong>: a² + b²은 실수 범위에서 인수분해되지 않습니다. 제곱의 차 공식은 빼기일 때만 씁니다. 반면 세제곱은 합도 a³ + b³ = (a + b)(a² - ab + b²)로 풀리니 두 경우를 구별해 둡니다.</li>
+</ul>
+<p>가장 확실한 검산은 결과를 다시 전개해 처음 식과 비교하는 것입니다. 10초면 끝나는 확인이 시험에서는 점수를 지켜 줍니다. 전개가 번거로우면 x = 1이나 x = 0처럼 쉬운 값을 양쪽에 넣어 같은 수가 나오는지만 봐도 웬만한 실수는 걸러집니다. 인수분해는 극한 계산에서도 곧바로 쓰입니다. x가 2로 갈 때 (x² - 4)/(x - 2)는 분자를 (x + 2)(x - 2)로 바꾸면 x + 2로 약분되어 극한값이 4가 됩니다.</p>
+
+<h2>8. 정리</h2>
 <ul>
   <li>인수분해는 다항식을 곱의 형태로 해체해 해를 드러내는 작업이다.</li>
   <li>공통인수·곱셈 공식·십자 곱셈이 세 가지 기본 도구다.</li>
   <li>인수분해와 근의 공식은 서로 보완하는 관계다.</li>
   <li>치환과 근의 활용으로 고차식까지 확장된다.</li>
+  <li>삼차식은 상수항의 약수를 넣어 인수 하나를 찾은 뒤 조립제법으로 나눈다.</li>
+  <li>인수분해가 끝나면 다시 전개해 검산하고, 더 풀리는 인수가 없는지 확인한다.</li>
 </ul>
     </div>
 
