@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace("https://knowledge-root.vercel.app"+location.pathname.replace(/^\/KnowledgeRoot/i,"")+location.search+location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -30,7 +31,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article",
 "headline":"삼각함수는 왜 원에서 정의할까 — 90도를 넘는 각을 다루는 법","description":"직각삼각형에는 90도보다 큰 각이 없습니다. 그래서 삼각비를 좌표평면의 원으로 옮깁니다. 그 순간 시계처럼 도는 각과 부호의 규칙이 생깁니다.",
-"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-08",
+"inLanguage":"ko","datePublished":"2026-12-08","dateModified":"2026-12-30",
 "author":{"@type":"Organization","name":"지식뿌리"},
 "publisher":{"@type":"Organization","name":"지식뿌리"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://knowledge-root.vercel.app/articles/math-ask-trig-circle.html"}}
@@ -98,11 +99,10 @@
     <div class="kr-article__meta">
       <span>지식뿌리 편집부</span><span>·</span>
       <time datetime="2026-12-08">2026. 12. 08</time><span>·</span>
-      <span>약 4분</span><span>·</span>
-      <span>1,646자</span>
+      <span>약 5분</span><span>·</span>
+      <span>3,156자</span>
     </div>
     <div class="kr-prose">
-
 <p>삼각비는 직각삼각형에서 정의된다. 그런데 직각삼각형에는 90도보다 큰 각이 없다. 그렇다면 120도, 270도, −30도의 사인과 코사인은 어떻게 정의할까. 답은 무대를 바꾸는 것이다. 삼각비를 좌표평면의 <strong>원</strong> 위로 옮기면, 어떤 각에도 sin과 cos을 정의할 수 있다.</p>
 
 <h2>1. 원 위의 점으로 정의하기</h2>
@@ -132,20 +132,46 @@
 <p>원 위의 점 (x, y)는 x² + y² = r²을 만족한다. 양변을 r²으로 나누면 (x/r)² + (y/r)² = 1, 즉 sin²θ + cos²θ = 1이 된다. 삼각함수의 기본 관계식은 새로운 공식이 아니라 좌표평면 위의 피타고라스 정리다. 그래서 sin 값만 알면 cos의 크기를 구할 수 있고, 부호는 사분면으로 결정한다.</p>
 
 <h2>5. 직각이 아닌 삼각형으로 확장</h2>
-<p>원에서 정의한 삼각함수는 직각삼각형 밖으로도 나아간다. 사인법칙 a/sin A = 2R은 각과 마주 보는 변의 비가 일정하다는 규칙이고, 코사인법칙 a² = b² + c² − 2bc cos A는 피타고라스 정리의 확장이다. A = 90°이면 cos 90° = 0이라 마지막 항이 사라져 피타고라스 정리가 되기 때문이다. 그래서 코사인법칙은 “직각이 아닐 때의 피타고라스 정리”라고 부를 수 있다.</p>
+<p>원에서 정의한 삼각함수는 직각삼각형 밖으로도 나아간다. 사인법칙 a/sin A = 2R(R은 외접원의 반지름)은 각과 마주 보는 변의 비가 일정하다는 규칙이고, 코사인법칙 a² = b² + c² − 2bc cos A는 피타고라스 정리의 확장이다. A = 90°이면 cos 90° = 0이라 마지막 항이 사라져 피타고라스 정리가 되기 때문이다. 그래서 코사인법칙은 “직각이 아닐 때의 피타고라스 정리”라고 부를 수 있다.</p>
+
+<h2>6. 특수각의 값을 원에서 읽는 법</h2>
+<p>150°, 210°, −30° 같은 각의 값은 외울 필요가 없다. 순서는 두 단계다. 먼저 동경이 어느 사분면에 있는지 보고 부호를 정한다. 다음으로 동경과 x축이 이루는 예각(150°라면 30°)을 찾아 크기를 정한다. 크기는 30°, 45°, 60°의 값만 알면 충분하다. 예각을 y축에서 재면 sin과 cos의 크기가 뒤바뀌므로, 기준은 언제나 x축이라는 점을 놓치지 말자.</p>
+<div class="kr-table-wrap">
+<table class="kr-table">
+  <caption>표 2. 원 위에서 읽은 특수각의 삼각함숫값</caption>
+  <thead><tr><th>각</th><th>사분면</th><th>sin</th><th>cos</th><th>tan</th></tr></thead>
+  <tbody>
+    <tr><td>150° (5π/6)</td><td>제2사분면</td><td>1/2</td><td>−√3/2</td><td>−√3/3</td></tr>
+    <tr><td>210° (7π/6)</td><td>제3사분면</td><td>−1/2</td><td>−√3/2</td><td>√3/3</td></tr>
+    <tr><td>315° (7π/4)</td><td>제4사분면</td><td>−√2/2</td><td>√2/2</td><td>−1</td></tr>
+    <tr><td>−30° (−π/6)</td><td>제4사분면</td><td>−1/2</td><td>√3/2</td><td>−√3/3</td></tr>
+  </tbody>
+</table>
+</div>
+<p>−30°는 시계 방향으로 30°만큼 돈 각이므로 동경이 제4사분면에 놓인다. 330°와 동경이 같으므로 두 각의 삼각함숫값도 모두 같다. 이처럼 360°(2π)를 더하거나 빼도 동경의 위치는 변하지 않는다는 사실이 나중에 삼각함수의 주기로 이어진다.</p>
+<p>그래서 동경이 같은 각은 하나로 묶어 360°×n + α(n은 정수)로 나타내고, 이를 일반각이라고 부른다. 예를 들어 390°, 750°, −330°는 모두 30°와 동경이 같으므로 sin 값이 모두 1/2이다. 큰 각이나 음의 각이 나오면 360°를 더하거나 빼서 0°와 360° 사이로 옮긴 뒤 위의 두 단계를 적용하면 된다.</p>
+
+<h2>7. 시험에 자주 나오는 형태와 흔한 실수</h2>
+<p>가장 흔한 유형은 “θ가 제2사분면의 각이고 sin θ = 3/5일 때 cos θ와 tan θ를 구하라”이다. sin²θ + cos²θ = 1에서 cos²θ = 1 − 9/25 = 16/25이므로 cos θ의 크기는 4/5다. 제2사분면에서는 x좌표가 음수이므로 cos θ = −4/5, tan θ = (3/5) ÷ (−4/5) = −3/4이다. 반지름이 5인 원 위의 점 (−4, 3)을 떠올리면 세 값이 한눈에 보인다.</p>
+<ul>
+  <li><strong>부호를 빼먹는 실수</strong>: 제곱근을 씌운 뒤 사분면을 확인하지 않으면 cos θ = 4/5라고 쓰기 쉽다. 크기를 구한 다음 부호는 반드시 따로 정한다.</li>
+  <li><strong>tan가 없는 각</strong>: 90°, 270°에서는 동경 위의 점의 x좌표가 0이라 y/x를 계산할 수 없다. 이 각에서 tan의 값은 정의되지 않는다.</li>
+  <li><strong>단위 섞기</strong>: 호의 길이 l = rθ와 부채꼴의 넓이 S = ½r²θ는 θ가 라디안일 때만 성립한다. 각이 도로 주어지면 먼저 π/180을 곱해 라디안으로 바꾼다.</li>
+</ul>
+<p>마지막 실수는 예제로 확인해 두자. 반지름이 6이고 중심각이 60°인 부채꼴에서 60°를 라디안으로 바꾸면 π/3이다. 따라서 호의 길이는 6 × π/3 = 2π, 넓이는 ½ × 36 × π/3 = 6π다. 60을 그대로 넣으면 터무니없이 큰 값이 나오므로, 답이 원 전체의 넓이 36π보다 큰지 보는 것만으로도 실수를 잡을 수 있다.</p>
 
 <div class="kr-callout"><strong>기억 포인트</strong>삼각함수는 원 위의 좌표다. sin은 y, cos은 x, tan는 y/x. 부호는 사분면이 정하고, sin²θ + cos²θ = 1은 피타고라스 정리다.</div>
 
-<h2>6. 정리</h2>
+<h2>8. 정리</h2>
 <ul>
   <li>삼각비를 원으로 옮기면 90도보다 큰 각과 음의 각을 다룰 수 있다.</li>
   <li>180° = π라디안이고, 호의 길이는 l = rθ다.</li>
   <li>부호는 좌표의 부호에서 나오므로 외울 필요가 없다.</li>
   <li>sin²θ + cos²θ = 1은 원의 방정식에서 나온다.</li>
+  <li>특수각은 사분면으로 부호를, x축과 이루는 예각으로 크기를 정한다.</li>
   <li>사인법칙과 코사인법칙은 직각이 아닌 삼각형으로의 확장이다.</li>
 </ul>
 <p>삼각함수가 갑자기 어려워지는 지점은 정의가 바뀌는 순간이다. 직각삼각형의 비율에서 원 위의 좌표로 옮겨졌다는 사실만 붙잡으면, 그래프와 방정식도 같은 그림 위에서 이해된다.</p>
-
     </div>
 
     <div class="kr-cta">
