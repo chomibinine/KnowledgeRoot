@@ -12,7 +12,7 @@
 <meta name="keywords" content="통합사회, 통합사회1, 통합사회2, 2022 개정, 고1 사회, 통합적 관점, 행복, 문화, 인권, 사회 정의, 시장 경제, 세계화">
 <meta name="author" content="지식뿌리 (Knowledge Root)">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://knowledge-root.vercel.app/explore/integrated-society/index.html">
+<link rel="canonical" href="https://knowledge-root.vercel.app/explore/integrated-society/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="지식뿌리 (Knowledge Root)">
 <meta property="og:title" content="통합사회 뿌리 — 통합사회 1·2 핵심 개념 200 (2022 개정) | 지식뿌리">
@@ -20,7 +20,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:description" content="고등 통합사회 1·2(2022 개정)의 핵심 개념 200개를 단원 순서로 정리한 학습 모듈. 개념마다 핵심 설명, 낱말 풀이, 이유 풀이, 예제와 실수 주의를 담고 일차별 확인 문제로 정리합니다.">
-<meta property="og:url" content="https://knowledge-root.vercel.app/explore/integrated-society/index.html">
+<meta property="og:url" content="https://knowledge-root.vercel.app/explore/integrated-society/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://knowledge-root.vercel.app/assets/img/og.png">
@@ -94,7 +94,7 @@
 <link rel="stylesheet" href="/assets/css/tw.css">
 <script src="/assets/js/nav.js" defer></script>
 <script src="/assets/js/resume.js" defer></script>
-<script type="application/ld+json" data-kr="breadcrumb">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://knowledge-root.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "통합사회 뿌리", "item": "https://knowledge-root.vercel.app/explore/integrated-society/index.html"}]}</script>
+<script type="application/ld+json" data-kr="breadcrumb">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://knowledge-root.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "통합사회 뿌리", "item": "https://knowledge-root.vercel.app/explore/integrated-society/"}]}</script>
 </head>
 <body class="text-slate-800 h-screen flex flex-col overflow-hidden select-none kr-module" data-kr="integrated-society">
 <!--KR:SHELL:START-->
@@ -146,8 +146,8 @@
       <h1 class="text-xl font-black text-slate-900 tracking-tight">통합사회 <span class="accent">뿌리</span></h1>
     </div>
     <div class="flex items-center gap-2">
-      <a href="../../articles/index.html" class="px-3 py-2 rounded-xl accent-soft accent text-[11px] font-black btn-active">칼럼</a>
-      <button onclick="window.location.href='../../index.html'" class="p-2.5 rounded-xl bg-slate-50 text-slate-400 btn-active" aria-label="홈으로"><i data-lucide="home" class="w-5 h-5"></i></button>
+      <a href="../../articles/" class="px-3 py-2 rounded-xl accent-soft accent text-[11px] font-black btn-active">칼럼</a>
+      <button onclick="window.location.href='../../'" class="p-2.5 rounded-xl bg-slate-50 text-slate-400 btn-active" aria-label="홈으로"><i data-lucide="home" class="w-5 h-5"></i></button>
     </div>
   </div>
 </header>
@@ -303,7 +303,7 @@ const app = {
     document.getElementById('wordCountLabel').textContent = '데이터 불러오는 중...';
     const list = [];
     for (let i = 1; i <= DAY_COUNT; i++) {
-      const name = './data/day' + String(i).padStart(2, '0') + '.json';
+      const name = ['data', 'day' + String(i).padStart(2, '0') + '.json'].join('/');
       try {
         const r = await fetch(name);
         if (r.ok) list.push(await r.json());

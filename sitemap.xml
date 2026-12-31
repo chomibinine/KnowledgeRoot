@@ -31,8 +31,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/articles/index.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <loc>https://knowledge-root.vercel.app/articles/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -265,116 +265,116 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/voca/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/voca/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/hanja/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/hanja/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/saja/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/saja/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/explore/society/index.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://knowledge-root.vercel.app/explore/society/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/explore/science/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/explore/science/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/explore/korean-history/index.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://knowledge-root.vercel.app/explore/korean-history/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/explore/integrated-science/index.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://knowledge-root.vercel.app/explore/integrated-science/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/explore/integrated-society/index.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://knowledge-root.vercel.app/explore/integrated-society/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/math/concept/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/math/concept/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/math/ask/index.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://knowledge-root.vercel.app/math/ask/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/special/180s-literacy/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/special/180s-literacy/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/special/mbti/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/special/mbti/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/special/audio/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/special/audio/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/sokdam/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/sokdam/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/korean-grammar/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/korean-grammar/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/literature/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/literature/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/classic-vocab/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/classic-vocab/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/ask-english/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/ask-english/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowledge-root.vercel.app/lang/inevitable-800/index.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://knowledge-root.vercel.app/lang/inevitable-800/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

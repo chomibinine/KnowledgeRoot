@@ -1,0 +1,286 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/grammar",
+      "destination": "/lang/korean-grammar/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/grammar/",
+      "destination": "/lang/korean-grammar/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/grammar/index.html",
+      "destination": "/lang/korean-grammar/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/index.html",
+      "destination": "/articles/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/integrated-science/index.html",
+      "destination": "/explore/integrated-science/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/integrated-society/index.html",
+      "destination": "/explore/integrated-society/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/korean-history/index.html",
+      "destination": "/explore/korean-history/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/science/index.html",
+      "destination": "/explore/science/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/society/index.html",
+      "destination": "/explore/society/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/ask-english/index.html",
+      "destination": "/lang/ask-english/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/classic-vocab/index.html",
+      "destination": "/lang/classic-vocab/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/hanja/index.html",
+      "destination": "/lang/hanja/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/inevitable-800/index.html",
+      "destination": "/lang/inevitable-800/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/jikjin/index.html",
+      "destination": "/lang/jikjin/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/korean-grammar/index.html",
+      "destination": "/lang/korean-grammar/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/literature/index.html",
+      "destination": "/lang/literature/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/saja/index.html",
+      "destination": "/lang/saja/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/sokdam/index.html",
+      "destination": "/lang/sokdam/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/voca/index.html",
+      "destination": "/lang/voca/",
+      "permanent": true
+    },
+    {
+      "source": "/math/ask/algebra/index.html",
+      "destination": "/math/ask/algebra/",
+      "permanent": true
+    },
+    {
+      "source": "/math/ask/common1/index.html",
+      "destination": "/math/ask/common1/",
+      "permanent": true
+    },
+    {
+      "source": "/math/ask/common2/index.html",
+      "destination": "/math/ask/common2/",
+      "permanent": true
+    },
+    {
+      "source": "/math/ask/index.html",
+      "destination": "/math/ask/",
+      "permanent": true
+    },
+    {
+      "source": "/math/ask/prob-stat/index.html",
+      "destination": "/math/ask/prob-stat/",
+      "permanent": true
+    },
+    {
+      "source": "/math/concept/index.html",
+      "destination": "/math/concept/",
+      "permanent": true
+    },
+    {
+      "source": "/math/notes/algebra/index.html",
+      "destination": "/math/notes/algebra/",
+      "permanent": true
+    },
+    {
+      "source": "/math/notes/calculus1/index.html",
+      "destination": "/math/notes/calculus1/",
+      "permanent": true
+    },
+    {
+      "source": "/math/notes/common1/index.html",
+      "destination": "/math/notes/common1/",
+      "permanent": true
+    },
+    {
+      "source": "/math/notes/common2/index.html",
+      "destination": "/math/notes/common2/",
+      "permanent": true
+    },
+    {
+      "source": "/math/notes/index.html",
+      "destination": "/math/notes/",
+      "permanent": true
+    },
+    {
+      "source": "/math/notes/prob-stat/index.html",
+      "destination": "/math/notes/prob-stat/",
+      "permanent": true
+    },
+    {
+      "source": "/special/180s-literacy/index.html",
+      "destination": "/special/180s-literacy/",
+      "permanent": true
+    },
+    {
+      "source": "/special/audio/index.html",
+      "destination": "/special/audio/",
+      "permanent": true
+    },
+    {
+      "source": "/special/mbti/index.html",
+      "destination": "/special/mbti/",
+      "permanent": true
+    },
+    {
+      "source": "/special/off-exam/eng/index.html",
+      "destination": "/special/off-exam/eng/",
+      "permanent": true
+    },
+    {
+      "source": "/special/off-exam/history/index.html",
+      "destination": "/special/off-exam/history/",
+      "permanent": true
+    },
+    {
+      "source": "/special/off-exam/index.html",
+      "destination": "/special/off-exam/",
+      "permanent": true
+    },
+    {
+      "source": "/special/off-exam/kor/index.html",
+      "destination": "/special/off-exam/kor/",
+      "permanent": true
+    },
+    {
+      "source": "/special/off-exam/math/index.html",
+      "destination": "/special/off-exam/math/",
+      "permanent": true
+    },
+    {
+      "source": "/special/off-exam/science/index.html",
+      "destination": "/special/off-exam/science/",
+      "permanent": true
+    },
+    {
+      "source": "/special/off-exam/society/index.html",
+      "destination": "/special/off-exam/society/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/integrated-science/data/day",
+      "destination": "/explore/integrated-science/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/integrated-science/data/day/",
+      "destination": "/explore/integrated-science/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/integrated-society/data/day",
+      "destination": "/explore/integrated-society/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/integrated-society/data/day/",
+      "destination": "/explore/integrated-society/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/korean-history/data/day",
+      "destination": "/explore/korean-history/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/korean-history/data/day/",
+      "destination": "/explore/korean-history/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/inevitable-800/data/day",
+      "destination": "/lang/inevitable-800/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/inevitable-800/data/day/",
+      "destination": "/lang/inevitable-800/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/classic-vocab/data/day",
+      "destination": "/lang/classic-vocab/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/classic-vocab/data/day/",
+      "destination": "/lang/classic-vocab/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/korean-grammar/data/day",
+      "destination": "/lang/korean-grammar/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/korean-grammar/data/day/",
+      "destination": "/lang/korean-grammar/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/literature/data/day",
+      "destination": "/lang/literature/",
+      "permanent": true
+    },
+    {
+      "source": "/lang/literature/data/day/",
+      "destination": "/lang/literature/",
+      "permanent": true
+    }
+  ]
+}
